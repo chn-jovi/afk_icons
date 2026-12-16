@@ -56,20 +56,16 @@
   },
   "checks": {
    "hi": {
-    "count_pass": 0.32,
-    "count_cut": 0.3784,
-    "bar_pass": 0.5313,
-    "bar_cut": 0.5848,
-    "nobar_pass": 0.4879,
-    "nobar_cut": 0.4259
+    "bar_pass": 0.5277,
+    "bar_cut": 0.5772,
+    "nobar_pass": 0.4246,
+    "nobar_cut": 0.3445
    },
    "lo": {
-    "count_pass": 0.2598,
-    "count_cut": 0.3072,
-    "bar_pass": 0.6832,
-    "bar_cut": 0.7647,
-    "nobar_pass": 0.5767,
-    "nobar_cut": 0.499
+    "bar_pass": 0.6945,
+    "bar_cut": 0.7827,
+    "nobar_pass": 0.536,
+    "nobar_cut": 0.4461
    }
   }
  },
@@ -130,6 +126,6 @@
    19.5,
    148.8
   ],
-  "shift": 3
+  "shift": 1
  }
 }

@@ -432,16 +432,16 @@ def step_name(im):
     z < cut (0.01% point) fail, between = warn. Combined: any fail -> fail ('not in DB'), both pass -> pass, otherwise warn.
     Returns (name, status, info)."""
     d = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "name_model.npz"), allow_pickle=False)
-    x, y, s = [int(round(v)) for v in _geom(im)]
+    x, y, s = [int(round(v)) for v in _geom(im)]; p = _prof() + "_"
     a = cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (200, 200), interpolation=cv2.INTER_AREA)
     F = name_feats(a); Z = {}
     for m in ("gray", "lab16"):
         Z[m] = np.arctanh(np.clip(d["T_" + m] @ F[m], -.999, .999))
-    st = sum((Z[m] - d["mu_" + m]) / d["sd_" + m] for m in Z) / 2
+    st = sum((Z[m] - d[p + "mu_" + m]) / d[p + "sd_" + m] for m in Z) / 2
     o = np.argsort(-st); b, b2 = int(o[0]), int(o[1]); names = d["names"]
     lv = []
     for m in ("gray", "lab16"):
-        z = Z[m][b]; lv.append("pass" if z >= d["zp_" + m] else "fail" if z < d["zc_" + m] else "warn")
+        z = Z[m][b]; lv.append("pass" if z >= d[p + "zp_" + m] else "fail" if z < d[p + "zc_" + m] else "warn")
     status = "fail" if "fail" in lv else "pass" if lv == ["pass", "pass"] else "warn"
     info = dict(gray=round(float(np.tanh(Z["gray"][b])), 3), lab16=round(float(np.tanh(Z["lab16"][b])), 3), levels=lv,
                 second=str(names[b2]), second_gray=round(float(np.tanh(Z["gray"][b2])), 3), second_lab16=round(float(np.tanh(Z["lab16"][b2])), 3))
