@@ -268,7 +268,49 @@ def step_fi(im):
     return fi, sc, unc
 
 
-def read_icon(path):
+# ---------------- hero name ----------------
+NAME_N = 82   # frame box -> 82 px (stat-screen icon size); the rectangle is cut from this
+
+
+def _name_crop(a):
+    n = NAME_N; x0, y0, x1, y1 = [int(round(v * n)) for v in CFG["name"]["rect"]]
+    return cv2.resize(a, (n, n), interpolation=cv2.INTER_AREA)[y0:y1, x0:x1]
+
+
+def name_feats(a):
+    """a: 200x200 BGR frame image (uint8). Returns {'gray': vec, 'lab16': vec}; each channel standardised, scaled so that the
+    dot product of two vectors = mean channel Pearson correlation."""
+    c = _name_crop(a); l = cv2.cvtColor(c, cv2.COLOR_BGR2Lab).astype(np.float32); out = {}
+    for m, g in (("gray", cv2.cvtColor(c, cv2.COLOR_BGR2GRAY).astype(np.float32).reshape(-1, 1)),
+                 ("lab16", cv2.resize(l, (16, 16), interpolation=cv2.INTER_AREA).reshape(-1, 3))):
+        g = (g - g.mean(0)) / (g.std(0) + 1e-6); out[m] = (g / np.sqrt(len(g)) / np.sqrt(g.shape[1])).ravel()
+    return out
+
+
+def step_name(im):
+    """Hero name from the rectangle inside the frame (avoids Lv band, star band, emblem, gem, SP mark).
+    Two scores per candidate: grayscale correlation and Lab 16x16 correlation, both compared in Fisher z (atanh).
+    Candidate = highest mean of the two standardised z. Per axis: z >= pass (0.1% point of the correct-score distribution) pass,
+    z < cut (0.01% point) fail, between = warn. Combined: any fail -> fail ('not in DB'), both pass -> pass, otherwise warn.
+    Returns (name, status, info)."""
+    d = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "name_model.npz"), allow_pickle=False)
+    x, y, s = [int(round(v)) for v in _geom(im)]
+    a = cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (200, 200), interpolation=cv2.INTER_AREA)
+    F = name_feats(a); Z = {}
+    for m in ("gray", "lab16"):
+        Z[m] = np.arctanh(np.clip(d["T_" + m] @ F[m], -.999, .999))
+    st = sum((Z[m] - d["mu_" + m]) / d["sd_" + m] for m in Z) / 2
+    o = np.argsort(-st); b, b2 = int(o[0]), int(o[1]); names = d["names"]
+    lv = []
+    for m in ("gray", "lab16"):
+        z = Z[m][b]; lv.append("pass" if z >= d["zp_" + m] else "fail" if z < d["zc_" + m] else "warn")
+    status = "fail" if "fail" in lv else "pass" if lv == ["pass", "pass"] else "warn"
+    info = dict(gray=round(float(np.tanh(Z["gray"][b])), 3), lab16=round(float(np.tanh(Z["lab16"][b])), 3), levels=lv,
+                second=str(names[b2]), second_gray=round(float(np.tanh(Z["gray"][b2])), 3), second_lab16=round(float(np.tanh(Z["lab16"][b2])), 3))
+    return str(names[b]), status, info
+
+
+def _read_core(path):
     """Frame first, then stars in three steps: presence -> count -> colour."""
     im = cv2.imread(path)
     tier = read_tier(im)
@@ -295,6 +337,16 @@ def read_icon(path):
     if fi_unc: out["warn"] = (out.get("warn", "") + " FI uncertain").strip()
     if not count_ok: out["warn"] = "star count not confirmed"
     elif not bar: out["warn"] = "stars found but bottom bar missing"
+    return out
+
+
+def read_icon(path):
+    """Tier / stars / engraving / SI / FI (see _read_core) plus hero name (step_name)."""
+    out = _read_core(path); im = cv2.imread(path)
+    name, st, info = step_name(im)
+    out["name"] = name if st != "fail" else "not in DB"; out["name_status"] = st; out["name_info"] = info
+    if st == "fail": out["name_guess"] = name
+    if st == "warn": out["warn"] = (out.get("warn", "") + " name uncertain").strip()
     return out
 
 
