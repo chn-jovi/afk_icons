@@ -33,6 +33,9 @@ Count: strip width / (star width x frame) should be an integer; dev = width - ro
 Ring region above the gems (frame box -> 200x200 Lab, rows 0:72, cols 0:100). SI40 has a rose-gold ring and a more ornate outer edge, SI30 a yellow-gold ring. Score = diagonal-LDA distance from the SI30 model (per pixel/channel mean and sd from SI30 icons, sd floor 6, weights (mean40-mean30)/sd^2; larger = more SI40). Cut-offs from the normal fit of the SI30 scores (leave-one-hero-out, n=63, Shapiro p 0.19): roster size mean 1.6 sd 15.4, pass (<=) 49.3 (0.1% point) -> 30, cut (>) 59.0 (0.01% point) -> 40, in between -> warning. SI40 (5 icons, 3 heroes) scores 227-250. Stat-screen size ('lo' profile, built on roster icons darkened, 82 px and enlarged to 164 px): pass 50.8, cut 60.8, SI40 min 227.5. 246 roster icons: 0 SI errors.
 Stat-screen icons: cut at the frame box, `recognize.read_framed(img)` (enlarges to 164 px, selects the 'lo' profile).
 
+## Stat-screen icons (stat/raw/<date>/)
+Raw crops of hero icons from the "データ統計" (battle data) screens (2388x1668 screenshots, icon frame ~82 px). Only the icon is cropped (frame box + 6 px margin); the screenshots themselves are not stored (they show nicknames). `manifest.json`: file, source screenshot id, row, screen size, frame box [x, y, side] and crop box in the screenshot, name_guess (recognize.read_framed, not yet confirmed), confirmed. 2026-12-17: img8878 and img8879, 5 rows each (frame x = 806, y = 686/780/875/969/1064). Used so far only to test the stat-screen profiles (they are not part of any model).
+
 ## Adding new screenshots
 1. Crop each 5x5 roster tile (frame + ~20px margin) at native resolution; skip Lv.1 icons without stars (not owned) and half-cut rows.
 2. Match hero names against `../match/` (grayscale template matching); confirm doubtful ones by eye.

@@ -1,0 +1,232 @@
+[
+ {
+  "file": "img8878_r1.png",
+  "source": "img8878",
+  "row": 1,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   686,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   680,
+   894,
+   774
+  ],
+  "name_guess": "Jerome",
+  "confirmed": false
+ },
+ {
+  "file": "img8878_r2.png",
+  "source": "img8878",
+  "row": 2,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   780,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   774,
+   894,
+   868
+  ],
+  "name_guess": "Lavatune",
+  "confirmed": false
+ },
+ {
+  "file": "img8878_r3.png",
+  "source": "img8878",
+  "row": 3,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   875,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   869,
+   894,
+   963
+  ],
+  "name_guess": "Athena",
+  "confirmed": false
+ },
+ {
+  "file": "img8878_r4.png",
+  "source": "img8878",
+  "row": 4,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   969,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   963,
+   894,
+   1057
+  ],
+  "name_guess": "Hybris",
+  "confirmed": false
+ },
+ {
+  "file": "img8878_r5.png",
+  "source": "img8878",
+  "row": 5,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   1064,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   1058,
+   894,
+   1152
+  ],
+  "name_guess": "Misha",
+  "confirmed": false
+ },
+ {
+  "file": "img8879_r1.png",
+  "source": "img8879",
+  "row": 1,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   686,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   680,
+   894,
+   774
+  ],
+  "name_guess": "Liberta",
+  "confirmed": false
+ },
+ {
+  "file": "img8879_r2.png",
+  "source": "img8879",
+  "row": 2,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   780,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   774,
+   894,
+   868
+  ],
+  "name_guess": "Aurelia",
+  "confirmed": false
+ },
+ {
+  "file": "img8879_r3.png",
+  "source": "img8879",
+  "row": 3,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   875,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   869,
+   894,
+   963
+  ],
+  "name_guess": "Talimar",
+  "confirmed": false
+ },
+ {
+  "file": "img8879_r4.png",
+  "source": "img8879",
+  "row": 4,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   969,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   963,
+   894,
+   1057
+  ],
+  "name_guess": "Daemia",
+  "confirmed": false
+ },
+ {
+  "file": "img8879_r5.png",
+  "source": "img8879",
+  "row": 5,
+  "screen_size": [
+   2388,
+   1668
+  ],
+  "frame_box": [
+   806,
+   1064,
+   82
+  ],
+  "margin": 6,
+  "crop_box": [
+   800,
+   1058,
+   894,
+   1152
+  ],
+  "name_guess": "Awakened Athalia",
+  "confirmed": false
+ }
+]
