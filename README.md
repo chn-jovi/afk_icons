@@ -8,3 +8,4 @@ AFK Arena (Classic) icon images used by a personal tracking spreadsheet.
 - `heroes.json` : sheet heroes (id, name, `sheet` path, `match` path, faction/rarity/class).
 - `beasts.json` : beasts (id, name, `match` path, `beast/` image paths)
 - `ui/` : common icons (Faction, Type, Class, Rank, Tier, Summon, Engraving, SI, FI, Equip)
+- `ui.json` : list of `ui/` icons with category
