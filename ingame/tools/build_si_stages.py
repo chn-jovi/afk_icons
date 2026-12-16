@@ -1,6 +1,6 @@
 """Rebuild si_stages.npz from labels/<date>.csv (needs the `si` column) and the raw icon crops.
 Usage: python3 tools/build_si_stages.py labels/2026-12-16.csv
-Steps: A wings (<=20 vs >=30), B 0/10/20, C 30/40. For each step the N pixels of the ring region that best
+Steps: A wings (<=20 vs >=30), B 0 vs >=10 (class 10 stands for 10/20; step D, tools/build_si_diamond.py, splits 10/20), C 30/40. For each step the N pixels of the ring region that best
 separate its classes (Fisher ratio) are kept; classification = nearest class centre on those pixels."""
 import csv, sys, os, json
 import cv2, numpy as np
@@ -11,7 +11,7 @@ CFG = R.CFG
 X0, X1, Y0, Y1 = CFG["si_region"]
 W = 128
 H = int(round(W * (Y1 - Y0) / (X1 - X0)))
-ND = {"A": 60, "B": 400, "C": 60}
+ND = {"A": 60, "B": 60, "C": 60}
 
 
 def disc_mask():
@@ -40,7 +40,8 @@ def main(csv_path):
 
     out = {"mask": mask}
     wing = np.where(y <= 20, 0, 30)
-    for name, sel, labels in (("A", np.ones(len(y), bool), wing), ("B", y <= 20, y), ("C", y >= 30, y)):
+    zero = np.where(y >= 10, 10, 0)
+    for name, sel, labels in (("A", np.ones(len(y), bool), wing), ("B", y <= 20, zero), ("C", y >= 30, y)):
         classes, f = build(sel, labels); idx = np.argsort(f)[::-1][:ND[name]]
         cent = np.array([X[sel][labels[sel] == c][:, idx].mean(0) for c in classes])
         out[name + "_classes"] = classes; out[name + "_idx"] = idx; out[name + "_cent"] = cent.astype(np.float32)

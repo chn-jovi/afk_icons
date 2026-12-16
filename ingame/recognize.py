@@ -166,10 +166,40 @@ def _nearest(v, classes, idx, cent):
     return int(classes[o[0]]), float(d[o[1]] - d[o[0]])
 
 
+def diamond_feature(im, mask):
+    """Frame box resized to 400x400 grayscale, values at the diamond mask pixels (float32)."""
+    x, y, s = [int(round(v)) for v in _geom(im)]
+    c = cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (400, 400), interpolation=cv2.INTER_AREA)
+    return cv2.cvtColor(c, cv2.COLOR_BGR2GRAY).astype(np.float32)[mask]
+
+
+_DI = None
+
+
+def step_diamond(im, x, y, s, v):
+    """SI10 vs SI20 (only after step B said 10 or 20). Score = logit of the weighted per-pixel closeness of the grayscale
+    ornament diamond to the SI20 model (si_diamond.npz); the SI20 scores are ~normal. score >= pass (0.1% point) -> 20,
+    score < cut (0.01% point) -> 10, in between (warning band) -> decided by the ring-region score outside the diamond
+    (nearest of the SI10 / SI20 centres on 400 pixels). Returns (level, margin, "D"); margin is 0 inside the warning band,
+    else the distance to the nearest line."""
+    global _DI
+    if _DI is None:
+        _DI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_diamond.npz"))
+    d = _DI
+    g = diamond_feature(im, d["mask"])
+    r = float((d["w"] * np.exp(-0.5 * ((g - d["mu"]) / d["sd"]) ** 2)).sum() / d["w"].sum())
+    r = min(max(r, 1e-4), 1 - 1e-4); sc = float(np.log(r / (1 - r)))
+    if sc >= float(d["pass_"]): return 20, round(sc - float(d["pass_"]), 3), "D"
+    if sc < float(d["cut"]): return 10, round(float(d["cut"]) - sc, 3), "D"
+    idx = d["out_idx"]; k = np.sqrt(len(idx))
+    out = (np.linalg.norm(v[idx] - d["out_c10"]) - np.linalg.norm(v[idx] - d["out_c20"])) / k
+    return (20 if out > 0 else 10), 0.0, "D"
+
+
 def step_si(im, x, y, s):
-    """SI level (0/10/20/30/40) in three small steps, each using only a few pixels of the ring region
+    """SI level (0/10/20/30/40) in four small steps, each using only a few pixels of the ring region
     (top-left, frame-relative; the emblem disc is masked out):
-      A) wings or not (<=20 / >=30)   B) among <=20: 0 / 10 / 20 (ring shape)   C) among >=30: 30 / 40.
+      A) wings or not (<=20 / >=30)   B) among <=20: 0 / (10 or 20)   C) among >=30: 30 / 40   D) 10 / 20 (diamond, step_diamond).
     Pixels are the ones that separate that step's classes best; nearest class centre.
     Returns (level, margin, step). Small margin => uncertain."""
     global _SI
@@ -180,7 +210,10 @@ def step_si(im, x, y, s):
     wing, m = _nearest(v, d["A_classes"], d["A_idx"], d["A_cent"])
     if wing == 0:
         lvl, m2 = _nearest(v, d["B_classes"], d["B_idx"], d["B_cent"])
-        return lvl, round(min(m, m2) if False else m2, 3), "B"
+        if lvl == 10:   # class 10 of step B stands for "10 or 20"
+            l2, md, st = step_diamond(im, x, y, s, v)
+            return (l2, round(m2, 3), "B") if m2 < CFG["si_warn_margin"]["B"] else (l2, md, st)
+        return lvl, round(m2, 3), "B"
     lvl, m2 = _nearest(v, d["C_classes"], d["C_idx"], d["C_cent"])
     return lvl, round(m2, 3), "C"
 

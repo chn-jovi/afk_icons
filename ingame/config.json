@@ -83,8 +83,9 @@
   "no stars": "frame colour: purple/white=Ascended, blue-purple=Elite, gold=Legendary, red=Mythic; corner ornaments (top-right and bottom-left) present => \"+\""
  },
  "si_warn_margin": {
-  "B": 0.2,
-  "C": 0.5
+  "B": 0.35,
+  "C": 0.5,
+  "D": 1e-06
  },
  "si_region": [
   -0.14,
