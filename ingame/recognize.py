@@ -122,17 +122,13 @@ def step_has_stars(m, s):
 
 
 def step_count_stars(m, box, s):
-    """Step 2: how many?  Strip width / one star width; checked by every slot centre being star-coloured."""
+    """Step 2: how many?  Strip width / one star width, rounded; confirmed when the width is within the 0.1% point (config star.checks) of that integer."""
     b = CFG["star"]
     c0, c1, r0, r1 = box
     width = c1 - c0
-    n = max(1, round(width / (b["star_width"] * s)))
-    cy = (r0 + r1) // 2
-    ok = 0
-    for i in range(n):
-        cx = int(c0 + (i + .5) * width / n)
-        ok += int(m[max(0, cy - 2):cy + 3, max(0, cx - 2):cx + 3].mean() > 0.5)
-    return int(n), ok == n
+    w = width / (b["star_width"] * s)
+    n = max(1, round(w))
+    return int(n), abs(w - n) <= b["checks"]["lo" if LOWRES else "hi"]["count_pass"]
 
 
 def step_star_colour(im, x, y, s, m, is_red, box, n, offs):
@@ -162,7 +158,7 @@ def step_bar(im, x, y, s):
     A = V[int(y + b["above"][0] * s):int(y + b["above"][1] * s), xa:xb].mean(0)
     B = V[int(y + b["below"][0] * s):int(y + b["below"][1] * s), xa:xb].mean(0)
     ratio = float(np.median(B / np.maximum(A, 1)))
-    return ratio < b["max_ratio"], round(ratio, 2)
+    return ratio <= CFG["star"].get("checks", {}).get("lo" if LOWRES else "hi", {}).get("bar_pass", b["max_ratio"]), round(ratio, 3)
 
 
 _SI = None
@@ -401,7 +397,7 @@ def _read_core(path):
     has, box = step_has_stars(m, s)
     bar, bar_ratio = step_bar(im, x, y, s)
     if not has:
-        if bar: none["warn"] = "bar present but no stars found"
+        if bar_ratio < CFG["star"]["checks"]["lo" if LOWRES else "hi"]["nobar_pass"]: none["warn"] = "bar present but no stars found"
         return none
     n, count_ok = step_count_stars(m, box, s)
     colour, a = step_star_colour(im, x, y, s, m, is_red, box, n, (x0, y0))

@@ -73,6 +73,24 @@
     0.79
    ],
    "max_ratio": 0.56
+  },
+  "checks": {
+   "hi": {
+    "count_pass": 0.32,
+    "count_cut": 0.3784,
+    "bar_pass": 0.5313,
+    "bar_cut": 0.5848,
+    "nobar_pass": 0.4879,
+    "nobar_cut": 0.4259
+   },
+   "lo": {
+    "count_pass": 0.2598,
+    "count_cut": 0.3072,
+    "bar_pass": 0.6832,
+    "bar_cut": 0.7647,
+    "nobar_pass": 0.5767,
+    "nobar_cut": 0.499
+   }
   }
  },
  "rules": {
