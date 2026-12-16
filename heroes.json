@@ -3,2304 +3,1536 @@
   "id": 1,
   "name": "Hogan",
   "sheet": "hero/1.png",
-  "match": "match/001_Hogan.webp",
-  "faction": "Lightbearer",
-  "rarity": "rare",
-  "class": "Warrior"
+  "match": "match/001_Hogan.webp"
  },
  {
   "id": 2,
   "name": "Ira",
   "sheet": "hero/2.png",
-  "match": "match/002_Ira.webp",
-  "faction": "Wilder",
-  "rarity": "rare",
-  "class": "Ranger"
+  "match": "match/002_Ira.webp"
  },
  {
   "id": 3,
   "name": "Angelo",
   "sheet": "hero/3.png",
-  "match": "match/003_Angelo.webp",
-  "faction": "Lightbearer",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/003_Angelo.webp"
  },
  {
   "id": 4,
   "name": "Estrilda",
   "sheet": "hero/4.png",
-  "match": "match/004_Estrilda.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/004_Estrilda.webp"
  },
  {
   "id": 5,
   "name": "Nemora",
   "sheet": "hero/5.png",
-  "match": "match/005_Nemora.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/005_Nemora.webp"
  },
  {
   "id": 6,
   "name": "Ogi",
   "sheet": "hero/6.png",
-  "match": "match/006_Ogi.webp",
-  "faction": "Wilder",
-  "rarity": "rare",
-  "class": "Warrior"
+  "match": "match/006_Ogi.webp"
  },
  {
   "id": 7,
   "name": "Arden",
   "sheet": "hero/7.png",
-  "match": "match/007_Arden.webp",
-  "faction": "Wilder",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/007_Arden.webp"
  },
  {
   "id": 8,
   "name": "Niru",
   "sheet": "hero/8.png",
-  "match": "match/008_Niru.webp",
-  "faction": "Graveborn",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/008_Niru.webp"
  },
  {
   "id": 9,
   "name": "Brutus",
   "sheet": "hero/9.png",
-  "match": "match/009_Brutus.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/009_Brutus.webp"
  },
  {
   "id": 10,
   "name": "Morvus",
   "sheet": "hero/10.png",
-  "match": "match/010_Morvus.webp",
-  "faction": "Lightbearer",
-  "rarity": "rare",
-  "class": "Ranger"
+  "match": "match/010_Morvus.webp"
  },
  {
   "id": 11,
   "name": "Ankhira",
   "sheet": "hero/11.png",
-  "match": "match/011_Ankhira.webp",
-  "faction": "Mauler",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/011_Ankhira.webp"
  },
  {
   "id": 12,
   "name": "Golus",
   "sheet": "hero/12.png",
-  "match": "match/012_Golus.webp",
-  "faction": "Mauler",
-  "rarity": "rare",
-  "class": "Warrior"
+  "match": "match/012_Golus.webp"
  },
  {
   "id": 13,
   "name": "Mirael",
   "sheet": "hero/13.png",
-  "match": "match/013_Mirael.webp",
-  "faction": "Lightbearer",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/013_Mirael.webp"
  },
  {
   "id": 14,
   "name": "Kaz",
   "sheet": "hero/14.png",
-  "match": "match/014_Kaz.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/014_Kaz.webp"
  },
  {
   "id": 15,
   "name": "Silvina",
   "sheet": "hero/15.png",
-  "match": "match/015_Silvina.webp",
-  "faction": "Graveborn",
-  "rarity": "rare",
-  "class": "Ranger"
+  "match": "match/015_Silvina.webp"
  },
  {
   "id": 16,
   "name": "Lyca",
   "sheet": "hero/16.png",
-  "match": "match/016_Lyca.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/016_Lyca.webp"
  },
  {
   "id": 17,
   "name": "Steixius",
   "sheet": "hero/17.png",
-  "match": "match/017_Steixius.webp",
-  "faction": "Graveborn",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/017_Steixius.webp"
  },
  {
   "id": 18,
   "name": "Merek",
   "sheet": "hero/18.png",
-  "match": "match/018_Merek.webp",
-  "faction": "Lightbearer",
-  "rarity": "common",
-  "class": "Mage"
+  "match": "match/018_Merek.webp"
  },
  {
   "id": 19,
   "name": "Dreaf",
   "sheet": "hero/19.png",
-  "match": "match/019_Dreaf.webp",
-  "faction": "Wilder",
-  "rarity": "common",
-  "class": "Mage"
+  "match": "match/019_Dreaf.webp"
  },
  {
   "id": 20,
   "name": "Belinda",
   "sheet": "hero/20.png",
-  "match": "match/020_Belinda.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/020_Belinda.webp"
  },
  {
   "id": 21,
   "name": "Sezis",
   "sheet": "hero/21.png",
-  "match": "match/021_Sezis.webp",
-  "faction": "Graveborn",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/021_Sezis.webp"
  },
  {
   "id": 22,
   "name": "Ulric",
   "sheet": "hero/22.png",
-  "match": "match/022_Ulric.webp",
-  "faction": "Lightbearer",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/022_Ulric.webp"
  },
  {
   "id": 23,
   "name": "Saveas",
   "sheet": "hero/23.png",
-  "match": "match/023_Saveas.webp",
-  "faction": "Mauler",
-  "rarity": "rare",
-  "class": "Ranger"
+  "match": "match/023_Saveas.webp"
  },
  {
   "id": 24,
   "name": "Vedan",
   "sheet": "hero/24.png",
-  "match": "match/024_Vedan.webp",
-  "faction": "Graveborn",
-  "rarity": "rare",
-  "class": "Ranger"
+  "match": "match/024_Vedan.webp"
  },
  {
   "id": 25,
   "name": "Grezhul",
   "sheet": "hero/25.png",
-  "match": "match/025_Grezhul.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/025_Grezhul.webp"
  },
  {
   "id": 26,
   "name": "Khasos",
   "sheet": "hero/26.png",
-  "match": "match/026_Khasos.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/026_Khasos.webp"
  },
  {
   "id": 27,
   "name": "Shemira",
   "sheet": "hero/27.png",
-  "match": "match/027_Shemira.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/027_Shemira.webp"
  },
  {
   "id": 28,
   "name": "Tasi",
   "sheet": "hero/28.png",
-  "match": "match/028_Tasi.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/028_Tasi.webp"
  },
  {
   "id": 29,
   "name": "Bloodsnarl",
   "sheet": "hero/29.png",
-  "match": "match/029_Bloodsnarl.webp",
-  "faction": "Mauler",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/029_Bloodsnarl.webp"
  },
  {
   "id": 30,
   "name": "Eletha",
   "sheet": "hero/30.png",
-  "match": "match/030_Eletha.webp",
-  "faction": "Wilder",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/030_Eletha.webp"
  },
  {
   "id": 31,
   "name": "Arkadios",
   "sheet": "hero/31.png",
-  "match": "match/031_Arkadios.webp",
-  "faction": "Mauler",
-  "rarity": "common",
-  "class": "Mage"
+  "match": "match/031_Arkadios.webp"
  },
  {
   "id": 32,
   "name": "Thoran",
   "sheet": "hero/32.png",
-  "match": "match/032_Thoran.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/032_Thoran.webp"
  },
  {
   "id": 33,
   "name": "Isabella",
   "sheet": "hero/33.png",
-  "match": "match/033_Isabella.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/033_Isabella.webp"
  },
  {
   "id": 34,
   "name": "Raine",
   "sheet": "hero/34.png",
-  "match": "match/034_Raine.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/034_Raine.webp"
  },
  {
   "id": 35,
   "name": "Vurk",
   "sheet": "hero/35.png",
-  "match": "match/035_Vurk.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/035_Vurk.webp"
  },
  {
   "id": 36,
   "name": "Numisu",
   "sheet": "hero/36.png",
-  "match": "match/036_Numisu.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/036_Numisu.webp"
  },
  {
   "id": 37,
   "name": "Fawkes",
   "sheet": "hero/37.png",
-  "match": "match/037_Fawkes.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/037_Fawkes.webp"
  },
  {
   "id": 38,
   "name": "Skreg",
   "sheet": "hero/38.png",
-  "match": "match/038_Skreg.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/038_Skreg.webp"
  },
  {
   "id": 39,
   "name": "Nara",
   "sheet": "hero/39.png",
-  "match": "match/039_Nara.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/039_Nara.webp"
  },
  {
   "id": 41,
   "name": "Ferael",
   "sheet": "hero/41.png",
-  "match": "match/041_Ferael.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/041_Ferael.webp"
  },
  {
   "id": 42,
   "name": "Ulmus",
   "sheet": "hero/42.png",
-  "match": "match/042_Ulmus.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/042_Ulmus.webp"
  },
  {
   "id": 43,
   "name": "Warek",
   "sheet": "hero/43.png",
-  "match": "match/043_Warek.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/043_Warek.webp"
  },
  {
   "id": 44,
   "name": "Lucius",
   "sheet": "hero/44.png",
-  "match": "match/044_Lucius.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/044_Lucius.webp"
  },
  {
   "id": 45,
   "name": "Thane",
   "sheet": "hero/45.png",
-  "match": "match/045_Thane.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/045_Thane.webp"
  },
  {
   "id": 46,
   "name": "Seirus",
   "sheet": "hero/46.png",
-  "match": "match/046_Seirus.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/046_Seirus.webp"
  },
  {
   "id": 47,
   "name": "Antandra",
   "sheet": "hero/47.png",
-  "match": "match/047_Antandra.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/047_Antandra.webp"
  },
  {
   "id": 48,
   "name": "Eironn",
   "sheet": "hero/48.png",
-  "match": "match/048_Eironn.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/048_Eironn.webp"
  },
  {
   "id": 49,
   "name": "Baden",
   "sheet": "hero/49.png",
-  "match": "match/049_Baden.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/049_Baden.webp"
  },
  {
   "id": 50,
   "name": "Hendrik",
   "sheet": "hero/50.png",
-  "match": "match/050_Hendrik.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/050_Hendrik.webp"
  },
  {
   "id": 51,
   "name": "Safiya",
   "sheet": "hero/51.png",
-  "match": "match/051_Safiya.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/051_Safiya.webp"
  },
  {
   "id": 52,
   "name": "Rowan",
   "sheet": "hero/52.png",
-  "match": "match/052_Rowan.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/052_Rowan.webp"
  },
  {
   "id": 54,
   "name": "Satrana",
   "sheet": "hero/54.png",
-  "match": "match/054_Satrana.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/054_Satrana.webp"
  },
  {
   "id": 55,
   "name": "Athalia",
   "sheet": "hero/55.png",
-  "match": "match/055_Athalia.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/055_Athalia.webp"
  },
  {
   "id": 56,
   "name": "Ezizh",
   "sheet": "hero/56.png",
-  "match": "match/056_Ezizh.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/056_Ezizh.webp"
  },
  {
   "id": 57,
   "name": "Gorvo",
   "sheet": "hero/57.png",
-  "match": "match/057_Gorvo.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/057_Gorvo.webp"
  },
  {
   "id": 58,
   "name": "Kelthur",
   "sheet": "hero/58.png",
-  "match": "match/058_Kelthur.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/058_Kelthur.webp"
  },
  {
   "id": 59,
   "name": "Mehira",
   "sheet": "hero/59.png",
-  "match": "match/059_Mehira.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/059_Mehira.webp"
  },
  {
   "id": 60,
   "name": "Gwyneth",
   "sheet": "hero/60.png",
-  "match": "match/060_Gwyneth.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/060_Gwyneth.webp"
  },
  {
   "id": 61,
   "name": "Rosaline",
   "sheet": "hero/61.png",
-  "match": "match/061_Rosaline.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/061_Rosaline.webp"
  },
  {
   "id": 62,
   "name": "Elijah & Lailah",
   "sheet": "hero/62.png",
-  "match": "match/062_Elijah__Lailah.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/062_Elijah__Lailah.webp"
  },
  {
   "id": 63,
   "name": "Silas",
   "sheet": "hero/63.png",
-  "match": "match/063_Silas.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/063_Silas.webp"
  },
  {
   "id": 64,
   "name": "Zolrath",
   "sheet": "hero/64.png",
-  "match": "match/064_Zolrath.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/064_Zolrath.webp"
  },
  {
   "id": 65,
   "name": "Lorsan",
   "sheet": "hero/65.png",
-  "match": "match/065_Lorsan.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/065_Lorsan.webp"
  },
  {
   "id": 66,
   "name": "Cecilia",
   "sheet": "hero/66.png",
-  "match": "match/066_Cecilia.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/066_Cecilia.webp"
  },
  {
   "id": 67,
   "name": "Oden",
   "sheet": "hero/67.png",
-  "match": "match/067_Oden.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/067_Oden.webp"
  },
  {
   "id": 68,
   "name": "Rigby",
   "sheet": "hero/68.png",
-  "match": "match/068_Rigby.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/068_Rigby.webp"
  },
  {
   "id": 69,
   "name": "Orthros",
   "sheet": "hero/69.png",
-  "match": "match/069_Orthros.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/069_Orthros.webp"
  },
  {
   "id": 70,
   "name": "Tidus",
   "sheet": "hero/70.png",
-  "match": "match/070_Tidus.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/070_Tidus.webp"
  },
  {
   "id": 71,
   "name": "Izold",
   "sheet": "hero/71.png",
-  "match": "match/071_Izold.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/071_Izold.webp"
  },
  {
   "id": 72,
   "name": "Oscar",
   "sheet": "hero/72.png",
-  "match": "match/072_Oscar.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/072_Oscar.webp"
  },
  {
   "id": 73,
   "name": "Talene",
   "sheet": "hero/73.png",
-  "match": "match/073_Talene.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/073_Talene.webp"
  },
  {
   "id": 74,
   "name": "Saurus",
   "sheet": "hero/74.png",
-  "match": "match/074_Saurus.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/074_Saurus.webp"
  },
  {
   "id": 75,
   "name": "Nakoruru",
   "sheet": "hero/75.png",
-  "match": "match/075_Nakoruru.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/075_Nakoruru.webp"
  },
  {
   "id": 76,
   "name": "Khazard",
   "sheet": "hero/76.png",
-  "match": "match/076_Khazard.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/076_Khazard.webp"
  },
  {
   "id": 77,
   "name": "Drez",
   "sheet": "hero/77.png",
-  "match": "match/077_Drez.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/077_Drez.webp"
  },
  {
   "id": 78,
   "name": "Arthur",
   "sheet": "hero/78.png",
-  "match": "match/078_Arthur.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/078_Arthur.webp"
  },
  {
   "id": 80,
   "name": "Solise",
   "sheet": "hero/80.png",
-  "match": "match/080_Solise.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/080_Solise.webp"
  },
  {
   "id": 83,
   "name": "Skriath",
   "sheet": "hero/83.png",
-  "match": "match/083_Skriath.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/083_Skriath.webp"
  },
  {
   "id": 84,
   "name": "Wu Kong",
   "sheet": "hero/84.png",
-  "match": "match/084_Wu_Kong.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/084_Wu_Kong.webp"
  },
  {
   "id": 85,
   "name": "Mezoth",
   "sheet": "hero/85.png",
-  "match": "match/085_Mezoth.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/085_Mezoth.webp"
  },
  {
   "id": 86,
   "name": "Ukyo",
   "sheet": "hero/86.png",
-  "match": "match/086_Ukyo.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/086_Ukyo.webp"
  },
  {
   "id": 87,
   "name": "Anoki",
   "sheet": "hero/87.png",
-  "match": "match/087_Anoki.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/087_Anoki.webp"
  },
  {
   "id": 88,
   "name": "Torne",
   "sheet": "hero/88.png",
-  "match": "match/088_Torne.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/088_Torne.webp"
  },
  {
   "id": 89,
   "name": "Flora",
   "sheet": "hero/89.png",
-  "match": "match/089_Flora.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/089_Flora.webp"
  },
  {
   "id": 90,
   "name": "Daimon",
   "sheet": "hero/90.png",
-  "match": "match/090_Daimon.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/090_Daimon.webp"
  },
  {
   "id": 91,
   "name": "Theowyn",
   "sheet": "hero/91.png",
-  "match": "match/091_Theowyn.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/091_Theowyn.webp"
  },
  {
   "id": 92,
   "name": "Ezio",
   "sheet": "hero/92.png",
-  "match": "match/092_Ezio.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/092_Ezio.webp"
  },
  {
   "id": 93,
   "name": "Lucretia",
   "sheet": "hero/93.png",
-  "match": "match/093_Lucretia.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/093_Lucretia.webp"
  },
  {
   "id": 94,
   "name": "Pippa",
   "sheet": "hero/94.png",
-  "match": "match/094_Pippa.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/094_Pippa.webp"
  },
  {
   "id": 95,
   "name": "Prince of Persia",
   "sheet": "hero/95.png",
-  "match": "match/095_Prince_of_Persia.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/095_Prince_of_Persia.webp"
  },
  {
   "id": 96,
   "name": "Zaphrael",
   "sheet": "hero/96.png",
-  "match": "match/096_Zaphrael.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/096_Zaphrael.webp"
  },
  {
   "id": 97,
   "name": "Albedo",
   "sheet": "hero/97.png",
-  "match": "match/097_Albedo.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/097_Albedo.webp"
  },
  {
   "id": 98,
   "name": "Ainz Ooal Gown",
   "sheet": "hero/98.png",
-  "match": "match/098_Ainz_Ooal_Gown.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/098_Ainz_Ooal_Gown.webp"
  },
  {
   "id": 99,
   "name": "Mortas",
   "sheet": "hero/99.png",
-  "match": "match/099_Mortas.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/099_Mortas.webp"
  },
  {
   "id": 100,
   "name": "QUEEN",
   "sheet": "hero/100.png",
-  "match": "match/100_QUEEN.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/100_QUEEN.webp"
  },
  {
   "id": 101,
   "name": "JOKER",
   "sheet": "hero/101.png",
-  "match": "match/101_JOKER.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/101_JOKER.webp"
  },
  {
   "id": 102,
   "name": "Alna",
   "sheet": "hero/102.png",
-  "match": "match/102_Alna.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/102_Alna.webp"
  },
  {
   "id": 103,
   "name": "Kren",
   "sheet": "hero/103.png",
-  "match": "match/103_Kren.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/103_Kren.webp"
  },
  {
   "id": 104,
   "name": "Respen",
   "sheet": "hero/104.png",
-  "match": "match/104_Respen.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/104_Respen.webp"
  },
  {
   "id": 105,
   "name": "Eluard",
   "sheet": "hero/105.png",
-  "match": "match/105_Eluard.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/105_Eluard.webp"
  },
  {
   "id": 106,
   "name": "Raku",
   "sheet": "hero/106.png",
-  "match": "match/106_Raku.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/106_Raku.webp"
  },
  {
   "id": 107,
   "name": "Peggy",
   "sheet": "hero/107.png",
-  "match": "match/107_Peggy.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/107_Peggy.webp"
  },
  {
   "id": 108,
   "name": "Morael",
   "sheet": "hero/108.png",
-  "match": "match/108_Morael.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/108_Morael.webp"
  },
  {
   "id": 109,
   "name": "Desira",
   "sheet": "hero/109.png",
-  "match": "match/109_Desira.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/109_Desira.webp"
  },
  {
   "id": 110,
   "name": "Walker",
   "sheet": "hero/110.png",
-  "match": "match/110_Walker.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/110_Walker.webp"
  },
  {
   "id": 111,
   "name": "Leofric",
   "sheet": "hero/111.png",
-  "match": "match/111_Leofric.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/111_Leofric.webp"
  },
  {
   "id": 112,
   "name": "Merlin",
   "sheet": "hero/112.png",
-  "match": "match/112_Merlin.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/112_Merlin.webp"
  },
  {
   "id": 113,
   "name": "Thali",
   "sheet": "hero/113.png",
-  "match": "match/113_Thali.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/113_Thali.webp"
  },
  {
   "id": 114,
   "name": "Titus",
   "sheet": "hero/114.png",
-  "match": "match/114_Titus.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/114_Titus.webp"
  },
  {
   "id": 115,
   "name": "Hodgkin",
   "sheet": "hero/115.png",
-  "match": "match/115_Hodgkin.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/115_Hodgkin.webp"
  },
  {
   "id": 116,
   "name": "Morrow",
   "sheet": "hero/116.png",
-  "match": "match/116_Morrow.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/116_Morrow.webp"
  },
  {
   "id": 117,
   "name": "Zikis",
   "sheet": "hero/117.png",
-  "match": "match/117_Zikis.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/117_Zikis.webp"
  },
  {
   "id": 118,
   "name": "Granit",
   "sheet": "hero/118.png",
-  "match": "match/118_Granit.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/118_Granit.webp"
  },
  {
   "id": 119,
   "name": "Leonardo",
   "sheet": "hero/119.png",
-  "match": "match/119_Leonardo.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/119_Leonardo.webp"
  },
  {
   "id": 120,
   "name": "Mishka",
   "sheet": "hero/120.png",
-  "match": "match/120_Mishka.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/120_Mishka.webp"
  },
  {
   "id": 121,
   "name": "Haelus",
   "sheet": "hero/121.png",
-  "match": "match/121_Haelus.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/121_Haelus.webp"
  },
  {
   "id": 122,
   "name": "Treznor",
   "sheet": "hero/122.png",
-  "match": "match/122_Treznor.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/122_Treznor.webp"
  },
  {
   "id": 123,
   "name": "Thesku",
   "sheet": "hero/123.png",
-  "match": "match/123_Thesku.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/123_Thesku.webp"
  },
  {
   "id": 124,
   "name": "Awakened Talene",
   "sheet": "hero/124.png",
-  "match": "match/124_Awakened_Talene.webp",
-  "faction": "Celestial",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/124_Awakened_Talene.webp"
  },
  {
   "id": 125,
   "name": "Framton",
   "sheet": "hero/125.png",
-  "match": "match/125_Framton.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/125_Framton.webp"
  },
  {
   "id": 126,
   "name": "Astar",
   "sheet": "hero/126.png",
-  "match": "match/126_Astar.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/126_Astar.webp"
  },
  {
   "id": 127,
   "name": "Scarlet",
   "sheet": "hero/127.png",
-  "match": "match/127_Scarlet.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/127_Scarlet.webp"
  },
  {
   "id": 128,
   "name": "Melusina",
   "sheet": "hero/128.png",
-  "match": "match/128_Melusina.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/128_Melusina.webp"
  },
  {
   "id": 129,
   "name": "Fane",
   "sheet": "hero/129.png",
-  "match": "match/129_Fane.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/129_Fane.webp"
  },
  {
   "id": 130,
   "name": "Awakened Ezizh",
   "sheet": "hero/130.png",
-  "match": "match/130_Awakened_Ezizh.webp",
-  "faction": "Hypogean",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/130_Awakened_Ezizh.webp"
  },
  {
   "id": 131,
   "name": "Alaro",
   "sheet": "hero/131.png",
-  "match": "match/131_Alaro.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/131_Alaro.webp"
  },
  {
   "id": 132,
   "name": "Audrae",
   "sheet": "hero/132.png",
-  "match": "match/132_Audrae.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/132_Audrae.webp"
  },
  {
   "id": 133,
   "name": "Oku",
   "sheet": "hero/133.png",
-  "match": "match/133_Oku.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/133_Oku.webp"
  },
  {
   "id": 134,
   "name": "Awakened Thane",
   "sheet": "hero/134.png",
-  "match": "match/134_Awakened_Thane.webp",
-  "faction": "Lightbearer",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/134_Awakened_Thane.webp"
  },
  {
   "id": 135,
   "name": "Vyloris",
   "sheet": "hero/135.png",
-  "match": "match/135_Vyloris.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/135_Vyloris.webp"
  },
  {
   "id": 136,
   "name": "Sonja",
   "sheet": "hero/136.png",
-  "match": "match/136_Sonja.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/136_Sonja.webp"
  },
  {
   "id": 137,
   "name": "Anasta",
   "sheet": "hero/137.png",
-  "match": "match/137_Anasta.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/137_Anasta.webp"
  },
  {
   "id": 138,
   "name": "Kalene",
   "sheet": "hero/138.png",
-  "match": "match/138_Kalene.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/138_Kalene.webp"
  },
  {
   "id": 139,
   "name": "Awakened Brutus",
   "sheet": "hero/139.png",
-  "match": "match/139_Awakened_Brutus.webp",
-  "faction": "Mauler",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/139_Awakened_Brutus.webp"
  },
  {
   "id": 140,
   "name": "Joan of Arc",
   "sheet": "hero/140.png",
-  "match": "match/140_Joan_of_Arc.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/140_Joan_of_Arc.webp"
  },
  {
   "id": 141,
   "name": "Eorin",
   "sheet": "hero/141.png",
-  "match": "match/141_Eorin.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/141_Eorin.webp"
  },
  {
   "id": 142,
   "name": "Tarnos",
   "sheet": "hero/142.png",
-  "match": "match/142_Tarnos.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/142_Tarnos.webp"
  },
  {
   "id": 143,
   "name": "Awakened Solise",
   "sheet": "hero/143.png",
-  "match": "match/143_Awakened_Solise.webp",
-  "faction": "Wilder",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/143_Awakened_Solise.webp"
  },
  {
   "id": 144,
   "name": "Geralt",
   "sheet": "hero/144.png",
-  "match": "match/144_Geralt.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/144_Geralt.webp"
  },
  {
   "id": 145,
   "name": "Yennefer",
   "sheet": "hero/145.png",
-  "match": "match/145_Yennefer.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/145_Yennefer.webp"
  },
  {
   "id": 146,
   "name": "Canisa & Ruke",
   "sheet": "hero/146.png",
-  "match": "match/146_Canisa__Ruke.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/146_Canisa__Ruke.webp"
  },
  {
   "id": 147,
   "name": "Nevanthi",
   "sheet": "hero/147.png",
-  "match": "match/147_Nevanthi.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/147_Nevanthi.webp"
  },
  {
   "id": 148,
   "name": "Awakened Baden",
   "sheet": "hero/148.png",
-  "match": "match/148_Awakened_Baden.webp",
-  "faction": "Graveborn",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/148_Awakened_Baden.webp"
  },
  {
   "id": 149,
   "name": "Salaki",
   "sheet": "hero/149.png",
-  "match": "match/149_Salaki.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/149_Salaki.webp"
  },
  {
   "id": 150,
   "name": "Palmer",
   "sheet": "hero/150.png",
-  "match": "match/150_Palmer.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/150_Palmer.webp"
  },
  {
   "id": 151,
   "name": "Veithael",
   "sheet": "hero/151.png",
-  "match": "match/151_Veithael.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/151_Veithael.webp"
  },
  {
   "id": 152,
   "name": "Mulan",
   "sheet": "hero/152.png",
-  "match": "match/152_Mulan.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/152_Mulan.webp"
  },
  {
   "id": 153,
   "name": "Awakened Belinda",
   "sheet": "hero/153.png",
-  "match": "match/153_Awakened_Belinda.webp",
-  "faction": "Lightbearer",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/153_Awakened_Belinda.webp"
  },
  {
   "id": 154,
   "name": "Tamrus",
   "sheet": "hero/154.png",
-  "match": "match/154_Tamrus.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/154_Tamrus.webp"
  },
  {
   "id": 155,
   "name": "Olgath",
   "sheet": "hero/155.png",
-  "match": "match/155_Olgath.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/155_Olgath.webp"
  },
  {
   "id": 156,
   "name": "Edwin",
   "sheet": "hero/156.png",
-  "match": "match/156_Edwin.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/156_Edwin.webp"
  },
  {
   "id": 157,
   "name": "Maetria",
   "sheet": "hero/157.png",
-  "match": "match/157_Maetria.webp",
-  "faction": "Hypogean",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/157_Maetria.webp"
  },
  {
   "id": 158,
   "name": "Crassio",
   "sheet": "hero/158.png",
-  "match": "match/158_Crassio.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/158_Crassio.webp"
  },
  {
   "id": 159,
   "name": "Emilia",
   "sheet": "hero/159.png",
-  "match": "match/159_Emilia.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/159_Emilia.webp"
  },
  {
   "id": 160,
   "name": "Rem",
   "sheet": "hero/160.png",
-  "match": "match/160_Rem.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/160_Rem.webp"
  },
  {
   "id": 161,
   "name": "Awakened Athalia",
   "sheet": "hero/161.png",
-  "match": "match/161_Awakened_Athalia.webp",
-  "faction": "Celestial",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/161_Awakened_Athalia.webp"
  },
  {
   "id": 162,
   "name": "Ginneas",
   "sheet": "hero/162.png",
-  "match": "match/162_Ginneas.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/162_Ginneas.webp"
  },
  {
   "id": 163,
   "name": "Daemia",
   "sheet": "hero/163.png",
-  "match": "match/163_Daemia.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/163_Daemia.webp"
  },
  {
   "id": 164,
   "name": "Trishea",
   "sheet": "hero/164.png",
-  "match": "match/164_Trishea.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/164_Trishea.webp"
  },
  {
   "id": 165,
   "name": "Awakened Safiya",
   "sheet": "hero/165.png",
-  "match": "match/165_Awakened_Safiya.webp",
-  "faction": "Mauler",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/165_Awakened_Safiya.webp"
  },
  {
   "id": 166,
   "name": "Ivan",
   "sheet": "hero/166.png",
-  "match": "match/166_Ivan.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/166_Ivan.webp"
  },
  {
   "id": 167,
   "name": "Naroko",
   "sheet": "hero/167.png",
-  "match": "match/167_Naroko.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/167_Naroko.webp"
  },
  {
   "id": 168,
   "name": "Lucilla",
   "sheet": "hero/168.png",
-  "match": "match/168_Lucilla.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/168_Lucilla.webp"
  },
  {
   "id": 169,
   "name": "Liberta",
   "sheet": "hero/169.png",
-  "match": "match/169_Liberta.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/169_Liberta.webp"
  },
  {
   "id": 170,
   "name": "Awakened Lyca",
   "sheet": "hero/170.png",
-  "match": "match/170_Awakened_Lyca.webp",
-  "faction": "Wilder",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/170_Awakened_Lyca.webp"
  },
  {
   "id": 171,
   "name": "Jerome",
   "sheet": "hero/171.png",
-  "match": "match/171_Jerome.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/171_Jerome.webp"
  },
  {
   "id": 172,
   "name": "Robin Hood",
   "sheet": "hero/172.png",
-  "match": "match/172_Robin_Hood.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/172_Robin_Hood.webp"
  },
  {
   "id": 173,
   "name": "Awakened Shemira",
   "sheet": "hero/173.png",
-  "match": "match/173_Awakened_Shemira.webp",
-  "faction": "Graveborn",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/173_Awakened_Shemira.webp"
  },
  {
   "id": 174,
   "name": "Lady Simona",
   "sheet": "hero/174.png",
-  "match": "match/174_Lady_Simona.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/174_Lady_Simona.webp"
  },
  {
   "id": 175,
   "name": "Lavatune",
   "sheet": "hero/175.png",
-  "match": "match/175_Lavatune.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/175_Lavatune.webp"
  },
  {
   "id": 176,
   "name": "Vika",
   "sheet": "hero/176.png",
-  "match": "match/176_Vika.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/176_Vika.webp"
  },
  {
   "id": 177,
   "name": "Gavus",
   "sheet": "hero/177.png",
-  "match": "match/177_Gavus.webp",
-  "faction": "Celestial",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/177_Gavus.webp"
  },
  {
   "id": 178,
   "name": "Eugene",
   "sheet": "hero/178.png",
-  "match": "match/178_Eugene.webp",
-  "faction": "Hypogean",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/178_Eugene.webp"
  },
  {
   "id": 179,
   "name": "Atheus",
   "sheet": "hero/179.png",
-  "match": "match/179_Atheus.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/179_Atheus.webp"
  },
  {
   "id": 180,
   "name": "Malkrie",
   "sheet": "hero/180.png",
-  "match": "match/180_Malkrie.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/180_Malkrie.webp"
  },
  {
   "id": 181,
   "name": "Awakened Lucius",
   "sheet": "hero/181.png",
-  "match": "match/181_Awakened_Lucius.webp",
-  "faction": "Lightbearer",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/181_Awakened_Lucius.webp"
  },
  {
   "id": 182,
   "name": "Adrian & Elyse",
   "sheet": "hero/182.png",
-  "match": "match/182_Adrian__Elyse.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/182_Adrian__Elyse.webp"
  },
  {
   "id": 183,
   "name": "Bronn",
   "sheet": "hero/183.png",
-  "match": "match/183_Bronn.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/183_Bronn.webp"
  },
  {
   "id": 184,
   "name": "Kalthin",
   "sheet": "hero/184.png",
-  "match": "match/184_Kalthin.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/184_Kalthin.webp"
  },
  {
   "id": 185,
   "name": "Hildwin",
   "sheet": "hero/185.png",
-  "match": "match/185_Hildwin.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/185_Hildwin.webp"
  },
  {
   "id": 186,
   "name": "Awakened Gwyneth",
   "sheet": "hero/186.png",
-  "match": "match/186_Awakened_Gwyneth.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/186_Awakened_Gwyneth.webp"
  },
  {
   "id": 187,
   "name": "Nyla",
   "sheet": "hero/187.png",
-  "match": "match/187_Nyla.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/187_Nyla.webp"
  },
  {
   "id": 188,
   "name": "Pulina",
   "sheet": "hero/188.png",
-  "match": "match/188_Pulina.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/188_Pulina.webp"
  },
  {
   "id": 189,
   "name": "Cassius",
   "sheet": "hero/189.png",
-  "match": "match/189_Cassius.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/189_Cassius.webp"
  },
  {
   "id": 190,
   "name": "Gourgue",
   "sheet": "hero/190.png",
-  "match": "match/190_Gourgue.webp",
-  "faction": "Draconis",
-  "rarity": "rare",
-  "class": "Mage"
+  "match": "match/190_Gourgue.webp"
  },
  {
   "id": 191,
   "name": "Draconis Warrior",
   "sheet": "hero/191.png",
-  "match": "match/191_Draconis_Warrior.webp",
-  "faction": "Draconis",
-  "rarity": "common",
-  "class": "Warrior"
+  "match": "match/191_Draconis_Warrior.webp"
  },
  {
   "id": 192,
   "name": "Draconis Archer",
   "sheet": "hero/192.png",
-  "match": "match/192_Draconis_Archer.webp",
-  "faction": "Draconis",
-  "rarity": "common",
-  "class": "Ranger"
+  "match": "match/192_Draconis_Archer.webp"
  },
  {
   "id": 193,
   "name": "Villanelle",
   "sheet": "hero/193.png",
-  "match": "match/193_Villanelle.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/193_Villanelle.webp"
  },
  {
   "id": 194,
   "name": "Shuna",
   "sheet": "hero/194.png",
-  "match": "match/194_Shuna.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/194_Shuna.webp"
  },
  {
   "id": 195,
   "name": "Rimuru",
   "sheet": "hero/195.png",
-  "match": "match/195_Rimuru.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/195_Rimuru.webp"
  },
  {
   "id": 196,
   "name": "Awakened Antandra",
   "sheet": "hero/196.png",
-  "match": "match/196_Awakened_Antandra.webp",
-  "faction": "Mauler",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/196_Awakened_Antandra.webp"
  },
  {
   "id": 197,
   "name": "Melion",
   "sheet": "hero/197.png",
-  "match": "match/197_Melion.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/197_Melion.webp"
  },
  {
   "id": 198,
   "name": "Raoul",
   "sheet": "hero/198.png",
-  "match": "match/198_Raoul.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/198_Raoul.webp"
  },
  {
   "id": 199,
   "name": "Lan",
   "sheet": "hero/199.png",
-  "match": "match/199_Lan.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/199_Lan.webp"
  },
  {
   "id": 200,
   "name": "Misha",
   "sheet": "hero/200.png",
-  "match": "match/200_Misha.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/200_Misha.webp"
  },
  {
   "id": 201,
   "name": "Awakened Eironn",
   "sheet": "hero/201.png",
-  "match": "match/201_Awakened_Eironn.webp",
-  "faction": "Wilder",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/201_Awakened_Eironn.webp"
  },
  {
   "id": 202,
   "name": "Aurelia",
   "sheet": "hero/202.png",
-  "match": "match/202_Aurelia.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/202_Aurelia.webp"
  },
  {
   "id": 203,
   "name": "Kregor",
   "sheet": "hero/203.png",
-  "match": "match/203_Kregor.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/203_Kregor.webp"
  },
  {
   "id": 204,
   "name": "Randle",
   "sheet": "hero/204.png",
-  "match": "match/204_Randle.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/204_Randle.webp"
  },
  {
   "id": 205,
   "name": "Awakened Thoran",
   "sheet": "hero/205.png",
-  "match": "match/205_Awakened_Thoran.webp",
-  "faction": "Graveborn",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/205_Awakened_Thoran.webp"
  },
  {
   "id": 206,
   "name": "Knox",
   "sheet": "hero/206.png",
-  "match": "match/206_Knox.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/206_Knox.webp"
  },
  {
   "id": 207,
   "name": "Skylan",
   "sheet": "hero/207.png",
-  "match": "match/207_Skylan.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/207_Skylan.webp"
  },
  {
   "id": 208,
   "name": "Gorren",
   "sheet": "hero/208.png",
-  "match": "match/208_Gorren.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/208_Gorren.webp"
  },
  {
   "id": 209,
   "name": "Zohra",
   "sheet": "hero/209.png",
-  "match": "match/209_Zohra.webp",
-  "faction": "Celestial",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/209_Zohra.webp"
  },
  {
   "id": 210,
   "name": "Shalltear Bloodfallen",
   "sheet": "hero/210.png",
-  "match": "match/210_Shalltear_Bloodfallen.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/210_Shalltear_Bloodfallen.webp"
  },
  {
   "id": 211,
   "name": "Sion",
   "sheet": "hero/211.png",
-  "match": "match/211_Sion.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/211_Sion.webp"
  },
  {
   "id": 212,
   "name": "Haelia",
   "sheet": "hero/212.png",
-  "match": "match/212_Haelia.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/212_Haelia.webp"
  },
  {
   "id": 213,
   "name": "Mira",
   "sheet": "hero/213.png",
-  "match": "match/213_Mira.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/213_Mira.webp"
  },
  {
   "id": 214,
   "name": "Envydiel",
   "sheet": "hero/214.png",
-  "match": "match/214_Envydiel.webp",
-  "faction": "Hypogean",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/214_Envydiel.webp"
  },
  {
   "id": 215,
   "name": "Lysander",
   "sheet": "hero/215.png",
-  "match": "match/215_Lysander.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/215_Lysander.webp"
  },
  {
   "id": 216,
   "name": "Velufira",
   "sheet": "hero/216.png",
-  "match": "match/216_Velufira.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/216_Velufira.webp"
  },
  {
   "id": 217,
   "name": "Marcille",
   "sheet": "hero/217.png",
-  "match": "match/217_Marcille.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/217_Marcille.webp"
  },
  {
   "id": 218,
   "name": "Laios",
   "sheet": "hero/218.png",
-  "match": "match/218_Laios.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/218_Laios.webp"
  },
  {
   "id": 219,
   "name": "Leviathan",
   "sheet": "hero/219.png",
-  "match": "match/219_Leviathan.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/219_Leviathan.webp"
  },
  {
   "id": 220,
   "name": "Alvida",
   "sheet": "hero/220.png",
-  "match": "match/220_Alvida.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/220_Alvida.webp"
  },
  {
   "id": 221,
   "name": "Awakened Estrilda",
   "sheet": "hero/221.png",
-  "match": "match/221_Awakened_Estrilda.webp",
-  "faction": "Lightbearer",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/221_Awakened_Estrilda.webp"
  },
  {
   "id": 222,
   "name": "Umbriel",
   "sheet": "hero/222.png",
-  "match": "match/222_Umbriel.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/222_Umbriel.webp"
  },
  {
   "id": 223,
   "name": "Serenmira",
   "sheet": "hero/223.png",
-  "match": "match/223_Serenmira.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/223_Serenmira.webp"
  },
  {
   "id": 224,
   "name": "Sung Jinwoo",
   "sheet": "hero/224.png",
-  "match": "match/224_Sung_Jinwoo.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/224_Sung_Jinwoo.webp"
  },
  {
   "id": 225,
   "name": "Cha Hae-in",
   "sheet": "hero/225.png",
-  "match": "match/225_Cha_Hae-in.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/225_Cha_Hae-in.webp"
  },
  {
   "id": 226,
   "name": "Kaelon",
   "sheet": "hero/226.png",
-  "match": "match/226_Kaelon.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/226_Kaelon.webp"
  },
  {
   "id": 227,
   "name": "Talimar",
   "sheet": "hero/227.png",
-  "match": "match/227_Talimar.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/227_Talimar.webp"
  },
  {
   "id": 228,
   "name": "Awakened Skriath",
   "sheet": "hero/228.png",
-  "match": "match/228_Awakened_Skriath.webp",
-  "faction": "Mauler",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/228_Awakened_Skriath.webp"
  },
  {
   "id": 229,
   "name": "Gorok",
   "sheet": "hero/229.png",
-  "match": "match/229_Gorok.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/229_Gorok.webp"
  },
  {
   "id": 230,
   "name": "Selene",
   "sheet": "hero/230.png",
-  "match": "match/230_Selene.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/230_Selene.webp"
  },
  {
   "id": 231,
   "name": "Begris",
   "sheet": "hero/231.png",
-  "match": "match/231_Begris.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/231_Begris.webp"
  },
  {
   "id": 232,
   "name": "Awakened Fawkes",
   "sheet": "hero/232.png",
-  "match": "match/232_Awakened_Fawkes.webp",
-  "faction": "Graveborn",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/232_Awakened_Fawkes.webp"
  },
  {
   "id": 233,
   "name": "Lethos",
   "sheet": "hero/233.png",
-  "match": "match/233_Lethos.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/233_Lethos.webp"
  },
  {
   "id": 234,
   "name": "Elthara",
   "sheet": "hero/234.png",
-  "match": "match/234_Elthara.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/234_Elthara.webp"
  },
  {
   "id": 235,
   "name": "Tavriel",
   "sheet": "hero/235.png",
-  "match": "match/235_Tavriel.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/235_Tavriel.webp"
  },
  {
   "id": 236,
   "name": "Saitama",
   "sheet": "hero/236.png",
-  "match": "match/236_Saitama.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/236_Saitama.webp"
  },
  {
   "id": 237,
   "name": "Terrible Tornado",
   "sheet": "hero/237.png",
-  "match": "match/237_Terrible_Tornado.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/237_Terrible_Tornado.webp"
  },
  {
   "id": 238,
   "name": "Awakened Pippa",
   "sheet": "hero/238.png",
-  "match": "match/238_Awakened_Pippa.webp",
-  "faction": "Wilder",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/238_Awakened_Pippa.webp"
  },
  {
   "id": 239,
   "name": "Icariel",
   "sheet": "hero/239.png",
-  "match": "match/239_Icariel.webp",
-  "faction": "Wilder",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/239_Icariel.webp"
  },
  {
   "id": 240,
   "name": "Odysseus",
   "sheet": "hero/240.png",
-  "match": "match/240_Odysseus.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/240_Odysseus.webp"
  },
  {
   "id": 241,
   "name": "Harvey",
   "sheet": "hero/241.png",
-  "match": "match/241_Harvey.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/241_Harvey.webp"
  },
  {
   "id": 242,
   "name": "Dracula",
   "sheet": "hero/242.png",
-  "match": "match/242_Dracula.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/242_Dracula.webp"
  },
  {
   "id": 243,
   "name": "Serennia",
   "sheet": "hero/243.png",
-  "match": "match/243_Serennia.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/243_Serennia.webp"
  },
  {
   "id": 244,
   "name": "Hybris",
   "sheet": "hero/244.png",
-  "match": "match/244_Hybris.webp",
-  "faction": "Hypogean",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/244_Hybris.webp"
  },
  {
   "id": 245,
   "name": "Misfortis",
   "sheet": "hero/245.png",
-  "match": "match/245_Misfortis.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/245_Misfortis.webp"
  },
  {
   "id": 246,
   "name": "Severin",
   "sheet": "hero/246.png",
-  "match": "match/246_Severin.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Ranger"
+  "match": "match/246_Severin.webp"
  },
  {
   "id": 247,
   "name": "Judy & Punch",
   "sheet": "hero/247.png",
-  "match": "match/247_Judy__Punch.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/247_Judy__Punch.webp"
  },
  {
   "id": 248,
   "name": "Awakened Eluard",
   "sheet": "hero/248.png",
-  "match": "match/248_Awakened_Eluard.webp",
-  "faction": "Lightbearer",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/248_Awakened_Eluard.webp"
  },
  {
   "id": 249,
   "name": "Trix",
   "sheet": "hero/249.png",
-  "match": "match/249_Trix.webp",
-  "faction": "Hypogean",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/249_Trix.webp"
  },
  {
   "id": 250,
   "name": "Kyno",
   "sheet": "hero/250.png",
-  "match": "match/250_Kyno.webp",
-  "faction": "Draconis",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/250_Kyno.webp"
  },
  {
   "id": 251,
   "name": "Athena",
   "sheet": "hero/251.png",
-  "match": "match/251_Athena.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/251_Athena.webp"
  },
  {
   "id": 252,
   "name": "Medusa",
   "sheet": "hero/252.png",
-  "match": "match/252_Medusa.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/252_Medusa.webp"
  },
  {
   "id": 253,
   "name": "Thalassa",
   "sheet": "hero/253.png",
-  "match": "match/253_Thalassa.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/253_Thalassa.webp"
  },
  {
   "id": 254,
   "name": "Valeri",
   "sheet": "hero/254.png",
-  "match": "match/254_Valeri.webp",
-  "faction": "Mauler",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/254_Valeri.webp"
  },
  {
   "id": 255,
   "name": "Oren",
   "sheet": "hero/255.png",
-  "match": "match/255_Oren.webp",
-  "faction": "Lightbearer",
-  "rarity": "elite",
-  "class": "Ranger"
+  "match": "match/255_Oren.webp"
  },
  {
   "id": 256,
   "name": "Kafka Hibino",
   "sheet": "hero/256.png",
-  "match": "match/256_Kafka_Hibino.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/256_Kafka_Hibino.webp"
  },
  {
   "id": 257,
   "name": "Kikoru Shinomiya",
   "sheet": "hero/257.png",
-  "match": "match/257_Kikoru_Shinomiya.webp",
-  "faction": "Dimensional",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/257_Kikoru_Shinomiya.webp"
  },
  {
   "id": 258,
   "name": "Awakened Theowyn",
   "sheet": "hero/258.png",
-  "match": "match/258_Awakened_Theowyn.webp",
-  "faction": "Graveborn",
-  "rarity": "legendary",
-  "class": "Mage"
+  "match": "match/258_Awakened_Theowyn.webp"
  },
  {
   "id": 259,
   "name": "Greisman",
   "sheet": "hero/259.png",
-  "match": "match/259_Greisman.webp",
-  "faction": "Graveborn",
-  "rarity": "elite",
-  "class": "Mage"
+  "match": "match/259_Greisman.webp"
  },
  {
   "id": 260,
   "name": "Brenna",
   "sheet": "hero/260.png",
-  "match": "match/260_Brenna.webp",
-  "faction": "Draconis",
-  "rarity": "legendary",
-  "class": "Warrior"
+  "match": "match/260_Brenna.webp"
  },
  {
   "id": 261,
   "name": "Fidella",
   "sheet": "hero/261.png",
-  "match": "match/261_Fidella.webp",
-  "faction": "Celestial",
-  "rarity": "elite",
-  "class": "Warrior"
+  "match": "match/261_Fidella.webp"
  }
 ]

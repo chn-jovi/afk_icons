@@ -1,336 +1,262 @@
 [
  {
   "file": "ui/Class_1_Warrior.png",
-  "category": "class",
-  "name": "Class_1_Warrior"
+  "category": "class"
  },
  {
   "file": "ui/Class_2_Tank.png",
-  "category": "class",
-  "name": "Class_2_Tank"
+  "category": "class"
  },
  {
   "file": "ui/Class_3_Ranger.png",
-  "category": "class",
-  "name": "Class_3_Ranger"
+  "category": "class"
  },
  {
   "file": "ui/Class_4_Mage.png",
-  "category": "class",
-  "name": "Class_4_Mage"
+  "category": "class"
  },
  {
   "file": "ui/Class_5_Support.png",
-  "category": "class",
-  "name": "Class_5_Support"
+  "category": "class"
  },
  {
   "file": "ui/Engraving1_E0.png",
-  "category": "engraving",
-  "name": "Engraving1_E0",
-  "set": "Engraving1"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving1_E30.png",
-  "category": "engraving",
-  "name": "Engraving1_E30",
-  "set": "Engraving1"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving1_E60.png",
-  "category": "engraving",
-  "name": "Engraving1_E60",
-  "set": "Engraving1"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving2_E0.png",
-  "category": "engraving",
-  "name": "Engraving2_E0",
-  "set": "Engraving2"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving2_E30.png",
-  "category": "engraving",
-  "name": "Engraving2_E30",
-  "set": "Engraving2"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving2_E60.png",
-  "category": "engraving",
-  "name": "Engraving2_E60",
-  "set": "Engraving2"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving_E0.png",
-  "category": "engraving",
-  "name": "Engraving_E0",
-  "set": "Engraving"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving_E30.png",
-  "category": "engraving",
-  "name": "Engraving_E30",
-  "set": "Engraving"
+  "category": "engraving"
  },
  {
   "file": "ui/Engraving_E60.png",
-  "category": "engraving",
-  "name": "Engraving_E60",
-  "set": "Engraving"
+  "category": "engraving"
  },
  {
   "file": "ui/Equip_T1.png",
-  "category": "equipment",
-  "name": "Equip_T1"
+  "category": "equipment"
  },
  {
   "file": "ui/Equip_T2.png",
-  "category": "equipment",
-  "name": "Equip_T2"
+  "category": "equipment"
  },
  {
   "file": "ui/Equip_T3.png",
-  "category": "equipment",
-  "name": "Equip_T3"
+  "category": "equipment"
  },
  {
   "file": "ui/Equip_T4.png",
-  "category": "equipment",
-  "name": "Equip_T4"
+  "category": "equipment"
  },
  {
   "file": "ui/FI_0.png",
-  "category": "fi",
-  "name": "FI_0"
+  "category": "fi"
  },
  {
   "file": "ui/FI_3.png",
-  "category": "fi",
-  "name": "FI_3"
+  "category": "fi"
  },
  {
   "file": "ui/FI_9.png",
-  "category": "fi",
-  "name": "FI_9"
+  "category": "fi"
  },
  {
   "file": "ui/Faction_1_Lightbearer.png",
-  "category": "faction",
-  "name": "Faction_1_Lightbearer"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_2_Mauler.png",
-  "category": "faction",
-  "name": "Faction_2_Mauler"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_3_Wilder.png",
-  "category": "faction",
-  "name": "Faction_3_Wilder"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_4_Graveborn.png",
-  "category": "faction",
-  "name": "Faction_4_Graveborn"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_5_Celestial.png",
-  "category": "faction",
-  "name": "Faction_5_Celestial"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_6_Hypogean.png",
-  "category": "faction",
-  "name": "Faction_6_Hypogean"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_7_Dimensional.png",
-  "category": "faction",
-  "name": "Faction_7_Dimensional"
+  "category": "faction"
  },
  {
   "file": "ui/Faction_8_Draconis.png",
-  "category": "faction",
-  "name": "Faction_8_Draconis"
+  "category": "faction"
  },
  {
   "file": "ui/Rank_Ascended.png",
-  "category": "ascension",
-  "name": "Rank_Ascended"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Ascended1Star.png",
-  "category": "ascension",
-  "name": "Rank_Ascended1Star"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Ascended2Star.png",
-  "category": "ascension",
-  "name": "Rank_Ascended2Star"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Ascended3Star.png",
-  "category": "ascension",
-  "name": "Rank_Ascended3Star"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Ascended4Star.png",
-  "category": "ascension",
-  "name": "Rank_Ascended4Star"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Ascended5Star.png",
-  "category": "ascension",
-  "name": "Rank_Ascended5Star"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Blank.png",
-  "category": "ascension",
-  "name": "Rank_Blank"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Elite.png",
-  "category": "ascension",
-  "name": "Rank_Elite"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_ElitePlus.png",
-  "category": "ascension",
-  "name": "Rank_ElitePlus"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Legendary.png",
-  "category": "ascension",
-  "name": "Rank_Legendary"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_LegendaryPlus.png",
-  "category": "ascension",
-  "name": "Rank_LegendaryPlus"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_Mythic.png",
-  "category": "ascension",
-  "name": "Rank_Mythic"
+  "category": "ascension"
  },
  {
   "file": "ui/Rank_MythicPlus.png",
-  "category": "ascension",
-  "name": "Rank_MythicPlus"
+  "category": "ascension"
  },
  {
   "file": "ui/SI_0.png",
-  "category": "si",
-  "name": "SI_0"
+  "category": "si"
  },
  {
   "file": "ui/SI_10.png",
-  "category": "si",
-  "name": "SI_10"
+  "category": "si"
  },
  {
   "file": "ui/SI_20.png",
-  "category": "si",
-  "name": "SI_20"
+  "category": "si"
  },
  {
   "file": "ui/SI_30.png",
-  "category": "si",
-  "name": "SI_30"
+  "category": "si"
  },
  {
   "file": "ui/SI_40.png",
-  "category": "si",
-  "name": "SI_40"
+  "category": "si"
  },
  {
   "file": "ui/Summon_Dimensional.png",
-  "category": "summon",
-  "name": "Summon_Dimensional"
+  "category": "summon"
  },
  {
   "file": "ui/Summon_Dragonheart.png",
-  "category": "summon",
-  "name": "Summon_Dragonheart"
+  "category": "summon"
  },
  {
   "file": "ui/Summon_NobleTavern.png",
-  "category": "summon",
-  "name": "Summon_NobleTavern"
+  "category": "summon"
  },
  {
   "file": "ui/Summon_Stargazing.png",
-  "category": "summon",
-  "name": "Summon_Stargazing"
+  "category": "summon"
  },
  {
   "file": "ui/Summon_Time.png",
-  "category": "summon",
-  "name": "Summon_Time"
+  "category": "summon"
  },
  {
   "file": "ui/Summon_Wyrmcrest.png",
-  "category": "summon",
-  "name": "Summon_Wyrmcrest"
+  "category": "summon"
  },
  {
   "file": "ui/Tier_A.png",
-  "category": "tier",
-  "name": "Tier_A"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_Aplus.png",
-  "category": "tier",
-  "name": "Tier_Aplus"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_B.png",
-  "category": "tier",
-  "name": "Tier_B"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_Bplus.png",
-  "category": "tier",
-  "name": "Tier_Bplus"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_C.png",
-  "category": "tier",
-  "name": "Tier_C"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_D.png",
-  "category": "tier",
-  "name": "Tier_D"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_S.png",
-  "category": "tier",
-  "name": "Tier_S"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_SS.png",
-  "category": "tier",
-  "name": "Tier_SS"
+  "category": "tier"
  },
  {
   "file": "ui/Tier_Splus.png",
-  "category": "tier",
-  "name": "Tier_Splus"
+  "category": "tier"
  },
  {
   "file": "ui/Type_1_Strength.png",
-  "category": "type",
-  "name": "Type_1_Strength"
+  "category": "type"
  },
  {
   "file": "ui/Type_2_Agility.png",
-  "category": "type",
-  "name": "Type_2_Agility"
+  "category": "type"
  },
  {
   "file": "ui/Type_3_Intelligence.png",
-  "category": "type",
-  "name": "Type_3_Intelligence"
+  "category": "type"
  }
 ]
