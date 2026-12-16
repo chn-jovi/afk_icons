@@ -1,0 +1,361 @@
+id,name,faction,rarity,class,file
+1,Hogan,Lightbearer,rare,Warrior,001_Hogan.webp
+2,Ira,Wilder,rare,Ranger,002_Ira.webp
+3,Angelo,Lightbearer,rare,Mage,003_Angelo.webp
+4,Estrilda,Lightbearer,elite,Warrior,004_Estrilda.webp
+5,Nemora,Wilder,elite,Mage,005_Nemora.webp
+6,Ogi,Wilder,rare,Warrior,006_Ogi.webp
+7,Arden,Wilder,rare,Mage,007_Arden.webp
+8,Niru,Graveborn,rare,Mage,008_Niru.webp
+9,Brutus,Mauler,elite,Warrior,009_Brutus.webp
+10,Morvus,Lightbearer,rare,Ranger,010_Morvus.webp
+11,Ankhira,Mauler,rare,Mage,011_Ankhira.webp
+12,Golus,Mauler,rare,Warrior,012_Golus.webp
+13,Mirael,Lightbearer,rare,Mage,013_Mirael.webp
+14,Kaz,Wilder,elite,Ranger,014_Kaz.webp
+15,Silvina,Graveborn,rare,Ranger,015_Silvina.webp
+16,Lyca,Wilder,elite,Ranger,016_Lyca.webp
+17,Steixius,Graveborn,common,Warrior,017_Steixius.webp
+18,Merek,Lightbearer,common,Mage,018_Merek.webp
+19,Dreaf,Wilder,common,Mage,019_Dreaf.webp
+20,Belinda,Lightbearer,elite,Mage,020_Belinda.webp
+21,Sezis,Graveborn,common,Warrior,021_Sezis.webp
+22,Ulric,Lightbearer,common,Warrior,022_Ulric.webp
+23,Saveas,Mauler,rare,Ranger,023_Saveas.webp
+24,Vedan,Graveborn,rare,Ranger,024_Vedan.webp
+25,Grezhul,Graveborn,elite,Warrior,025_Grezhul.webp
+26,Khasos,Mauler,elite,Warrior,026_Khasos.webp
+27,Shemira,Graveborn,elite,Mage,027_Shemira.webp
+28,Tasi,Wilder,elite,Mage,028_Tasi.webp
+29,Bloodsnarl,Mauler,common,Warrior,029_Bloodsnarl.webp
+30,Eletha,Wilder,common,Warrior,030_Eletha.webp
+31,Arkadios,Mauler,common,Mage,031_Arkadios.webp
+32,Thoran,Graveborn,elite,Warrior,032_Thoran.webp
+33,Isabella,Graveborn,elite,Mage,033_Isabella.webp
+34,Raine,Lightbearer,elite,Ranger,034_Raine.webp
+35,Vurk,Mauler,elite,Ranger,035_Vurk.webp
+36,Numisu,Mauler,elite,Mage,036_Numisu.webp
+37,Fawkes,Lightbearer,elite,Ranger,037_Fawkes.webp
+38,Skreg,Mauler,elite,Warrior,038_Skreg.webp
+39,Nara,Graveborn,elite,Warrior,039_Nara.webp
+41,Ferael,Graveborn,elite,Ranger,041_Ferael.webp
+42,Ulmus,Wilder,elite,Warrior,042_Ulmus.webp
+43,Warek,Mauler,elite,Warrior,043_Warek.webp
+44,Lucius,Lightbearer,elite,Warrior,044_Lucius.webp
+45,Thane,Lightbearer,elite,Ranger,045_Thane.webp
+46,Seirus,Wilder,elite,Warrior,046_Seirus.webp
+47,Antandra,Mauler,elite,Ranger,047_Antandra.webp
+48,Eironn,Wilder,elite,Ranger,048_Eironn.webp
+49,Baden,Graveborn,elite,Ranger,049_Baden.webp
+50,Hendrik,Lightbearer,elite,Warrior,050_Hendrik.webp
+51,Safiya,Mauler,elite,Mage,051_Safiya.webp
+52,Rowan,Lightbearer,elite,Mage,052_Rowan.webp
+54,Satrana,Mauler,elite,Mage,054_Satrana.webp
+55,Athalia,Celestial,elite,Ranger,055_Athalia.webp
+56,Ezizh,Hypogean,elite,Warrior,056_Ezizh.webp
+57,Gorvo,Wilder,elite,Warrior,057_Gorvo.webp
+58,Kelthur,Graveborn,elite,Ranger,058_Kelthur.webp
+59,Mehira,Hypogean,elite,Mage,059_Mehira.webp
+60,Gwyneth,Lightbearer,elite,Warrior,060_Gwyneth.webp
+61,Rosaline,Lightbearer,elite,Mage,061_Rosaline.webp
+62,Elijah & Lailah,Celestial,elite,Mage,062_Elijah__Lailah.webp
+63,Silas,Graveborn,elite,Mage,063_Silas.webp
+64,Zolrath,Hypogean,elite,Ranger,064_Zolrath.webp
+65,Lorsan,Wilder,elite,Mage,065_Lorsan.webp
+66,Cecilia,Lightbearer,elite,Ranger,066_Cecilia.webp
+67,Oden,Graveborn,elite,Mage,067_Oden.webp
+68,Rigby,Lightbearer,elite,Warrior,068_Rigby.webp
+69,Orthros,Celestial,elite,Warrior,069_Orthros.webp
+70,Tidus,Mauler,elite,Ranger,070_Tidus.webp
+71,Izold,Graveborn,elite,Warrior,071_Izold.webp
+72,Oscar,Lightbearer,elite,Ranger,072_Oscar.webp
+73,Talene,Celestial,elite,Ranger,073_Talene.webp
+74,Saurus,Wilder,elite,Warrior,074_Saurus.webp
+75,Nakoruru,Dimensional,elite,Ranger,075_Nakoruru.webp
+76,Khazard,Hypogean,elite,Mage,076_Khazard.webp
+77,Drez,Mauler,elite,Ranger,077_Drez.webp
+78,Arthur,Dimensional,elite,Warrior,078_Arthur.webp
+80,Solise,Wilder,elite,Mage,080_Solise.webp
+83,Skriath,Mauler,elite,Mage,083_Skriath.webp
+84,Wu Kong,Celestial,elite,Warrior,084_Wu_Kong.webp
+85,Mezoth,Hypogean,elite,Warrior,085_Mezoth.webp
+86,Ukyo,Dimensional,elite,Ranger,086_Ukyo.webp
+87,Anoki,Mauler,elite,Warrior,087_Anoki.webp
+88,Torne,Graveborn,elite,Warrior,088_Torne.webp
+89,Flora,Celestial,elite,Mage,089_Flora.webp
+90,Daimon,Graveborn,elite,Warrior,090_Daimon.webp
+91,Theowyn,Graveborn,elite,Ranger,091_Theowyn.webp
+92,Ezio,Dimensional,elite,Ranger,092_Ezio.webp
+93,Lucretia,Hypogean,elite,Ranger,093_Lucretia.webp
+94,Pippa,Wilder,elite,Mage,094_Pippa.webp
+95,Prince of Persia,Dimensional,elite,Ranger,095_Prince_of_Persia.webp
+96,Zaphrael,Celestial,elite,Mage,096_Zaphrael.webp
+97,Albedo,Dimensional,elite,Warrior,097_Albedo.webp
+98,Ainz Ooal Gown,Dimensional,elite,Mage,098_Ainz_Ooal_Gown.webp
+99,Mortas,Hypogean,elite,Ranger,099_Mortas.webp
+100,QUEEN,Dimensional,elite,Warrior,100_QUEEN.webp
+101,JOKER,Dimensional,elite,Ranger,101_JOKER.webp
+102,Alna,Celestial,elite,Ranger,102_Alna.webp
+103,Kren,Mauler,elite,Ranger,103_Kren.webp
+104,Respen,Wilder,elite,Ranger,104_Respen.webp
+105,Eluard,Lightbearer,elite,Mage,105_Eluard.webp
+106,Raku,Wilder,elite,Ranger,106_Raku.webp
+107,Peggy,Lightbearer,elite,Mage,107_Peggy.webp
+108,Morael,Celestial,elite,Mage,108_Morael.webp
+109,Desira,Graveborn,elite,Mage,109_Desira.webp
+110,Walker,Lightbearer,elite,Warrior,110_Walker.webp
+111,Leofric,Hypogean,elite,Mage,111_Leofric.webp
+112,Merlin,Dimensional,elite,Mage,112_Merlin.webp
+113,Thali,Mauler,elite,Mage,113_Thali.webp
+114,Titus,Celestial,elite,Warrior,114_Titus.webp
+115,Hodgkin,Graveborn,elite,Warrior,115_Hodgkin.webp
+116,Morrow,Lightbearer,elite,Mage,116_Morrow.webp
+117,Zikis,Hypogean,elite,Ranger,117_Zikis.webp
+118,Granit,Mauler,elite,Warrior,118_Granit.webp
+119,Leonardo,Dimensional,elite,Mage,119_Leonardo.webp
+120,Mishka,Wilder,elite,Warrior,120_Mishka.webp
+121,Haelus,Celestial,elite,Mage,121_Haelus.webp
+122,Treznor,Graveborn,elite,Ranger,122_Treznor.webp
+123,Thesku,Mauler,elite,Mage,123_Thesku.webp
+124,Awakened Talene,Celestial,legendary,Mage,124_Awakened_Talene.webp
+125,Framton,Hypogean,elite,Ranger,125_Framton.webp
+126,Astar,Wilder,elite,Mage,126_Astar.webp
+127,Scarlet,Lightbearer,elite,Mage,127_Scarlet.webp
+128,Melusina,Dimensional,elite,Mage,128_Melusina.webp
+129,Fane,Graveborn,elite,Ranger,129_Fane.webp
+130,Awakened Ezizh,Hypogean,legendary,Mage,130_Awakened_Ezizh.webp
+131,Alaro,Mauler,elite,Ranger,131_Alaro.webp
+132,Audrae,Celestial,elite,Ranger,132_Audrae.webp
+133,Oku,Wilder,elite,Warrior,133_Oku.webp
+134,Awakened Thane,Lightbearer,legendary,Ranger,134_Awakened_Thane.webp
+135,Vyloris,Hypogean,elite,Mage,135_Vyloris.webp
+136,Sonja,Lightbearer,elite,Ranger,136_Sonja.webp
+137,Anasta,Mauler,elite,Warrior,137_Anasta.webp
+138,Kalene,Graveborn,elite,Mage,138_Kalene.webp
+139,Awakened Brutus,Mauler,legendary,Warrior,139_Awakened_Brutus.webp
+140,Joan of Arc,Dimensional,elite,Warrior,140_Joan_of_Arc.webp
+141,Eorin,Wilder,elite,Ranger,141_Eorin.webp
+142,Tarnos,Celestial,elite,Warrior,142_Tarnos.webp
+143,Awakened Solise,Wilder,legendary,Mage,143_Awakened_Solise.webp
+144,Geralt,Dimensional,elite,Ranger,144_Geralt.webp
+145,Yennefer,Dimensional,elite,Mage,145_Yennefer.webp
+146,Canisa & Ruke,Hypogean,elite,Warrior,146_Canisa__Ruke.webp
+147,Nevanthi,Wilder,elite,Mage,147_Nevanthi.webp
+148,Awakened Baden,Graveborn,legendary,Warrior,148_Awakened_Baden.webp
+149,Salaki,Mauler,elite,Mage,149_Salaki.webp
+150,Palmer,Lightbearer,elite,Mage,150_Palmer.webp
+151,Veithael,Celestial,elite,Ranger,151_Veithael.webp
+152,Mulan,Dimensional,elite,Ranger,152_Mulan.webp
+153,Awakened Belinda,Lightbearer,legendary,Mage,153_Awakened_Belinda.webp
+154,Tamrus,Wilder,elite,Ranger,154_Tamrus.webp
+155,Olgath,Hypogean,elite,Ranger,155_Olgath.webp
+156,Edwin,Graveborn,elite,Warrior,156_Edwin.webp
+157,Awakened Maetria,Hypogean,legendary,Mage,157_Awakened_Maetria.webp
+158,Crassio,Mauler,elite,Ranger,158_Crassio.webp
+159,Emilia,Dimensional,elite,Mage,159_Emilia.webp
+160,Rem,Dimensional,elite,Warrior,160_Rem.webp
+161,Awakened Athalia,Celestial,legendary,Ranger,161_Awakened_Athalia.webp
+162,Ginneas,Lightbearer,elite,Warrior,162_Ginneas.webp
+163,Daemia,Celestial,elite,Mage,163_Daemia.webp
+164,Trishea,Wilder,elite,Mage,164_Trishea.webp
+165,Awakened Safiya,Mauler,legendary,Mage,165_Awakened_Safiya.webp
+166,Ivan,Graveborn,elite,Mage,166_Ivan.webp
+167,Naroko,Mauler,elite,Warrior,167_Naroko.webp
+168,Lucilla,Hypogean,elite,Warrior,168_Lucilla.webp
+169,Liberta,Celestial,elite,Mage,169_Liberta.webp
+170,Awakened Lyca,Wilder,legendary,Ranger,170_Awakened_Lyca.webp
+171,Jerome,Lightbearer,elite,Warrior,171_Jerome.webp
+172,Robin Hood,Dimensional,elite,Ranger,172_Robin_Hood.webp
+173,Awakened Shemira,Graveborn,legendary,Mage,173_Awakened_Shemira.webp
+174,Lady Simona,Graveborn,elite,Mage,174_Lady_Simona.webp
+175,Lavatune,Hypogean,elite,Mage,175_Lavatune.webp
+176,Vika,Mauler,elite,Mage,176_Vika.webp
+177,Awakened Gavus,Celestial,legendary,Mage,177_Awakened_Gavus.webp
+178,Awakened Eugene,Hypogean,legendary,Mage,178_Awakened_Eugene.webp
+179,Atheus,Wilder,elite,Mage,179_Atheus.webp
+180,Malkrie,Celestial,elite,Ranger,180_Malkrie.webp
+181,Awakened Lucius,Lightbearer,legendary,Warrior,181_Awakened_Lucius.webp
+182,Adrian & Elyse,Lightbearer,elite,Ranger,182_Adrian__Elyse.webp
+183,Bronn,Graveborn,elite,Warrior,183_Bronn.webp
+184,Kalthin,Hypogean,elite,Warrior,184_Kalthin.webp
+185,Hildwin,Draconis,legendary,Mage,185_Hildwin.webp
+186,Gwyneth,Draconis,legendary,Warrior,186_Gwyneth.webp
+187,Nyla,Draconis,elite,Mage,187_Nyla.webp
+188,Pulina,Draconis,elite,Ranger,188_Pulina.webp
+189,Cassius,Draconis,elite,Mage,189_Cassius.webp
+190,Gourgue,Draconis,rare,Mage,190_Gourgue.webp
+191,Draconis Warrior,Draconis,common,Warrior,191_Draconis_Warrior.webp
+192,Draconis Archer,Draconis,common,Ranger,192_Draconis_Archer.webp
+193,Villanelle,Mauler,elite,Ranger,193_Villanelle.webp
+194,Shuna,Dimensional,elite,Mage,194_Shuna.webp
+195,Rimuru,Dimensional,elite,Mage,195_Rimuru.webp
+196,Awakened Antandra,Mauler,legendary,Ranger,196_Awakened_Antandra.webp
+197,Melion,Draconis,elite,Mage,197_Melion.webp
+198,Raoul,Lightbearer,elite,Mage,198_Raoul.webp
+199,Lan,Draconis,legendary,Mage,199_Lan.webp
+200,Misha,Wilder,elite,Mage,200_Misha.webp
+201,Awakened Eironn,Wilder,legendary,Ranger,201_Awakened_Eironn.webp
+202,Aurelia,Celestial,elite,Mage,202_Aurelia.webp
+203,Kregor,Draconis,elite,Warrior,203_Kregor.webp
+204,Randle,Graveborn,elite,Ranger,204_Randle.webp
+205,Awakened Thoran,Graveborn,legendary,Warrior,205_Awakened_Thoran.webp
+206,Knox,Hypogean,elite,Mage,206_Knox.webp
+207,Skylan,Draconis,legendary,Ranger,207_Skylan.webp
+208,Gorren,Mauler,elite,Ranger,208_Gorren.webp
+209,Awakened Zohra,Celestial,legendary,Mage,209_Awakened_Zohra.webp
+210,Shalltear Bloodfallen,Dimensional,elite,Warrior,210_Shalltear_Bloodfallen.webp
+211,Sion,Draconis,elite,Ranger,211_Sion.webp
+212,Haelia,Draconis,legendary,Warrior,212_Haelia.webp
+213,Mira,Graveborn,elite,Mage,213_Mira.webp
+214,Awakened Envydiel,Hypogean,legendary,Ranger,214_Awakened_Envydiel.webp
+215,Lysander,Celestial,elite,Ranger,215_Lysander.webp
+216,Velufira,Draconis,elite,Mage,216_Velufira.webp
+217,Marcille,Dimensional,elite,Mage,217_Marcille.webp
+218,Laios,Dimensional,elite,Warrior,218_Laios.webp
+219,Leviathan,Draconis,legendary,Warrior,219_Leviathan.webp
+220,Alvida,Lightbearer,elite,Warrior,220_Alvida.webp
+221,Awakened Estrilda,Lightbearer,legendary,Warrior,221_Awakened_Estrilda.webp
+222,Umbriel,Draconis,elite,Ranger,222_Umbriel.webp
+223,Serenmira,Hypogean,elite,Mage,223_Serenmira.webp
+224,Sung Jinwoo,Dimensional,elite,Ranger,224_Sung_Jinwoo.webp
+225,Cha Hae-in,Dimensional,elite,Warrior,225_Cha_Hae-in.webp
+226,Kaelon,Draconis,legendary,Ranger,226_Kaelon.webp
+227,Talimar,Mauler,elite,Mage,227_Talimar.webp
+228,Awakened Skriath,Mauler,legendary,Mage,228_Awakened_Skriath.webp
+229,Gorok,Wilder,elite,Warrior,229_Gorok.webp
+230,Selene,Celestial,elite,Mage,230_Selene.webp
+231,Begris,Draconis,elite,Warrior,231_Begris.webp
+232,Awakened Fawkes,Graveborn,legendary,Mage,232_Awakened_Fawkes.webp
+233,Lethos,Graveborn,elite,Ranger,233_Lethos.webp
+234,Elthara,Draconis,legendary,Mage,234_Elthara.webp
+235,Tavriel,Draconis,elite,Mage,235_Tavriel.webp
+236,Saitama,Dimensional,elite,Warrior,236_Saitama.webp
+237,Terrible Tornado,Dimensional,elite,Mage,237_Terrible_Tornado.webp
+238,Awakened Pippa,Wilder,legendary,Mage,238_Awakened_Pippa.webp
+239,Icariel,Wilder,elite,Ranger,239_Icariel.webp
+240,Odysseus,Draconis,legendary,Warrior,240_Odysseus.webp
+241,Harvey,Hypogean,elite,Warrior,241_Harvey.webp
+242,Dracula,Dimensional,elite,Mage,242_Dracula.webp
+243,Serennia,Draconis,elite,Ranger,243_Serennia.webp
+244,Awakened Hybris,Hypogean,legendary,Warrior,244_Awakened_Hybris.webp
+245,Misfortis,Celestial,elite,Mage,245_Misfortis.webp
+246,Severin,Draconis,legendary,Ranger,246_Severin.webp
+247,Judy & Punch,Dimensional,elite,Mage,247_Judy__Punch.webp
+248,Awakened Eluard,Lightbearer,legendary,Mage,248_Awakened_Eluard.webp
+249,Trix,Hypogean,elite,Ranger,249_Trix.webp
+250,Kyno,Draconis,elite,Warrior,250_Kyno.webp
+251,Athena,Dimensional,elite,Warrior,251_Athena.webp
+252,Medusa,Dimensional,elite,Ranger,252_Medusa.webp
+253,Thalassa,Draconis,legendary,Mage,253_Thalassa.webp
+254,Valeri,Mauler,elite,Warrior,254_Valeri.webp
+255,Oren,Lightbearer,elite,Ranger,255_Oren.webp
+256,Kafka Hibino,Dimensional,elite,Warrior,256_Kafka_Hibino.webp
+257,Kikoru Shinomiya,Dimensional,elite,Warrior,257_Kikoru_Shinomiya.webp
+258,Awakened Theowyn,Graveborn,legendary,Mage,258_Awakened_Theowyn.webp
+259,Greisman,Graveborn,elite,Mage,259_Greisman.webp
+260,Brenna,Draconis,legendary,Warrior,260_Brenna.webp
+261,Fidella,Celestial,elite,Warrior,261_Fidella.webp
+262,Hestia,Dimensional,elite,Mage,262_Hestia.webp
+263,Ais Wallenstein,Dimensional,elite,Ranger,263_Ais_Wallenstein.webp
+1003,Kane,Hypogean,,Warrior,1003_Kane.webp
+1004,Hypogean Mage,Hypogean,,Mage,1004_Hypogean_Mage.webp
+1005,Hypogean Elite,Hypogean,,Warrior,1005_Hypogean_Elite.webp
+1006,Wrizz,Mauler,,Warrior,1006_Wrizz.webp
+1007,Soren,Graveborn,,Warrior,1007_Soren.webp
+1008,Fledgling Fiends,Hypogean,,Mage,1008_Fledgling_Fiends.webp
+1012,Demonic Nemora,Hypogean,,Mage,1012_Demonic_Nemora.webp
+1014,Dwarven Bombardier,Lightbearer,,Ranger,1014_Dwarven_Bombardier.webp
+1015,Dwarven Pulverizer,Lightbearer,,Warrior,1015_Dwarven_Pulverizer.webp
+1016,Ice Shemira,Graveborn,,Mage,1016_Ice_Shemira.webp
+1017,Burning Brute,Dimensional,,Ranger,1017_Burning_Brute.webp
+1022,Arden,Wilder,,Mage,1022_Arden.webp
+1023,Azmonath,Hypogean,,Mage,1023_Azmonath.webp
+1024,Gouldos,Hypogean,,Mage,1024_Gouldos.webp
+1025,Idre,Graveborn,,Mage,1025_Idre.webp
+1031,Adrax,Dimensional,,Mage,1031_Adrax.webp
+1032,Adrax,Dimensional,,Mage,1032_Adrax.webp
+1034,Ezizh,Dimensional,,Mage,1034_Ezizh.webp
+1044,The Balancer,Hypogean,,Mage,1044_The_Balancer.webp
+1048,Arbiter of Chaos,Hypogean,,Mage,1048_Arbiter_of_Chaos.webp
+1060,Oleus,Dimensional,,Mage,1060_Oleus.webp
+1061,Oleus,Dimensional,,Mage,1061_Oleus.webp
+1062,Wrizz,Mauler,,Warrior,1062_Wrizz.webp
+1067,Dalax,Dimensional,,Mage,1067_Dalax.webp
+1068,Dalax,Dimensional,,Mage,1068_Dalax.webp
+1074,Marsha,Dimensional,,Mage,1074_Marsha.webp
+1075,Dune Destroyer,Dimensional,,Mage,1075_Dune_Destroyer.webp
+1083,Swamp Corruptor,Dimensional,,Mage,1083_Swamp_Corruptor.webp
+1092,Raven Whisperer,Hypogean,,Mage,1092_Raven_Whisperer.webp
+1098,Fortune Firecrackers,Dimensional,,Warrior,1098_Fortune_Firecrackers.webp
+1099,Lioness Guard,Dimensional,,Mage,1099_Lioness_Guard.webp
+1100,Lion Guard,Dimensional,,Ranger,1100_Lion_Guard.webp
+1105,Clawlossus,Dimensional,,Mage,1105_Clawlossus.webp
+1115,The Fire Daemon,Dimensional,,Mage,1115_The_Fire_Daemon.webp
+1122,Duskwailer,Graveborn,,Mage,1122_Duskwailer.webp
+1123,Mask Curator,Hypogean,,Mage,1123_Mask_Curator.webp
+1124,Soul Hound,Dimensional,,Mage,1124_Soul_Hound.webp
+1125,Demonic Puppet,Hypogean,,Mage,1125_Demonic_Puppet.webp
+1127,The Light Martyr,Hypogean,,Mage,1127_The_Light_Martyr.webp
+1128,Sky Serpent,Dimensional,,Mage,1128_Sky_Serpent.webp
+1138,Mirror Demon,Hypogean,,Mage,1138_Mirror_Demon.webp
+1139,Mirror Demon,Hypogean,,Mage,1139_Mirror_Demon.webp
+1141,Raging Cannon,Hypogean,,Mage,1141_Raging_Cannon.webp
+1148,Morgana,Celestial,,Mage,1148_Morgana.webp
+1149,Morass Diabolus,Hypogean,,Mage,1149_Morass_Diabolus.webp
+1150,Conrad,Hypogean,,Mage,1150_Conrad.webp
+1161,Darkness Rising,Dimensional,,Mage,1161_Darkness_Rising.webp
+1163,Ossivorous Spore,Dimensional,,Mage,1163_Ossivorous_Spore.webp
+1164,Cruel Crow,Hypogean,,Mage,1164_Cruel_Crow.webp
+1168,Asmogus,Hypogean,,Mage,1168_Asmogus.webp
+1173,Soulchain Knight,Dimensional,,Mage,1173_Soulchain_Knight.webp
+1174,Bloodvine Wraith,Hypogean,,Mage,1174_Bloodvine_Wraith.webp
+1175,Wraith Reaver,Hypogean,,Mage,1175_Wraith_Reaver.webp
+1182,Abyssal Murmur,Dimensional,,Mage,1182_Abyssal_Murmur.webp
+1183,Abyssal Maestro,Dimensional,,Mage,1183_Abyssal_Maestro.webp
+1187,Astral Devourer,Hypogean,,Mage,1187_Astral_Devourer.webp
+1190,Fractured Fool,Dimensional,,Mage,1190_Fractured_Fool.webp
+1191,Abyssal Murmur,Dimensional,,Mage,1191_Abyssal_Murmur.webp
+1192,Crimsonflame Forgemaster,Hypogean,,Mage,1192_Crimsonflame_Forgemaster.webp
+1194,Sky Serpent,Dimensional,,Mage,1194_Sky_Serpent.webp
+1199,Nightmare Weaver,Dimensional,,Mage,1199_Nightmare_Weaver.webp
+1201,Chimewarden,Dimensional,,Mage,1201_Chimewarden.webp
+1212,Blighted Seraph,Dimensional,,Mage,1212_Blighted_Seraph.webp
+1219,Soulweaver,Dimensional,,Mage,1219_Soulweaver.webp
+1227,Dual-Mantle,Dimensional,,Mage,1227_Dual-Mantle.webp
+1228,Cindercrow Specter,Hypogean,,Mage,1228_Cindercrow_Specter.webp
+1234,Netherspinner,Dimensional,,Mage,1234_Netherspinner.webp
+1249,Ashen Prophet,Hypogean,,Mage,1249_Ashen_Prophet.webp
+1267,Plaguebound Knight,Hypogean,,Mage,1267_Plaguebound_Knight.webp
+1270,Great Sandmaw,Dimensional,,Mage,1270_Great_Sandmaw.webp
+1271,Tidedrinker Larva,Dimensional,,Mage,1271_Tidedrinker_Larva.webp
+6001,Dreary Ball,Dimensional,rare,Warrior,6001_Dreary_Ball.webp
+6002,Tufty Ears,Dimensional,rare,Warrior,6002_Tufty_Ears.webp
+6003,Grassy Orb,Dimensional,rare,Warrior,6003_Grassy_Orb.webp
+6004,Polar Beast,Dimensional,elite,Warrior,6004_Polar_Beast.webp
+6005,Fire Breather,Dimensional,elite,Warrior,6005_Fire_Breather.webp
+6006,Blade Ridge,Dimensional,elite,Warrior,6006_Blade_Ridge.webp
+6007,Winged Lion,Dimensional,elite,Warrior,6007_Winged_Lion.webp
+6008,Rock Crown Lizard,Dimensional,elite,Warrior,6008_Rock_Crown_Lizard.webp
+6009,Feline Vesperio,Dimensional,elite,Warrior,6009_Feline_Vesperio.webp
+6010,Bellbellow,Dimensional,elite,Warrior,6010_Bellbellow.webp
+6011,Flutterplume Owl,Dimensional,elite,Warrior,6011_Flutterplume_Owl.webp
+6012,Talismane,Dimensional,elite,Warrior,6012_Talismane.webp
+6013,Phantasmoth,Dimensional,elite,Warrior,6013_Phantasmoth.webp
+6014,Savage Soufflé,Dimensional,elite,Warrior,6014_Savage_Souffl.webp
+6015,Slumber Seal,Dimensional,elite,Warrior,6015_Slumber_Seal.webp
+6016,Fox Fatale,Dimensional,elite,Warrior,6016_Fox_Fatale.webp
+6017,Shroom Spooder,Dimensional,elite,Warrior,6017_Shroom_Spooder.webp
+6018,Radish Rotunda,Dimensional,elite,Warrior,6018_Radish_Rotunda.webp
+6019,Pandy Dumpty,Dimensional,elite,Warrior,6019_Pandy_Dumpty.webp
+6020,Ice Crown,Dimensional,elite,Warrior,6020_Ice_Crown.webp
+6021,Aureus,Dimensional,elite,Warrior,6021_Aureus.webp
+6022,Pearlcrest Ibis,Dimensional,elite,Warrior,6022_Pearlcrest_Ibis.webp
+6023,Treatspector,Dimensional,elite,Warrior,6023_Treatspector.webp
+6024,Joyous Roamer,Dimensional,elite,Warrior,6024_Joyous_Roamer.webp
+6025,Trickery Chest,Dimensional,elite,Warrior,6025_Trickery_Chest.webp
+6026,Thistlekin,Dimensional,elite,Warrior,6026_Thistlekin.webp
+6027,Nightfall Pegasus,Dimensional,legendary,Warrior,6027_Nightfall_Pegasus.webp
+6028,Count Snickerfang,Dimensional,legendary,Warrior,6028_Count_Snickerfang.webp
+6029,Twinlum Spirit,Dimensional,legendary,Warrior,6029_Twinlum_Spirit.webp
+6030,Blazefang,Dimensional,legendary,Warrior,6030_Blazefang.webp
+6031,Regal Frostwing,Dimensional,legendary,Warrior,6031_Regal_Frostwing.webp
