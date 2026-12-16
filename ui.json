@@ -20,18 +20,6 @@
   "category": "class"
  },
  {
-  "file": "ui/Engraving1_E0.png",
-  "category": "engraving"
- },
- {
-  "file": "ui/Engraving1_E30.png",
-  "category": "engraving"
- },
- {
-  "file": "ui/Engraving1_E60.png",
-  "category": "engraving"
- },
- {
   "file": "ui/Engraving2_E0.png",
   "category": "engraving"
  },
@@ -41,18 +29,6 @@
  },
  {
   "file": "ui/Engraving2_E60.png",
-  "category": "engraving"
- },
- {
-  "file": "ui/Engraving_E0.png",
-  "category": "engraving"
- },
- {
-  "file": "ui/Engraving_E30.png",
-  "category": "engraving"
- },
- {
-  "file": "ui/Engraving_E60.png",
   "category": "engraving"
  },
  {
