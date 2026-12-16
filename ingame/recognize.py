@@ -476,11 +476,22 @@ def read_icon(path):
     return out
 
 
-def read_framed(frame_img):
+def crop_box(im, x, y, s, n=164):
+    """Sub-pixel crop of the frame box (x, y, s; pixel i covers [i, i+1), so integer values equal im[y:y+s, x:x+s]) -> n x n, cubic."""
+    k = s / n; M = np.float32([[k, 0, x + .5 * k - .5], [0, k, y + .5 * k - .5]])
+    return cv2.warpAffine(im, M, (n, n), flags=cv2.WARP_INVERSE_MAP | cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+
+
+def read_stat(im, x, y, s):
+    """Stat-screen icon with its (sub-pixel) frame box (tools/frame_align.py) -> same reading as read_framed, without a second resampling."""
+    return read_framed(crop_box(im, x, y, s), low=True)
+
+
+def read_framed(frame_img, low=None):
     """Icon cut exactly at the frame box (e.g. from a stat screen, ~82 px). Enlarged to the roster size (164 px, cubic) when smaller,
     then the same reading as read_icon; small icons use the 'lo' profile of the SI step C."""
     global FRAMED, LOWRES
-    low = frame_img.shape[1] < 120
+    if low is None: low = frame_img.shape[1] < 120
     if frame_img.shape[1] != 164: frame_img = cv2.resize(frame_img, (164, 164), interpolation=cv2.INTER_CUBIC)
     FRAMED, LOWRES = True, low
     try: return read_icon(frame_img)

@@ -8,8 +8,9 @@ stat/raw/<date>/<id>_r<N>.png; manifest.json gets one entry per icon. The screen
 --names adds a name_guess (recognize.read_framed)."""
 import argparse, csv, glob, json, os, sys
 import cv2, numpy as np
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "tools"))
 import recognize as R
+import frame_align as FA
 
 
 def roster_template():
@@ -80,13 +81,16 @@ if __name__ == "__main__":
     col = column(im, keep, T)
     # use the group's median size / x for all rows (one column of equal icons)
     s = int(round(np.median([c[3] for c in col]))); x = int(round(np.median([c[1] for c in col])))
+    g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32)   # sub-pixel alignment: shared x and size, y per row (tools/frame_align.py)
+    fx, fs, fys, fn = FA.refine_rows([g] * len(col), [(x, c[2], s) for c in col])
+    print("sub-pixel frame: x %.2f size %.2f  y %s  mean NCC %.3f" % (fx, fs, " ".join("%.2f" % v for v in fys), fn))
     out = os.path.join(HERE, "stat/raw", a.date); mf = os.path.join(out, "manifest.json")
     man = json.load(open(mf)) if os.path.exists(mf) else []
     if not a.dry: os.makedirs(out, exist_ok=True)
-    for r, c in enumerate(col, 1):
-        y = c[2]; box = [max(x - a.margin, 0), max(y - a.margin, 0), min(x + s + a.margin, W), min(y + s + a.margin, H)]
-        f = "%s_r%d.png" % (a.id, r); e = dict(file=f, source=a.id, row=r, screen_size=[W, H], frame_box=[x, y, s], margin=a.margin, crop_box=box, ncc=round(c[0], 3), confirmed=False)
-        if a.names: e["name_guess"] = R.read_framed(im[y:y + s, x:x + s])["name"]
+    for r, (c, fy) in enumerate(zip(col, fys), 1):
+        xi, yi = int(round(fx)), int(round(fy)); box = [max(xi - a.margin, 0), max(yi - a.margin, 0), min(xi + int(round(fs)) + a.margin, W), min(yi + int(round(fs)) + a.margin, H)]
+        f = "%s_r%d.png" % (a.id, r); e = dict(file=f, source=a.id, row=r, screen_size=[W, H], frame_box=[round(float(fx), 2), round(float(fy), 2), round(float(fs), 2)], margin=a.margin, crop_box=box, ncc=round(c[0], 3), confirmed=False)
+        if a.names: e["name_guess"] = R.read_stat(im, fx, fy, fs)["name"]
         print(f, e["frame_box"], "ncc %.3f" % c[0], e.get("name_guess", ""))
         if not a.dry:
             cv2.imwrite(os.path.join(out, f), im[box[1]:box[3], box[0]:box[2]]); man = [m for m in man if m["file"] != f] + [e]
