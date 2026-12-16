@@ -1,247 +1,247 @@
-account,name,file,ascension,stars,star_colour,engraving,source
-acc1,Palmer,Palmer.png,Ascended 5 Star,5,red,60,image
-acc1,Scarlet,Scarlet.png,Ascended 3 Star,3,red,60,image
-acc1,Jerome,Jerome.png,Ascended 1 Star,1,red,60,image
-acc1,Rowan,Rowan.png,Ascended 1 Star,1,yellow,0,image
-acc1,Alvida,Alvida.png,Ascended,0,none,,image (frame colour + corner ornaments)
-acc1,Sonja,Sonja.png,Ascended 1 Star,1,yellow,0,image
-acc1,Raine,Raine.png,Ascended 1 Star,1,yellow,0,image
-acc1,Raoul,Raoul.png,Ascended 1 Star,1,yellow,0,image
-acc1,Rosaline,Rosaline.png,Ascended 1 Star,1,yellow,0,image
-acc1,Rigby,Rigby.png,Ascended 2 Star,2,yellow,0,image
-acc1,Cecilia,Cecilia.png,Ascended 2 Star,2,yellow,0,image
-acc1,Ginneas,Ginneas.png,Ascended 1 Star,1,yellow,0,image
-acc1,Morrow,Morrow.png,Ascended 1 Star,1,yellow,0,image
-acc1,Adrian & Elyse,Adrian_Elyse.png,Ascended 1 Star,1,yellow,0,image
-acc1,Lucius,Lucius.png,Ascended 1 Star,1,yellow,0,image
-acc1,Fawkes,Fawkes.png,Ascended 1 Star,1,yellow,0,image
-acc1,Estrilda,Estrilda.png,Ascended 1 Star,1,yellow,0,image
-acc1,Hendrik,Hendrik.png,Ascended 1 Star,1,yellow,0,image
-acc1,Gwyneth,Gwyneth.png,Ascended 1 Star,1,yellow,0,image
-acc1,Belinda,Belinda.png,Ascended 1 Star,1,yellow,0,image
-acc1,Thane,Thane.png,Ascended 1 Star,1,yellow,0,image
-acc1,Oscar,Oscar.png,Ascended 1 Star,1,yellow,0,image
-acc1,Awakened Safiya,Awakened_Safiya.png,Ascended 1 Star,1,red,60,image
-acc1,Talimar,Talimar.png,Ascended 1 Star,1,red,60,image
-acc1,Valeri,Valeri.png,Ascended 1 Star,1,orange,30,image
-acc1,Villanelle,Villanelle.png,Ascended 1 Star,1,yellow,0,image
-acc1,Kren,Kren.png,Ascended 3 Star,3,yellow,0,image
-acc1,Naroko,Naroko.png,Ascended 1 Star,1,yellow,0,image
-acc1,Vika,Vika.png,Ascended 1 Star,1,yellow,0,image
-acc1,Skreg,Skreg.png,Ascended 1 Star,1,yellow,0,image
-acc1,Antandra,Antandra.png,Ascended 2 Star,2,yellow,0,image
-acc1,Safiya,Safiya.png,Ascended 3 Star,3,yellow,0,image
-acc1,Satrana,Satrana.png,Ascended 2 Star,2,yellow,0,image
-acc1,Crassio,Crassio.png,Ascended 1 Star,1,yellow,0,image
-acc1,Skriath,Skriath.png,Ascended 2 Star,2,yellow,0,image
-acc1,Anasta,Anasta.png,Ascended 1 Star,1,yellow,0,image
-acc1,Brutus,Brutus.png,Ascended 1 Star,1,yellow,0,image
-acc1,Thali,Thali.png,Ascended 1 Star,1,yellow,0,image
-acc1,Salaki,Salaki.png,Ascended 1 Star,1,yellow,0,image
-acc1,Alaro,Alaro.png,Ascended 1 Star,1,yellow,0,image
-acc1,Atheus,Atheus.png,Ascended 5 Star,5,red,60,image
-acc1,Tamrus,Tamrus.png,Ascended 1 Star,1,yellow,0,image
-acc1,Misha,Misha.png,Ascended 1 Star,1,orange,30,image
-acc1,Pippa,Pippa.png,Ascended 2 Star,2,yellow,0,image
-acc1,Mishka,Mishka.png,Ascended 1 Star,1,yellow,0,image
-acc1,Gorvo,Gorvo.png,Ascended 3 Star,3,yellow,0,image
-acc1,Saurus,Saurus.png,Ascended 3 Star,3,yellow,0,image
-acc1,Tasi,Tasi.png,Ascended 5 Star,5,yellow,0,image
-acc1,Raku,Raku.png,Ascended 3 Star,3,yellow,0,image
-acc1,Nevanthi,Nevanthi.png,Ascended 1 Star,1,yellow,0,image
-acc1,Eironn,Eironn.png,Ascended 2 Star,2,yellow,0,image
-acc1,Trishea,Trishea.png,Ascended 1 Star,1,yellow,0,image
-acc1,Astar,Astar.png,Ascended 2 Star,2,yellow,0,image
-acc1,Kaz,Kaz.png,Ascended 1 Star,1,yellow,0,image
-acc1,Oku,Oku.png,Ascended 1 Star,1,yellow,0,image
-acc1,Eorin,Eorin.png,Ascended 1 Star,1,yellow,0,image
-acc1,Solise,Solise.png,Ascended 1 Star,1,yellow,0,image
-acc1,Icariel,Icariel.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc1,Gorok,Gorok.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc1,Lorsan,Lorsan.png,Ascended 1 Star,1,yellow,0,image
-acc1,Lyca,Lyca.png,Ascended 1 Star,1,yellow,0,image
-acc1,Nemora,Nemora.png,Ascended 1 Star,1,yellow,0,image
-acc1,Respen,Respen.png,Ascended 1 Star,1,yellow,0,image
-acc1,Randle,Randle.png,Ascended 1 Star,1,red,60,image
-acc1,Baden,Baden.png,Ascended 3 Star,3,orange,30,image
-acc1,Ivan,Ivan.png,Ascended 1 Star,1,orange,30,image
-acc1,Grezhul,Grezhul.png,Ascended 2 Star,2,yellow,0,image
-acc1,Bronn,Bronn.png,Ascended 1 Star,1,orange,30,image
-acc1,Ferael,Ferael.png,Ascended 2 Star,2,yellow,0,image
-acc1,Silas,Silas.png,Ascended 4 Star,4,yellow,0,image
-acc1,Lady Simona,Lady_Simona.png,Ascended 1 Star,1,yellow,0,image
-acc1,Daimon,Daimon.png,Ascended 2 Star,2,yellow,0,image
-acc1,Izold,Izold.png,Ascended 1 Star,1,yellow,0,image
-acc1,Oden,Oden.png,Ascended 1 Star,1,yellow,0,image
-acc1,Thoran,Thoran.png,Ascended 2 Star,2,yellow,0,image
-acc1,Isabella,Isabella.png,Ascended 2 Star,2,yellow,0,image
-acc1,Desira,Desira.png,Ascended 3 Star,3,yellow,0,image
-acc1,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image
-acc1,Edwin,Edwin.png,Ascended 1 Star,1,yellow,0,image
-acc1,Fane,Fane.png,Ascended 1 Star,1,yellow,0,image
-acc1,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image
-acc1,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc1,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc1,Awakened Athalia,Awakened_Athalia.png,Ascended 1 Star,1,red,60,image
-acc1,Liberta,Liberta.png,Ascended 1 Star,1,red,60,image
-acc1,Daemia,Daemia.png,Ascended 1 Star,1,red,60,image
-acc1,Aurelia,Aurelia.png,Ascended 1 Star,1,red,60,image
-acc1,Alna,Alna.png,Ascended,0,none,,image (frame colour + corner ornaments)
-acc1,Veithael,Veithael.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc1,Misfortis,Misfortis.png,Mythic,0,none,,image (frame colour + corner ornaments)
-acc1,Talene,Talene.png,Mythic,0,none,,image (frame colour + corner ornaments)
-acc1,Elijah & Lailah,Elijah_Lailah.png,Elite+,0,none,,image (frame colour + corner ornaments)
-acc1,Wu Kong,Wu_Kong.png,Ascended 1 Star,1,yellow,0,image
-acc1,Hybris,Hybris.png,Ascended 1 Star,1,red,60,image
-acc1,Lucilla,Lucilla.png,Ascended 1 Star,1,red,60,image
-acc1,Knox,Knox.png,Ascended 1 Star,1,red,60,image
-acc1,Eugene,Eugene.png,Ascended,0,none,,image (frame colour + corner ornaments)
-acc1,Khazard,Khazard.png,Mythic,0,none,,image (frame colour + corner ornaments)
-acc1,Mehira,Mehira.png,Legendary,0,none,,image (frame colour + corner ornaments)
-acc1,Mortas,Mortas.png,Elite+,0,none,,image (frame colour + corner ornaments)
-acc1,Athena,Athena.png,Ascended 4 Star,4,red,60,image
-acc1,Saitama,Saitama.png,Ascended 1 Star,1,red,60,image
-acc1,Rem,Rem.png,Ascended 1 Star,1,orange,30,image
-acc1,Emilia,Emilia.png,Ascended 3 Star,3,orange,30,image
-acc1,Medusa,Medusa.png,Ascended 3 Star,3,orange,30,image
-acc1,Shuna,Shuna.png,Ascended 3 Star,3,orange,30,image
-acc1,Judy & Punch,Judy_Punch.png,Ascended 1 Star,1,orange,30,image
-acc1,Kafka Hibino,Kafka_Hibino.png,Ascended 1 Star,1,orange,30,image
-acc1,Rimuru,Rimuru.png,Ascended 5 Star,5,orange,30,image
-acc1,Albedo,Albedo.png,Ascended 2 Star,2,yellow,0,image
-acc1,Merlin,Merlin.png,Ascended 2 Star,2,yellow,0,image
-acc1,Ainz Ooal Gown,Ainz_Ooal_Gown.png,Ascended 3 Star,3,yellow,0,image
-acc1,Laios,Laios.png,Ascended 1 Star,1,orange,30,image
-acc1,Joan of Arc,Joan_of_Arc.png,Ascended 2 Star,2,yellow,0,image
-acc1,QUEEN,QUEEN.png,Ascended 2 Star,2,yellow,0,image
-acc1,Robin Hood,Robin_Hood.png,Ascended 3 Star,3,yellow,0,image
-acc1,Arthur,Arthur.png,Ascended 2 Star,2,yellow,0,image
-acc1,Mulan,Mulan.png,Ascended 3 Star,3,yellow,0,image
-acc1,Leonardo,Leonardo.png,Ascended 2 Star,2,yellow,0,image
-acc1,JOKER,JOKER.png,Ascended 2 Star,2,yellow,0,image
-acc1,Kikoru Shinomiya,Kikoru_Shinomiya.png,Ascended 1 Star,1,yellow,0,image
-acc1,Marcille,Marcille.png,Ascended 1 Star,1,yellow,0,image
-acc1,Melusina,Melusina.png,Ascended 2 Star,2,yellow,0,image
-acc1,Ezio,Ezio.png,Ascended 1 Star,1,yellow,0,image
-acc1,Terrible Tornado,Terrible_Tornado.png,Ascended 1 Star,1,yellow,0,image
-acc1,Geralt,Geralt.png,Ascended 2 Star,2,yellow,0,image
-acc1,Prince of Persia,Prince_of_Persia.png,Ascended 1 Star,1,yellow,0,image
-acc1,Yennefer,Yennefer.png,Ascended 1 Star,1,yellow,0,image
-acc1,Hildwin,Hildwin.png,Ascended 1 Star,1,red,60,image
-acc2,Jerome,Jerome.png,Ascended 5 Star,5,orange,30,image
-acc2,Scarlet,Scarlet.png,Ascended 1 Star,1,red,60,image
-acc2,Palmer,Palmer.png,Ascended 1 Star,1,red,60,image
-acc2,Alvida,Alvida.png,Ascended 1 Star,1,orange,30,image
-acc2,Rowan,Rowan.png,Ascended 3 Star,3,yellow,0,image
-acc2,Raine,Raine.png,Ascended 1 Star,1,yellow,0,image
-acc2,Raoul,Raoul.png,Ascended 1 Star,1,yellow,0,image
-acc2,Adrian & Elyse,Adrian_Elyse.png,Ascended 1 Star,1,yellow,0,image
-acc2,Sonja,Sonja.png,Ascended 1 Star,1,yellow,0,image
-acc2,Rosaline,Rosaline.png,Ascended 2 Star,2,yellow,0,image
-acc2,Rigby,Rigby.png,Ascended 1 Star,1,yellow,0,image
-acc2,Cecilia,Cecilia.png,Ascended 1 Star,1,yellow,0,image
-acc2,Peggy,Peggy.png,Ascended 1 Star,1,yellow,0,image
-acc2,Ginneas,Ginneas.png,Ascended 1 Star,1,yellow,0,image
-acc2,Fawkes,Fawkes.png,Ascended 1 Star,1,yellow,0,image
-acc2,Oren,Oren.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Walker,Walker.png,Ascended 1 Star,1,yellow,0,image
-acc2,Eluard,Eluard.png,Ascended 1 Star,1,yellow,0,image
-acc2,Naroko,Naroko.png,Ascended 2 Star,2,orange,30,image
-acc2,Talimar,Talimar.png,Ascended 1 Star,1,red,60,image
-acc2,Skreg,Skreg.png,Ascended 2 Star,2,yellow,0,image
-acc2,Villanelle,Villanelle.png,Ascended 1 Star,1,yellow,0,image
-acc2,Vika,Vika.png,Ascended 1 Star,1,yellow,0,image
-acc2,Kren,Kren.png,Ascended 2 Star,2,yellow,0,image
-acc2,Anasta,Anasta.png,Ascended 1 Star,1,yellow,0,image
-acc2,Tidus,Tidus.png,Ascended 1 Star,1,yellow,0,image
-acc2,Skriath,Skriath.png,Ascended 1 Star,1,yellow,0,image
-acc2,Valeri,Valeri.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Warek,Warek.png,Ascended 1 Star,1,yellow,0,image
-acc2,Numisu,Numisu.png,Ascended 1 Star,1,yellow,0,image
-acc2,Brutus,Brutus.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Khasos,Khasos.png,Ascended 1 Star,1,yellow,0,image
-acc2,Safiya,Safiya.png,Ascended 1 Star,1,yellow,0,image
-acc2,Awakened Lyca,Awakened_Lyca.png,Ascended 1 Star,1,red,60,image
-acc2,Icariel,Icariel.png,Ascended 1 Star,1,orange,30,image
-acc2,Tamrus,Tamrus.png,Ascended 1 Star,1,yellow,0,image
-acc2,Pippa,Pippa.png,Ascended 3 Star,3,yellow,0,image
-acc2,Atheus,Atheus.png,Ascended 1 Star,1,yellow,0,image
-acc2,Nevanthi,Nevanthi.png,Ascended 1 Star,1,yellow,0,image
-acc2,Lyca,Lyca.png,Ascended 3 Star,3,yellow,0,image
-acc2,Raku,Raku.png,Ascended 1 Star,1,yellow,0,image
-acc2,Mishka,Mishka.png,Ascended 1 Star,1,yellow,0,image
-acc2,Eironn,Eironn.png,Ascended 2 Star,2,yellow,0,image
-acc2,Trishea,Trishea.png,Ascended 1 Star,1,yellow,0,image
-acc2,Misha,Misha.png,Ascended,0,none,,image (frame colour + corner ornaments)
-acc2,Tasi,Tasi.png,Ascended 1 Star,1,yellow,0,image
-acc2,Gorvo,Gorvo.png,Ascended 1 Star,1,yellow,0,image
-acc2,Lorsan,Lorsan.png,Ascended 1 Star,1,yellow,0,image
-acc2,Saurus,Saurus.png,Ascended 1 Star,1,yellow,0,image
-acc2,Gorok,Gorok.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Awakened Eironn,Awakened_Eironn.png,Legendary,0,none,,image (frame colour + corner ornaments)
-acc2,Awakened Shemira,Awakened_Shemira.png,Ascended 1 Star,1,red,60,image
-acc2,Ivan,Ivan.png,Ascended 5 Star,5,red,60,image
-acc2,Randle,Randle.png,Ascended 1 Star,1,red,60,image
-acc2,Baden,Baden.png,Ascended 3 Star,3,orange,30,image
-acc2,Lady Simona,Lady_Simona.png,Ascended 1 Star,1,orange,30,image
-acc2,Izold,Izold.png,Ascended 5 Star,5,yellow,0,image
-acc2,Silas,Silas.png,Ascended 5 Star,5,yellow,0,image
-acc2,Grezhul,Grezhul.png,Ascended 5 Star,5,yellow,0,image
-acc2,Thoran,Thoran.png,Ascended 2 Star,2,yellow,0,image
-acc2,Ferael,Ferael.png,Ascended 3 Star,3,yellow,0,image
-acc2,Bronn,Bronn.png,Ascended 1 Star,1,yellow,0,image
-acc2,Daimon,Daimon.png,Ascended 1 Star,1,yellow,0,image
-acc2,Edwin,Edwin.png,Ascended 1 Star,1,yellow,0,image
-acc2,Fane,Fane.png,Ascended 1 Star,1,yellow,0,image
-acc2,Oden,Oden.png,Ascended 1 Star,1,yellow,0,image
-acc2,Treznor,Treznor.png,Ascended 1 Star,1,yellow,0,image
-acc2,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image
-acc2,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image
-acc2,Desira,Desira.png,Ascended 1 Star,1,yellow,0,image
-acc2,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Awakened Thoran,Awakened_Thoran.png,Legendary,0,none,,image (frame colour + corner ornaments)
-acc2,Awakened Baden,Awakened_Baden.png,Legendary,0,none,,image (frame colour + corner ornaments)
-acc2,Liberta,Liberta.png,Ascended 1 Star,1,red,60,image
-acc2,Daemia,Daemia.png,Ascended 1 Star,1,red,60,image
-acc2,Aurelia,Aurelia.png,Ascended 1 Star,1,red,60,image
-acc2,Alna,Alna.png,Ascended 1 Star,1,orange,30,image
-acc2,Awakened Athalia,Awakened_Athalia.png,Mythic,0,none,,image (frame colour + corner ornaments)
-acc2,Talene,Talene.png,Legendary,0,none,,image (frame colour + corner ornaments)
-acc2,Elijah & Lailah,Elijah_Lailah.png,Elite+,0,none,,image (frame colour + corner ornaments)
-acc2,Haelus,Haelus.png,Elite+,0,none,,image (frame colour + corner ornaments)
-acc2,Flora,Flora.png,Ascended 1 Star,1,yellow,0,image
-acc2,Wu Kong,Wu_Kong.png,Ascended 1 Star,1,yellow,0,image
-acc2,Hybris,Hybris.png,Ascended 1 Star,1,red,60,image
-acc2,Lucilla,Lucilla.png,Ascended 1 Star,1,red,60,image
-acc2,Lavatune,Lavatune.png,Ascended 1 Star,1,red,60,image
-acc2,Eugene,Eugene.png,Ascended,0,none,,image (frame colour + corner ornaments)
-acc2,Knox,Knox.png,Mythic+,0,none,,image (frame colour + corner ornaments)
-acc2,Mehira,Mehira.png,Legendary+,0,none,,image (frame colour + corner ornaments)
-acc2,Mortas,Mortas.png,Elite+,0,none,,image (frame colour + corner ornaments)
-acc2,Athena,Athena.png,Ascended 5 Star,5,red,60,image
-acc2,Saitama,Saitama.png,Ascended 1 Star,1,red,60,image
-acc2,Shuna,Shuna.png,Ascended 1 Star,1,red,60,image
-acc2,Judy & Punch,Judy_Punch.png,Ascended 5 Star,5,orange,30,image
-acc2,Rem,Rem.png,Ascended 2 Star,2,orange,30,image
-acc2,Medusa,Medusa.png,Ascended 1 Star,1,orange,30,image
-acc2,Albedo,Albedo.png,Ascended 1 Star,1,yellow,0,image
-acc2,Kafka Hibino,Kafka_Hibino.png,Ascended 1 Star,1,orange,30,image
-acc2,Laios,Laios.png,Ascended 1 Star,1,orange,30,image
-acc2,Emilia,Emilia.png,Ascended 2 Star,2,orange,30,image
-acc2,Joan of Arc,Joan_of_Arc.png,Ascended 1 Star,1,yellow,0,image
-acc2,Merlin,Merlin.png,Ascended 1 Star,1,yellow,0,image
-acc2,Kikoru Shinomiya,Kikoru_Shinomiya.png,Ascended 1 Star,1,yellow,0,image
-acc2,Rimuru,Rimuru.png,Ascended 1 Star,1,yellow,0,image
-acc2,Robin Hood,Robin_Hood.png,Ascended 3 Star,3,yellow,0,image
-acc2,Ezio,Ezio.png,Ascended 5 Star,5,yellow,0,image
-acc2,Leonardo,Leonardo.png,Ascended 3 Star,3,yellow,0,image
-acc2,Terrible Tornado,Terrible_Tornado.png,Ascended 1 Star,1,yellow,0,image
-acc2,Mulan,Mulan.png,Ascended 1 Star,1,yellow,0,image
-acc2,Geralt,Geralt.png,Ascended 1 Star,1,yellow,0,image
-acc2,Marcille,Marcille.png,Ascended 1 Star,1,yellow,0,image
-acc2,Arthur,Arthur.png,Ascended 1 Star,1,yellow,0,image
-acc2,Melusina,Melusina.png,Ascended 1 Star,1,yellow,0,image
-acc2,QUEEN,QUEEN.png,Ascended 1 Star,1,yellow,0,image
-acc2,JOKER,JOKER.png,Ascended 1 Star,1,yellow,0,image
-acc2,Hildwin,Hildwin.png,Ascended 1 Star,1,red,60,image
+account,name,file,ascension,stars,star_colour,engraving,source,si,si_source,fi
+acc1,Palmer,Palmer.png,Ascended 5 Star,5,red,60,image,30,sheet,9
+acc1,Scarlet,Scarlet.png,Ascended 3 Star,3,red,60,image,30,sheet,9
+acc1,Jerome,Jerome.png,Ascended 1 Star,1,red,60,image,30,sheet,3
+acc1,Rowan,Rowan.png,Ascended 1 Star,1,yellow,0,image,30,sheet,3
+acc1,Alvida,Alvida.png,Ascended,0,none,,image (frame colour + corner ornaments),30,sheet,0
+acc1,Sonja,Sonja.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Raine,Raine.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Raoul,Raoul.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Rosaline,Rosaline.png,Ascended 1 Star,1,yellow,0,image,10,checked by user,0
+acc1,Rigby,Rigby.png,Ascended 2 Star,2,yellow,0,image,0,sheet,0
+acc1,Cecilia,Cecilia.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,Ginneas,Ginneas.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Morrow,Morrow.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Adrian & Elyse,Adrian_Elyse.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Lucius,Lucius.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Fawkes,Fawkes.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Estrilda,Estrilda.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Hendrik,Hendrik.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Gwyneth,Gwyneth.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc1,Belinda,Belinda.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc1,Thane,Thane.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc1,Oscar,Oscar.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc1,Awakened Safiya,Awakened_Safiya.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Talimar,Talimar.png,Ascended 1 Star,1,red,60,image,30,sheet,3
+acc1,Valeri,Valeri.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc1,Villanelle,Villanelle.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Kren,Kren.png,Ascended 3 Star,3,yellow,0,image,20,checked by user,9
+acc1,Naroko,Naroko.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc1,Vika,Vika.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc1,Skreg,Skreg.png,Ascended 1 Star,1,yellow,0,image,10,checked by user,9
+acc1,Antandra,Antandra.png,Ascended 2 Star,2,yellow,0,image,0,sheet,0
+acc1,Safiya,Safiya.png,Ascended 3 Star,3,yellow,0,image,0,sheet,0
+acc1,Satrana,Satrana.png,Ascended 2 Star,2,yellow,0,image,0,sheet,0
+acc1,Crassio,Crassio.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Skriath,Skriath.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,Anasta,Anasta.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Brutus,Brutus.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Thali,Thali.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Salaki,Salaki.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Alaro,Alaro.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Atheus,Atheus.png,Ascended 5 Star,5,red,60,image,30,sheet,9
+acc1,Tamrus,Tamrus.png,Ascended 1 Star,1,yellow,0,image,30,sheet,9
+acc1,Misha,Misha.png,Ascended 1 Star,1,orange,30,image,0,sheet,3
+acc1,Pippa,Pippa.png,Ascended 2 Star,2,yellow,0,image,30,sheet,9
+acc1,Mishka,Mishka.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc1,Gorvo,Gorvo.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc1,Saurus,Saurus.png,Ascended 3 Star,3,yellow,0,image,30,sheet,3
+acc1,Tasi,Tasi.png,Ascended 5 Star,5,yellow,0,image,10,checked by user,3
+acc1,Raku,Raku.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc1,Nevanthi,Nevanthi.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc1,Eironn,Eironn.png,Ascended 2 Star,2,yellow,0,image,20,checked by user,3
+acc1,Trishea,Trishea.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Astar,Astar.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,Kaz,Kaz.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Oku,Oku.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Eorin,Eorin.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Solise,Solise.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Icariel,Icariel.png,Mythic+,0,none,,image (frame colour + corner ornaments),20,checked by user,-
+acc1,Gorok,Gorok.png,Mythic+,0,none,,image (frame colour + corner ornaments),20,checked by user,-
+acc1,Lorsan,Lorsan.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Lyca,Lyca.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Nemora,Nemora.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Respen,Respen.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc1,Randle,Randle.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Baden,Baden.png,Ascended 3 Star,3,orange,30,image,30,sheet,3
+acc1,Ivan,Ivan.png,Ascended 1 Star,1,orange,30,image,30,sheet,3
+acc1,Grezhul,Grezhul.png,Ascended 2 Star,2,yellow,0,image,20,checked by user,9
+acc1,Bronn,Bronn.png,Ascended 1 Star,1,orange,30,image,0,sheet,3
+acc1,Ferael,Ferael.png,Ascended 2 Star,2,yellow,0,image,30,sheet,9
+acc1,Silas,Silas.png,Ascended 4 Star,4,yellow,0,image,30,sheet,3
+acc1,Lady Simona,Lady_Simona.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc1,Daimon,Daimon.png,Ascended 2 Star,2,yellow,0,image,20,checked by user,3
+acc1,Izold,Izold.png,Ascended 1 Star,1,yellow,0,image,30,sheet,0
+acc1,Oden,Oden.png,Ascended 1 Star,1,yellow,0,image,30,sheet,9
+acc1,Thoran,Thoran.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,Isabella,Isabella.png,Ascended 2 Star,2,yellow,0,image,10,checked by user,0
+acc1,Desira,Desira.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc1,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Edwin,Edwin.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Fane,Fane.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc1,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments),20,checked by user,-
+acc1,Awakened Athalia,Awakened_Athalia.png,Ascended 1 Star,1,red,60,image,40,sheet,9
+acc1,Liberta,Liberta.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Daemia,Daemia.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Aurelia,Aurelia.png,Ascended 1 Star,1,red,60,image,30,sheet,3
+acc1,Alna,Alna.png,Ascended,0,none,,image (frame colour + corner ornaments),30,sheet,9
+acc1,Veithael,Veithael.png,Mythic+,0,none,,image (frame colour + corner ornaments),30,sheet,-
+acc1,Misfortis,Misfortis.png,Mythic,0,none,,image (frame colour + corner ornaments),20,checked by user,-
+acc1,Talene,Talene.png,Mythic,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc1,Elijah & Lailah,Elijah_Lailah.png,Elite+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc1,Wu Kong,Wu_Kong.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Hybris,Hybris.png,Ascended 1 Star,1,red,60,image,40,sheet,9
+acc1,Lucilla,Lucilla.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Knox,Knox.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Eugene,Eugene.png,Ascended,0,none,,image (frame colour + corner ornaments),0,sheet,0
+acc1,Khazard,Khazard.png,Mythic,0,none,,image (frame colour + corner ornaments),30,sheet,-
+acc1,Mehira,Mehira.png,Legendary,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc1,Mortas,Mortas.png,Elite+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc1,Athena,Athena.png,Ascended 4 Star,4,red,60,image,30,sheet,9
+acc1,Saitama,Saitama.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc1,Rem,Rem.png,Ascended 1 Star,1,orange,30,image,30,sheet,9
+acc1,Emilia,Emilia.png,Ascended 3 Star,3,orange,30,image,30,sheet,3
+acc1,Medusa,Medusa.png,Ascended 3 Star,3,orange,30,image,20,checked by user,3
+acc1,Shuna,Shuna.png,Ascended 3 Star,3,orange,30,image,30,sheet,3
+acc1,Judy & Punch,Judy_Punch.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc1,Kafka Hibino,Kafka_Hibino.png,Ascended 1 Star,1,orange,30,image,20,checked by user,0
+acc1,Rimuru,Rimuru.png,Ascended 5 Star,5,orange,30,image,0,sheet,3
+acc1,Albedo,Albedo.png,Ascended 2 Star,2,yellow,0,image,30,sheet,9
+acc1,Merlin,Merlin.png,Ascended 2 Star,2,yellow,0,image,30,sheet,9
+acc1,Ainz Ooal Gown,Ainz_Ooal_Gown.png,Ascended 3 Star,3,yellow,0,image,30,sheet,9
+acc1,Laios,Laios.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc1,Joan of Arc,Joan_of_Arc.png,Ascended 2 Star,2,yellow,0,image,20,checked by user,3
+acc1,QUEEN,QUEEN.png,Ascended 2 Star,2,yellow,0,image,10,checked by user,3
+acc1,Robin Hood,Robin_Hood.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc1,Arthur,Arthur.png,Ascended 2 Star,2,yellow,0,image,10,checked by user,9
+acc1,Mulan,Mulan.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc1,Leonardo,Leonardo.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,JOKER,JOKER.png,Ascended 2 Star,2,yellow,0,image,10,checked by user,3
+acc1,Kikoru Shinomiya,Kikoru_Shinomiya.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,0
+acc1,Marcille,Marcille.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,0
+acc1,Melusina,Melusina.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc1,Ezio,Ezio.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Terrible Tornado,Terrible_Tornado.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc1,Geralt,Geralt.png,Ascended 2 Star,2,yellow,0,image,0,sheet,0
+acc1,Prince of Persia,Prince_of_Persia.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Yennefer,Yennefer.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc1,Hildwin,Hildwin.png,Ascended 1 Star,1,red,60,image,40,sheet,9
+acc2,Jerome,Jerome.png,Ascended 5 Star,5,orange,30,image,30,sheet,9
+acc2,Scarlet,Scarlet.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Palmer,Palmer.png,Ascended 1 Star,1,red,60,image,20,checked by user,3
+acc2,Alvida,Alvida.png,Ascended 1 Star,1,orange,30,image,30,sheet,0
+acc2,Rowan,Rowan.png,Ascended 3 Star,3,yellow,0,image,30,sheet,9
+acc2,Raine,Raine.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Raoul,Raoul.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Adrian & Elyse,Adrian_Elyse.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Sonja,Sonja.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Rosaline,Rosaline.png,Ascended 2 Star,2,yellow,0,image,0,sheet,0
+acc2,Rigby,Rigby.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Cecilia,Cecilia.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Peggy,Peggy.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Ginneas,Ginneas.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Fawkes,Fawkes.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Oren,Oren.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Walker,Walker.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Eluard,Eluard.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Naroko,Naroko.png,Ascended 2 Star,2,orange,30,image,30,sheet,3
+acc2,Talimar,Talimar.png,Ascended 1 Star,1,red,60,image,30,sheet,0
+acc2,Skreg,Skreg.png,Ascended 2 Star,2,yellow,0,image,0,sheet,9
+acc2,Villanelle,Villanelle.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc2,Vika,Vika.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Kren,Kren.png,Ascended 2 Star,2,yellow,0,image,0,sheet,3
+acc2,Anasta,Anasta.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Tidus,Tidus.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Skriath,Skriath.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Valeri,Valeri.png,Mythic+,0,none,,image (frame colour + corner ornaments),20,checked by user,-
+acc2,Warek,Warek.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Numisu,Numisu.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Brutus,Brutus.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Khasos,Khasos.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Safiya,Safiya.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Awakened Lyca,Awakened_Lyca.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Icariel,Icariel.png,Ascended 1 Star,1,orange,30,image,30,checked by user,3
+acc2,Tamrus,Tamrus.png,Ascended 1 Star,1,yellow,0,image,30,sheet,3
+acc2,Pippa,Pippa.png,Ascended 3 Star,3,yellow,0,image,30,sheet,3
+acc2,Atheus,Atheus.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc2,Nevanthi,Nevanthi.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Lyca,Lyca.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc2,Raku,Raku.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Mishka,Mishka.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Eironn,Eironn.png,Ascended 2 Star,2,yellow,0,image,10,checked by user,3
+acc2,Trishea,Trishea.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Misha,Misha.png,Ascended,0,none,,image (frame colour + corner ornaments),0,sheet,0
+acc2,Tasi,Tasi.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Gorvo,Gorvo.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Lorsan,Lorsan.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Saurus,Saurus.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Gorok,Gorok.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Awakened Eironn,Awakened_Eironn.png,Legendary,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Awakened Shemira,Awakened_Shemira.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Ivan,Ivan.png,Ascended 5 Star,5,red,60,image,30,sheet,9
+acc2,Randle,Randle.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Baden,Baden.png,Ascended 3 Star,3,orange,30,image,20,checked by user,3
+acc2,Lady Simona,Lady_Simona.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc2,Izold,Izold.png,Ascended 5 Star,5,yellow,0,image,30,sheet,9
+acc2,Silas,Silas.png,Ascended 5 Star,5,yellow,0,image,30,sheet,3
+acc2,Grezhul,Grezhul.png,Ascended 5 Star,5,yellow,0,image,20,checked by user,9
+acc2,Thoran,Thoran.png,Ascended 2 Star,2,yellow,0,image,30,sheet,3
+acc2,Ferael,Ferael.png,Ascended 3 Star,3,yellow,0,image,30,sheet,9
+acc2,Bronn,Bronn.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc2,Daimon,Daimon.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,3
+acc2,Edwin,Edwin.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Fane,Fane.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Oden,Oden.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Treznor,Treznor.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Desira,Desira.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Awakened Thoran,Awakened_Thoran.png,Legendary,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Awakened Baden,Awakened_Baden.png,Legendary,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Liberta,Liberta.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Daemia,Daemia.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Aurelia,Aurelia.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Alna,Alna.png,Ascended 1 Star,1,orange,30,image,30,sheet,9
+acc2,Awakened Athalia,Awakened_Athalia.png,Mythic,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Talene,Talene.png,Legendary,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Elijah & Lailah,Elijah_Lailah.png,Elite+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Haelus,Haelus.png,Elite+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Flora,Flora.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Wu Kong,Wu_Kong.png,Ascended 1 Star,1,yellow,0,image,,not in sheet,
+acc2,Hybris,Hybris.png,Ascended 1 Star,1,red,60,image,40,sheet,9
+acc2,Lucilla,Lucilla.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Lavatune,Lavatune.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Eugene,Eugene.png,Ascended,0,none,,image (frame colour + corner ornaments),20,checked by user,0
+acc2,Knox,Knox.png,Mythic+,0,none,,image (frame colour + corner ornaments),0,checked by user,-
+acc2,Mehira,Mehira.png,Legendary+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Mortas,Mortas.png,Elite+,0,none,,image (frame colour + corner ornaments),0,sheet,-
+acc2,Athena,Athena.png,Ascended 5 Star,5,red,60,image,30,sheet,9
+acc2,Saitama,Saitama.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Shuna,Shuna.png,Ascended 1 Star,1,red,60,image,30,sheet,9
+acc2,Judy & Punch,Judy_Punch.png,Ascended 5 Star,5,orange,30,image,20,checked by user,3
+acc2,Rem,Rem.png,Ascended 2 Star,2,orange,30,image,30,sheet,3
+acc2,Medusa,Medusa.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc2,Albedo,Albedo.png,Ascended 1 Star,1,yellow,0,image,30,sheet,3
+acc2,Kafka Hibino,Kafka_Hibino.png,Ascended 1 Star,1,orange,30,image,20,checked by user,0
+acc2,Laios,Laios.png,Ascended 1 Star,1,orange,30,image,20,checked by user,3
+acc2,Emilia,Emilia.png,Ascended 2 Star,2,orange,30,image,20,checked by user,3
+acc2,Joan of Arc,Joan_of_Arc.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,9
+acc2,Merlin,Merlin.png,Ascended 1 Star,1,yellow,0,image,30,sheet,9
+acc2,Kikoru Shinomiya,Kikoru_Shinomiya.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,0
+acc2,Rimuru,Rimuru.png,Ascended 1 Star,1,yellow,0,image,20,checked by user,0
+acc2,Robin Hood,Robin_Hood.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc2,Ezio,Ezio.png,Ascended 5 Star,5,yellow,0,image,0,sheet,0
+acc2,Leonardo,Leonardo.png,Ascended 3 Star,3,yellow,0,image,0,sheet,3
+acc2,Terrible Tornado,Terrible_Tornado.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Mulan,Mulan.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Geralt,Geralt.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Marcille,Marcille.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Arthur,Arthur.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,Melusina,Melusina.png,Ascended 1 Star,1,yellow,0,image,0,sheet,3
+acc2,QUEEN,QUEEN.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,JOKER,JOKER.png,Ascended 1 Star,1,yellow,0,image,0,sheet,0
+acc2,Hildwin,Hildwin.png,Ascended 1 Star,1,red,60,image,40,sheet,9

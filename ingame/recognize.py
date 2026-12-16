@@ -6,6 +6,7 @@ Output: tier (Elite..Mythic+, Ascended), stars (0-5), star colour (yellow/orange
 import sys, json, os
 import cv2, numpy as np
 
+FI_N = 200
 CFG = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json")))
 
 
@@ -144,14 +145,87 @@ def step_bar(im, x, y, s):
     return ratio < b["max_ratio"], round(ratio, 2)
 
 
+_SI = None
+
+
+def si_feature(im, x, y, s, mask):
+    """Gray ring region (config si_region, frame-relative) resized to the mask shape, standardised over the mask."""
+    Ht, Wd = mask.shape
+    rx0, rx1, ry0, ry1 = CFG["si_region"]
+    x0, y0, x1, y1 = int(x + rx0 * s), int(y + ry0 * s), int(x + rx1 * s), int(y + ry1 * s)
+    p = max(0, -x0, -y0) + 2
+    big = cv2.copyMakeBorder(im, p, p, p, p, cv2.BORDER_REPLICATE)
+    g = cv2.cvtColor(cv2.resize(big[y0 + p:y1 + p, x0 + p:x1 + p], (Wd, Ht), interpolation=cv2.INTER_AREA),
+                     cv2.COLOR_BGR2GRAY).astype(np.float32)
+    return ((g - g[mask].mean()) / (g[mask].std() + 1e-6)).ravel()
+
+
+def _nearest(v, classes, idx, cent):
+    d = np.array([np.linalg.norm(v[idx] - c) / np.sqrt(len(idx)) for c in cent])
+    o = np.argsort(d)
+    return int(classes[o[0]]), float(d[o[1]] - d[o[0]])
+
+
+def step_si(im, x, y, s):
+    """SI level (0/10/20/30/40) in three small steps, each using only a few pixels of the ring region
+    (top-left, frame-relative; the emblem disc is masked out):
+      A) wings or not (<=20 / >=30)   B) among <=20: 0 / 10 / 20 (ring shape)   C) among >=30: 30 / 40.
+    Pixels are the ones that separate that step's classes best; nearest class centre.
+    Returns (level, margin, step). Small margin => uncertain."""
+    global _SI
+    if _SI is None:
+        _SI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_stages.npz"))
+    d = _SI
+    v = si_feature(im, x, y, s, d["mask"])
+    wing, m = _nearest(v, d["A_classes"], d["A_idx"], d["A_cent"])
+    if wing == 0:
+        lvl, m2 = _nearest(v, d["B_classes"], d["B_idx"], d["B_cent"])
+        return lvl, round(min(m, m2) if False else m2, 3), "B"
+    lvl, m2 = _nearest(v, d["C_classes"], d["C_idx"], d["C_cent"])
+    return lvl, round(m2, 3), "C"
+
+
+def fi_maps(im):
+    """Frame box resized to FI_N x FI_N -> (red map, gold map) as float32 0/1 (HSV thresholds in config fi)."""
+    x, y, s = [int(round(v)) for v in _geom(im)]
+    c = cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (FI_N, FI_N), interpolation=cv2.INTER_AREA)
+    hsv = cv2.cvtColor(c, cv2.COLOR_BGR2HSV); h = hsv[..., 0].astype(int); S = hsv[..., 1]; V = hsv[..., 2]
+    f = CFG["fi"]
+    red = ((h <= f["red_h_max"]) | (h >= f["red_h_min"])) & (S > f["red_s"]) & (V > f["red_v"])
+    gold = (h >= f["gold_h"][0]) & (h <= f["gold_h"][1]) & (S > f["gold_s"][0]) & (S < f["gold_s"][1]) & (V > f["gold_v"])
+    return red.astype(np.float32), gold.astype(np.float32)
+
+
+def step_fi(im):
+    """Gem count. Per spot (centre / left / right): weighted red match and weighted gold match against the masks
+    (fi_masks.npz). A spot has a gem when both are above the cut-offs. left+right -> 9, centre only -> 3, none -> 0.
+    Returns (fi, scores, uncertain)."""
+    d = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fi_masks.npz"))
+    red, gold = fi_maps(im); f = CFG["fi"]; sc = {}; has = {}; unc = False
+    for k in "CLR":
+        r = float((d["red_" + k] * red).sum() / d["red_" + k].sum())
+        g = float((d["gold_" + k] * gold).sum() / max(d["gold_" + k].sum(), 1e-6))
+        sc[k] = (round(r, 2), round(g, 2)); has[k] = r >= f["red_min"] and g >= f["gold_min"]
+        if f["red_min"] - 0.12 < r < f["red_min"] + 0.12: unc = True          # red close to the cut-off
+        elif r >= f["red_min"] and f["gold_min"] - 0.06 < g < f["gold_min"] + 0.06: unc = True   # red ok, gold close
+    fi = 9 if (has["L"] and has["R"]) else 3 if has["C"] else 0
+    return fi, sc, unc
+
+
 def read_icon(path):
     """Frame first, then stars in three steps: presence -> count -> colour."""
     im = cv2.imread(path)
     tier = read_tier(im)
-    none = dict(tier=tier, stars=0, colour="none", engraving="")
+    x, y, s = _geom(im)
+    si, si_margin, si_step = step_si(im, x, y, s)
+    si_warn = "SI uncertain" if si_margin < CFG["si_warn_margin"][si_step] else None
+    none = dict(tier=tier, stars=0, colour="none", engraving="", si=si, si_margin=si_margin, fi="-")
+    if si_warn: none["warn"] = si_warn
     if not tier.startswith("Ascended"):
         return none
-    x, y, s = _geom(im)
+    fi, fi_scores, fi_unc = step_fi(im)
+    none["fi"] = fi; none["fi_scores"] = fi_scores
+    if fi_unc: none["warn"] = (none.get("warn", "") + " FI uncertain").strip()
     m, is_red, (x0, y0, _, _) = _star_mask(im, x, y, s)
     has, box = step_has_stars(m, s)
     bar, bar_ratio = step_bar(im, x, y, s)
@@ -160,7 +234,9 @@ def read_icon(path):
         return none
     n, count_ok = step_count_stars(m, box, s)
     colour, a = step_star_colour(im, x, y, s, m, is_red, box, n, (x0, y0))
-    out = dict(tier=tier, stars=n, colour=colour, engraving={"yellow": 0, "orange": 30, "red": 60}[colour], a=a)
+    out = dict(tier=tier, stars=n, colour=colour, engraving={"yellow": 0, "orange": 30, "red": 60}[colour], a=a, si=si, si_margin=si_margin, fi=fi, fi_scores=fi_scores)
+    if si_warn: out["warn"] = si_warn
+    if fi_unc: out["warn"] = (out.get("warn", "") + " FI uncertain").strip()
     if not count_ok: out["warn"] = "star count not confirmed"
     elif not bar: out["warn"] = "stars found but bottom bar missing"
     return out

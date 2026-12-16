@@ -81,5 +81,32 @@
   "orange": "engraving 30",
   "red": "engraving 60",
   "no stars": "frame colour: purple/white=Ascended, blue-purple=Elite, gold=Legendary, red=Mythic; corner ornaments (top-right and bottom-left) present => \"+\""
+ },
+ "si_warn_margin": {
+  "B": 0.2,
+  "C": 0.5
+ },
+ "si_region": [
+  -0.14,
+  0.46,
+  -0.14,
+  0.42
+ ],
+ "fi": {
+  "red_h_max": 9,
+  "red_h_min": 172,
+  "red_s": 170,
+  "red_v": 170,
+  "gold_h": [
+   15,
+   30
+  ],
+  "gold_s": [
+   70,
+   200
+  ],
+  "gold_v": 150,
+  "red_min": 0.3,
+  "gold_min": 0.15
  }
 }
