@@ -150,7 +150,7 @@ id,name,faction,rarity,class,file
 154,Tamrus,Wilder,elite,Ranger,154_Tamrus.webp
 155,Olgath,Hypogean,elite,Ranger,155_Olgath.webp
 156,Edwin,Graveborn,elite,Warrior,156_Edwin.webp
-157,Awakened Maetria,Hypogean,legendary,Mage,157_Awakened_Maetria.webp
+157,Maetria,Hypogean,legendary,Mage,157_Maetria.webp
 158,Crassio,Mauler,elite,Ranger,158_Crassio.webp
 159,Emilia,Dimensional,elite,Mage,159_Emilia.webp
 160,Rem,Dimensional,elite,Warrior,160_Rem.webp
@@ -170,8 +170,8 @@ id,name,faction,rarity,class,file
 174,Lady Simona,Graveborn,elite,Mage,174_Lady_Simona.webp
 175,Lavatune,Hypogean,elite,Mage,175_Lavatune.webp
 176,Vika,Mauler,elite,Mage,176_Vika.webp
-177,Awakened Gavus,Celestial,legendary,Mage,177_Awakened_Gavus.webp
-178,Awakened Eugene,Hypogean,legendary,Mage,178_Awakened_Eugene.webp
+177,Gavus,Celestial,legendary,Mage,177_Gavus.webp
+178,Eugene,Hypogean,legendary,Mage,178_Eugene.webp
 179,Atheus,Wilder,elite,Mage,179_Atheus.webp
 180,Malkrie,Celestial,elite,Ranger,180_Malkrie.webp
 181,Awakened Lucius,Lightbearer,legendary,Warrior,181_Awakened_Lucius.webp
@@ -179,7 +179,7 @@ id,name,faction,rarity,class,file
 183,Bronn,Graveborn,elite,Warrior,183_Bronn.webp
 184,Kalthin,Hypogean,elite,Warrior,184_Kalthin.webp
 185,Hildwin,Draconis,legendary,Mage,185_Hildwin.webp
-186,Gwyneth,Draconis,legendary,Warrior,186_Gwyneth.webp
+186,Awakened Gwyneth,Draconis,legendary,Warrior,186_Awakened_Gwyneth.webp
 187,Nyla,Draconis,elite,Mage,187_Nyla.webp
 188,Pulina,Draconis,elite,Ranger,188_Pulina.webp
 189,Cassius,Draconis,elite,Mage,189_Cassius.webp
@@ -202,12 +202,12 @@ id,name,faction,rarity,class,file
 206,Knox,Hypogean,elite,Mage,206_Knox.webp
 207,Skylan,Draconis,legendary,Ranger,207_Skylan.webp
 208,Gorren,Mauler,elite,Ranger,208_Gorren.webp
-209,Awakened Zohra,Celestial,legendary,Mage,209_Awakened_Zohra.webp
+209,Zohra,Celestial,legendary,Mage,209_Zohra.webp
 210,Shalltear Bloodfallen,Dimensional,elite,Warrior,210_Shalltear_Bloodfallen.webp
 211,Sion,Draconis,elite,Ranger,211_Sion.webp
 212,Haelia,Draconis,legendary,Warrior,212_Haelia.webp
 213,Mira,Graveborn,elite,Mage,213_Mira.webp
-214,Awakened Envydiel,Hypogean,legendary,Ranger,214_Awakened_Envydiel.webp
+214,Envydiel,Hypogean,legendary,Ranger,214_Envydiel.webp
 215,Lysander,Celestial,elite,Ranger,215_Lysander.webp
 216,Velufira,Draconis,elite,Mage,216_Velufira.webp
 217,Marcille,Dimensional,elite,Mage,217_Marcille.webp
@@ -237,7 +237,7 @@ id,name,faction,rarity,class,file
 241,Harvey,Hypogean,elite,Warrior,241_Harvey.webp
 242,Dracula,Dimensional,elite,Mage,242_Dracula.webp
 243,Serennia,Draconis,elite,Ranger,243_Serennia.webp
-244,Awakened Hybris,Hypogean,legendary,Warrior,244_Awakened_Hybris.webp
+244,Hybris,Hypogean,legendary,Warrior,244_Hybris.webp
 245,Misfortis,Celestial,elite,Mage,245_Misfortis.webp
 246,Severin,Draconis,legendary,Ranger,246_Severin.webp
 247,Judy & Punch,Dimensional,elite,Mage,247_Judy__Punch.webp

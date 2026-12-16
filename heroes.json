@@ -1362,11 +1362,10 @@
   "id": 157,
   "name": "Maetria",
   "sheet": "hero/157.png",
-  "match": "match/157_Awakened_Maetria.webp",
+  "match": "match/157_Maetria.webp",
   "faction": "Hypogean",
   "rarity": "legendary",
-  "class": "Mage",
-  "match_name": "Awakened Maetria"
+  "class": "Mage"
  },
  {
   "id": 158,
@@ -1543,21 +1542,19 @@
   "id": 177,
   "name": "Gavus",
   "sheet": "hero/177.png",
-  "match": "match/177_Awakened_Gavus.webp",
+  "match": "match/177_Gavus.webp",
   "faction": "Celestial",
   "rarity": "legendary",
-  "class": "Mage",
-  "match_name": "Awakened Gavus"
+  "class": "Mage"
  },
  {
   "id": 178,
   "name": "Eugene",
   "sheet": "hero/178.png",
-  "match": "match/178_Awakened_Eugene.webp",
+  "match": "match/178_Eugene.webp",
   "faction": "Hypogean",
   "rarity": "legendary",
-  "class": "Mage",
-  "match_name": "Awakened Eugene"
+  "class": "Mage"
  },
  {
   "id": 179,
@@ -1626,11 +1623,10 @@
   "id": 186,
   "name": "Awakened Gwyneth",
   "sheet": "hero/186.png",
-  "match": "match/186_Gwyneth.webp",
+  "match": "match/186_Awakened_Gwyneth.webp",
   "faction": "Draconis",
   "rarity": "legendary",
-  "class": "Warrior",
-  "match_name": "Gwyneth"
+  "class": "Warrior"
  },
  {
   "id": 187,
@@ -1834,11 +1830,10 @@
   "id": 209,
   "name": "Zohra",
   "sheet": "hero/209.png",
-  "match": "match/209_Awakened_Zohra.webp",
+  "match": "match/209_Zohra.webp",
   "faction": "Celestial",
   "rarity": "legendary",
-  "class": "Mage",
-  "match_name": "Awakened Zohra"
+  "class": "Mage"
  },
  {
   "id": 210,
@@ -1880,11 +1875,10 @@
   "id": 214,
   "name": "Envydiel",
   "sheet": "hero/214.png",
-  "match": "match/214_Awakened_Envydiel.webp",
+  "match": "match/214_Envydiel.webp",
   "faction": "Hypogean",
   "rarity": "legendary",
-  "class": "Ranger",
-  "match_name": "Awakened Envydiel"
+  "class": "Ranger"
  },
  {
   "id": 215,
@@ -2151,11 +2145,10 @@
   "id": 244,
   "name": "Hybris",
   "sheet": "hero/244.png",
-  "match": "match/244_Awakened_Hybris.webp",
+  "match": "match/244_Hybris.webp",
   "faction": "Hypogean",
   "rarity": "legendary",
-  "class": "Warrior",
-  "match_name": "Awakened Hybris"
+  "class": "Warrior"
  },
  {
   "id": 245,
