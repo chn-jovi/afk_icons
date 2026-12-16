@@ -1,0 +1,1061 @@
+{
+ "date": "2026-12-16",
+ "account": "acc2",
+ "source": "hero roster screenshots, native resolution crops (2388x1668 screens)",
+ "count": 117,
+ "icons": [
+  {
+   "file": "Jerome.png",
+   "name": "Jerome",
+   "confirmed": false,
+   "match_score": 0.689,
+   "second_score": 0.435,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Scarlet.png",
+   "name": "Scarlet",
+   "confirmed": false,
+   "match_score": 0.833,
+   "second_score": 0.546,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Palmer.png",
+   "name": "Palmer",
+   "confirmed": false,
+   "match_score": 0.72,
+   "second_score": 0.55,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Alvida.png",
+   "name": "Alvida",
+   "confirmed": false,
+   "match_score": 0.7,
+   "second_score": 0.477,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Rowan.png",
+   "name": "Rowan",
+   "confirmed": false,
+   "match_score": 0.742,
+   "second_score": 0.407,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Raine.png",
+   "name": "Raine",
+   "confirmed": false,
+   "match_score": 0.75,
+   "second_score": 0.492,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Raoul.png",
+   "name": "Raoul",
+   "confirmed": false,
+   "match_score": 0.811,
+   "second_score": 0.596,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Adrian_Elyse.png",
+   "name": "Adrian  Elyse",
+   "confirmed": false,
+   "match_score": 0.787,
+   "second_score": 0.543,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Sonja.png",
+   "name": "Sonja",
+   "confirmed": false,
+   "match_score": 0.785,
+   "second_score": 0.575,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Rosaline.png",
+   "name": "Rosaline",
+   "confirmed": false,
+   "match_score": 0.738,
+   "second_score": 0.546,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Rigby.png",
+   "name": "Rigby",
+   "confirmed": false,
+   "match_score": 0.649,
+   "second_score": 0.402,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Cecilia.png",
+   "name": "Cecilia",
+   "confirmed": false,
+   "match_score": 0.794,
+   "second_score": 0.558,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Peggy.png",
+   "name": "Peggy",
+   "confirmed": false,
+   "match_score": 0.667,
+   "second_score": 0.391,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Ginneas.png",
+   "name": "Ginneas",
+   "confirmed": false,
+   "match_score": 0.658,
+   "second_score": 0.403,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Fawkes.png",
+   "name": "Fawkes",
+   "confirmed": false,
+   "match_score": 0.797,
+   "second_score": 0.443,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Oren.png",
+   "name": "Oren",
+   "confirmed": false,
+   "match_score": 0.777,
+   "second_score": 0.494,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Walker.png",
+   "name": "Walker",
+   "confirmed": false,
+   "match_score": 0.723,
+   "second_score": 0.517,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Eluard.png",
+   "name": "Eluard",
+   "confirmed": false,
+   "match_score": 0.846,
+   "second_score": 0.603,
+   "faction_tab": "Lightbearer",
+   "note": ""
+  },
+  {
+   "file": "Naroko.png",
+   "name": "Naroko",
+   "confirmed": false,
+   "match_score": 0.735,
+   "second_score": 0.432,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Talimar.png",
+   "name": "Talimar",
+   "confirmed": false,
+   "match_score": 0.722,
+   "second_score": 0.443,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Skreg.png",
+   "name": "Skreg",
+   "confirmed": false,
+   "match_score": 0.74,
+   "second_score": 0.512,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Villanelle.png",
+   "name": "Villanelle",
+   "confirmed": false,
+   "match_score": 0.826,
+   "second_score": 0.579,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Vika.png",
+   "name": "Vika",
+   "confirmed": false,
+   "match_score": 0.773,
+   "second_score": 0.511,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Kren.png",
+   "name": "Kren",
+   "confirmed": false,
+   "match_score": 0.822,
+   "second_score": 0.514,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Anasta.png",
+   "name": "Anasta",
+   "confirmed": false,
+   "match_score": 0.701,
+   "second_score": 0.458,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Tidus.png",
+   "name": "Tidus",
+   "confirmed": false,
+   "match_score": 0.73,
+   "second_score": 0.496,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Skriath.png",
+   "name": "Skriath",
+   "confirmed": false,
+   "match_score": 0.617,
+   "second_score": 0.346,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Valeri.png",
+   "name": "Valeri",
+   "confirmed": false,
+   "match_score": 0.807,
+   "second_score": 0.525,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Warek.png",
+   "name": "Warek",
+   "confirmed": false,
+   "match_score": 0.72,
+   "second_score": 0.472,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Numisu.png",
+   "name": "Numisu",
+   "confirmed": false,
+   "match_score": 0.767,
+   "second_score": 0.434,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Brutus.png",
+   "name": "Brutus",
+   "confirmed": false,
+   "match_score": 0.797,
+   "second_score": 0.41,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Khasos.png",
+   "name": "Khasos",
+   "confirmed": false,
+   "match_score": 0.762,
+   "second_score": 0.444,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Safiya.png",
+   "name": "Safiya",
+   "confirmed": false,
+   "match_score": 0.845,
+   "second_score": 0.605,
+   "faction_tab": "Mauler",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Lyca.png",
+   "name": "Awakened Lyca",
+   "confirmed": false,
+   "match_score": 0.727,
+   "second_score": 0.514,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Icariel.png",
+   "name": "Icariel",
+   "confirmed": false,
+   "match_score": 0.671,
+   "second_score": 0.378,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Tamrus.png",
+   "name": "Tamrus",
+   "confirmed": false,
+   "match_score": 0.752,
+   "second_score": 0.573,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Pippa.png",
+   "name": "Pippa",
+   "confirmed": false,
+   "match_score": 0.718,
+   "second_score": 0.435,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Atheus.png",
+   "name": "Atheus",
+   "confirmed": false,
+   "match_score": 0.769,
+   "second_score": 0.449,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Nevanthi.png",
+   "name": "Nevanthi",
+   "confirmed": false,
+   "match_score": 0.755,
+   "second_score": 0.576,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Lyca.png",
+   "name": "Lyca",
+   "confirmed": false,
+   "match_score": 0.635,
+   "second_score": 0.361,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Raku.png",
+   "name": "Raku",
+   "confirmed": false,
+   "match_score": 0.806,
+   "second_score": 0.511,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Mishka.png",
+   "name": "Mishka",
+   "confirmed": false,
+   "match_score": 0.764,
+   "second_score": 0.576,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Eironn.png",
+   "name": "Eironn",
+   "confirmed": false,
+   "match_score": 0.865,
+   "second_score": 0.596,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Trishea.png",
+   "name": "Trishea",
+   "confirmed": false,
+   "match_score": 0.648,
+   "second_score": 0.42,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Misha.png",
+   "name": "Misha",
+   "confirmed": false,
+   "match_score": 0.806,
+   "second_score": 0.541,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Tasi.png",
+   "name": "Tasi",
+   "confirmed": false,
+   "match_score": 0.716,
+   "second_score": 0.567,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Gorvo.png",
+   "name": "Gorvo",
+   "confirmed": false,
+   "match_score": 0.778,
+   "second_score": 0.453,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Lorsan.png",
+   "name": "Lorsan",
+   "confirmed": false,
+   "match_score": 0.739,
+   "second_score": 0.507,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Saurus.png",
+   "name": "Saurus",
+   "confirmed": false,
+   "match_score": 0.873,
+   "second_score": 0.544,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Gorok.png",
+   "name": "Gorok",
+   "confirmed": false,
+   "match_score": 0.802,
+   "second_score": 0.425,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Eironn.png",
+   "name": "Awakened Eironn",
+   "confirmed": false,
+   "match_score": 0.905,
+   "second_score": 0.645,
+   "faction_tab": "Wilder",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Shemira.png",
+   "name": "Awakened Shemira",
+   "confirmed": false,
+   "match_score": 0.765,
+   "second_score": 0.395,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Ivan.png",
+   "name": "Ivan",
+   "confirmed": false,
+   "match_score": 0.806,
+   "second_score": 0.412,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Randle.png",
+   "name": "Randle",
+   "confirmed": false,
+   "match_score": 0.824,
+   "second_score": 0.523,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Baden.png",
+   "name": "Baden",
+   "confirmed": false,
+   "match_score": 0.661,
+   "second_score": 0.481,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Lady_Simona.png",
+   "name": "Lady Simona",
+   "confirmed": false,
+   "match_score": 0.719,
+   "second_score": 0.447,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Izold.png",
+   "name": "Izold",
+   "confirmed": false,
+   "match_score": 0.698,
+   "second_score": 0.37,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Silas.png",
+   "name": "Silas",
+   "confirmed": false,
+   "match_score": 0.742,
+   "second_score": 0.496,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Grezhul.png",
+   "name": "Grezhul",
+   "confirmed": false,
+   "match_score": 0.722,
+   "second_score": 0.527,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Thoran.png",
+   "name": "Thoran",
+   "confirmed": false,
+   "match_score": 0.599,
+   "second_score": 0.328,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Ferael.png",
+   "name": "Ferael",
+   "confirmed": false,
+   "match_score": 0.809,
+   "second_score": 0.63,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Bronn.png",
+   "name": "Bronn",
+   "confirmed": false,
+   "match_score": 0.717,
+   "second_score": 0.461,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Daimon.png",
+   "name": "Daimon",
+   "confirmed": false,
+   "match_score": 0.771,
+   "second_score": 0.461,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Edwin.png",
+   "name": "Edwin",
+   "confirmed": false,
+   "match_score": 0.806,
+   "second_score": 0.561,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Fane.png",
+   "name": "Fane",
+   "confirmed": false,
+   "match_score": 0.64,
+   "second_score": 0.399,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Oden.png",
+   "name": "Oden",
+   "confirmed": false,
+   "match_score": 0.711,
+   "second_score": 0.517,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Treznor.png",
+   "name": "Treznor",
+   "confirmed": false,
+   "match_score": 0.813,
+   "second_score": 0.535,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Kalene.png",
+   "name": "Kalene",
+   "confirmed": false,
+   "match_score": 0.763,
+   "second_score": 0.349,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Hodgkin.png",
+   "name": "Hodgkin",
+   "confirmed": false,
+   "match_score": 0.831,
+   "second_score": 0.476,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Desira.png",
+   "name": "Desira",
+   "confirmed": false,
+   "match_score": 0.89,
+   "second_score": 0.687,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Lethos.png",
+   "name": "Lethos",
+   "confirmed": false,
+   "match_score": 0.843,
+   "second_score": 0.557,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Mira.png",
+   "name": "Mira",
+   "confirmed": false,
+   "match_score": 0.839,
+   "second_score": 0.532,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Thoran.png",
+   "name": "Awakened Thoran",
+   "confirmed": false,
+   "match_score": 0.9,
+   "second_score": 0.523,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Baden.png",
+   "name": "Awakened Baden",
+   "confirmed": false,
+   "match_score": 0.698,
+   "second_score": 0.386,
+   "faction_tab": "Graveborn",
+   "note": ""
+  },
+  {
+   "file": "Liberta.png",
+   "name": "Liberta",
+   "confirmed": false,
+   "match_score": 0.886,
+   "second_score": 0.696,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Daemia.png",
+   "name": "Daemia",
+   "confirmed": false,
+   "match_score": 0.79,
+   "second_score": 0.57,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Aurelia.png",
+   "name": "Aurelia",
+   "confirmed": false,
+   "match_score": 0.723,
+   "second_score": 0.454,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Alna.png",
+   "name": "Alna",
+   "confirmed": false,
+   "match_score": 0.768,
+   "second_score": 0.463,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Awakened_Athalia.png",
+   "name": "Awakened Athalia",
+   "confirmed": false,
+   "match_score": 0.784,
+   "second_score": 0.508,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Talene.png",
+   "name": "Talene",
+   "confirmed": false,
+   "match_score": 0.853,
+   "second_score": 0.533,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Elijah_Lailah.png",
+   "name": "Elijah  Lailah",
+   "confirmed": false,
+   "match_score": 0.84,
+   "second_score": 0.406,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Haelus.png",
+   "name": "Haelus",
+   "confirmed": false,
+   "match_score": 0.81,
+   "second_score": 0.371,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Flora.png",
+   "name": "Flora",
+   "confirmed": false,
+   "match_score": 0.679,
+   "second_score": 0.534,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Wu_Kong.png",
+   "name": "Wu Kong",
+   "confirmed": false,
+   "match_score": 0.679,
+   "second_score": 0.547,
+   "faction_tab": "Celestial",
+   "note": ""
+  },
+  {
+   "file": "Hybris.png",
+   "name": "Hybris",
+   "confirmed": false,
+   "match_score": 0.732,
+   "second_score": 0.433,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Lucilla.png",
+   "name": "Lucilla",
+   "confirmed": false,
+   "match_score": 0.803,
+   "second_score": 0.495,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Lavatune.png",
+   "name": "Lavatune",
+   "confirmed": false,
+   "match_score": 0.832,
+   "second_score": 0.512,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Eugene.png",
+   "name": "Eugene",
+   "confirmed": false,
+   "match_score": 0.877,
+   "second_score": 0.624,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Knox.png",
+   "name": "Knox",
+   "confirmed": false,
+   "match_score": 0.783,
+   "second_score": 0.418,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Mehira.png",
+   "name": "Mehira",
+   "confirmed": false,
+   "match_score": 0.807,
+   "second_score": 0.433,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Mortas.png",
+   "name": "Mortas",
+   "confirmed": false,
+   "match_score": 0.795,
+   "second_score": 0.38,
+   "faction_tab": "Hypogean",
+   "note": ""
+  },
+  {
+   "file": "Athena.png",
+   "name": "Athena",
+   "confirmed": false,
+   "match_score": 0.676,
+   "second_score": 0.481,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Saitama.png",
+   "name": "Saitama",
+   "confirmed": false,
+   "match_score": 0.837,
+   "second_score": 0.752,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Shuna.png",
+   "name": "Shuna",
+   "confirmed": false,
+   "match_score": 0.69,
+   "second_score": 0.523,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Judy_Punch.png",
+   "name": "Judy & Punch",
+   "confirmed": false,
+   "match_score": 0.759,
+   "second_score": 0.44,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Rem.png",
+   "name": "Rem",
+   "confirmed": false,
+   "match_score": 0.76,
+   "second_score": 0.644,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Medusa.png",
+   "name": "Medusa",
+   "confirmed": false,
+   "match_score": 0.736,
+   "second_score": 0.513,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Albedo.png",
+   "name": "Albedo",
+   "confirmed": false,
+   "match_score": 0.812,
+   "second_score": 0.525,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Kafka_Hibino.png",
+   "name": "Kafka Hibino",
+   "confirmed": false,
+   "match_score": 0.809,
+   "second_score": 0.61,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Laios.png",
+   "name": "Laios",
+   "confirmed": false,
+   "match_score": 0.792,
+   "second_score": 0.639,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Emilia.png",
+   "name": "Emilia",
+   "confirmed": false,
+   "match_score": 0.687,
+   "second_score": 0.516,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Joan_of_Arc.png",
+   "name": "Joan of Arc",
+   "confirmed": false,
+   "match_score": 0.808,
+   "second_score": 0.573,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Merlin.png",
+   "name": "Merlin",
+   "confirmed": false,
+   "match_score": 0.75,
+   "second_score": 0.559,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Kikoru_Shinomiya.png",
+   "name": "Kikoru Shinomiya",
+   "confirmed": false,
+   "match_score": 0.839,
+   "second_score": 0.575,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Rimuru.png",
+   "name": "Rimuru",
+   "confirmed": false,
+   "match_score": 0.568,
+   "second_score": 0.533,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Robin_Hood.png",
+   "name": "Robin Hood",
+   "confirmed": false,
+   "match_score": 0.724,
+   "second_score": 0.42,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Ezio.png",
+   "name": "Ezio",
+   "confirmed": false,
+   "match_score": 0.804,
+   "second_score": 0.528,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Leonardo.png",
+   "name": "Leonardo",
+   "confirmed": false,
+   "match_score": 0.67,
+   "second_score": 0.631,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Terrible_Tornado.png",
+   "name": "Terrible Tornado",
+   "confirmed": false,
+   "match_score": 0.812,
+   "second_score": 0.629,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Mulan.png",
+   "name": "Mulan",
+   "confirmed": false,
+   "match_score": 0.88,
+   "second_score": 0.632,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Geralt.png",
+   "name": "Geralt",
+   "confirmed": false,
+   "match_score": 0.773,
+   "second_score": 0.532,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Marcille.png",
+   "name": "Marcille",
+   "confirmed": false,
+   "match_score": 0.765,
+   "second_score": 0.584,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Arthur.png",
+   "name": "Arthur",
+   "confirmed": false,
+   "match_score": 0.631,
+   "second_score": 0.418,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Melusina.png",
+   "name": "Melusina",
+   "confirmed": false,
+   "match_score": 0.73,
+   "second_score": 0.459,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "QUEEN.png",
+   "name": "QUEEN",
+   "confirmed": false,
+   "match_score": 0.666,
+   "second_score": 0.418,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "JOKER.png",
+   "name": "JOKER",
+   "confirmed": false,
+   "match_score": 0.744,
+   "second_score": 0.501,
+   "faction_tab": "Dimensional",
+   "note": ""
+  },
+  {
+   "file": "Hildwin.png",
+   "name": "Hildwin",
+   "confirmed": false,
+   "match_score": 0.8,
+   "second_score": 0.528,
+   "faction_tab": "Dragon",
+   "note": ""
+  }
+ ]
+}
