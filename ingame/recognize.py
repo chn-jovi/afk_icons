@@ -166,8 +166,8 @@ def _stpl_cxs(n):
     t = CFG["star_tpl"]; return [t["cx"][str(n)] + (i - (n - 1) / 2) * t["pitch"] for i in range(n)]
 
 
-def star_patch(L, cx):
-    t = CFG["star_tpl"]; h = t["half"]; x = int(round(cx)); y = t["cy"]; return L[y - h:y + h, x - h:x + h]
+def star_patch(L, cx, dx=0, dy=0):
+    t = CFG["star_tpl"]; h = t["half"]; x = int(round(cx)) + dx; y = t["cy"] + dy; return L[y - h:y + h, x - h:x + h]
 
 
 def star_lab(im, x, y, s):
@@ -182,13 +182,23 @@ def _clos(P, t):
 def star_hypotheses(L, T):
     """Score of every (colour, count) hypothesis. T = {colour: (mean, sd)} per-pixel Lab star templates (26x26).
     score = S_in * S_out; S_in = mean closeness of the star slots to the colour template, S_out = how little the two neighbouring slots
-    (one pitch beyond the strip, if inside the band) look like any star. closeness = exp(-0.5*sum(((Lab-mean)/sd)^2))."""
-    t = CFG["star_tpl"]; cols = t["colours"]; lo, hi = t["band_x"]; h = t["half"]; out = {}
+    (one pitch beyond the strip, if inside the image) look like any star. closeness = exp(-0.5*sum(((Lab-mean)/sd)^2)).
+    The frame position is uncertain by a pixel or two (stat screens): every hypothesis takes its best score over offsets of +-shift px (config star_tpl.shift)."""
+    t = CFG["star_tpl"]; cols = t["colours"]; lo, hi = t["band_x"]; h = t["half"]; sh = t["shift"]; cache = {}
+    def clos(k, cx, dx, dy):
+        key = (k, int(round(cx)), dx, dy)
+        if key not in cache: cache[key] = float(_clos(star_patch(L, cx, dx, dy), T[k]).mean())
+        return cache[key]
+    out = {}
     for n in range(1, 6):
-        xs = _stpl_cxs(n); fl = [f for f in (xs[0] - t["pitch"], xs[-1] + t["pitch"]) if lo + h <= f <= hi - h + 4]
-        sout = float(np.mean([1 - max(_clos(star_patch(L, f), T[k]).mean() for k in cols) for f in fl])) if fl else 1.0
+        xs = _stpl_cxs(n); fl = [f for f in (xs[0] - t["pitch"], xs[-1] + t["pitch"]) if h + sh <= f <= 164 - h - sh]
         for k in cols:
-            out[(k, n)] = float(np.mean([_clos(star_patch(L, cx), T[k]).mean() for cx in xs])) * sout
+            best = 0.0
+            for dy in range(-sh, sh + 1):
+                for dx in range(-sh, sh + 1):
+                    sout = float(np.mean([1 - max(clos(kk, f, dx, dy) for kk in cols) for f in fl])) if fl else 1.0
+                    best = max(best, float(np.mean([clos(k, cx, dx, dy) for cx in xs])) * sout)
+            out[(k, n)] = best
     return out
 
 
