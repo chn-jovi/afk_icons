@@ -196,18 +196,41 @@ def fi_maps(im):
     return red.astype(np.float32), gold.astype(np.float32)
 
 
+def fi_lab(im):
+    """Frame box -> 200x200 Lab (float32)."""
+    x, y, s = [int(round(v)) for v in _geom(im)]
+    return cv2.cvtColor(cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32)
+
+
+def fi_gray(im):
+    """Frame box -> 200x200 grayscale (float32)."""
+    x, y, s = [int(round(v)) for v in _geom(im)]
+    return cv2.cvtColor(cv2.resize(im[max(y, 0):y + s, max(x, 0):x + s], (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(np.float32)
+
+
+def _wcorr(v, t, w):
+    a = v - (w * v).sum() / w.sum(); b = t - (w * t).sum() / w.sum()
+    return float((w * a * b).sum() / np.sqrt((w * a * a).sum() * (w * b * b).sum() + 1e-9))
+
+
 def step_fi(im):
-    """Gem count. Per spot (centre / left / right): weighted red match and weighted gold match against the masks
-    (fi_masks.npz). A spot has a gem when both are above the cut-offs. left+right -> 9, centre only -> 3, none -> 0.
-    Returns (fi, scores, uncertain)."""
-    d = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fi_masks.npz"))
-    red, gold = fi_maps(im); f = CFG["fi"]; sc = {}; has = {}; unc = False
+    """Gem count. Main score per spot (centre / left / right): the red colour score. Per gem-shape pixel
+    exp(-0.5*sum(((Lab-mean)/sigma)^2)) against the gem-present colour model (fi_red.npz, sigma floored), averaged with
+    edge-distance^2 weights. logit(score) of gem-present spots is ~normal: red >= pass (0.1% point) -> gem, red < cut (0.01% point) -> no gem.
+    Only a spot with cut <= red < pass gets the grayscale check (weighted correlation with the gem pattern, fi_gray.npz; Fisher z ~ normal):
+    gray < gray_cut (0.01% point) -> no gem, gray_cut <= gray < gray_pass (0.1% point) -> gem with a warning, gray >= gray_pass -> gem.
+    left+right -> 9, centre only -> 3, none -> 0. Returns (fi, scores, uncertain)."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    d = np.load(os.path.join(here, "fi_red.npz")); f = CFG["fi"]; L = fi_lab(im); sc = {}; has = {}; unc = False; G = gray = None
     for k in "CLR":
-        r = float((d["red_" + k] * red).sum() / d["red_" + k].sum())
-        g = float((d["gold_" + k] * gold).sum() / max(d["gold_" + k].sum(), 1e-6))
-        sc[k] = (round(r, 2), round(g, 2)); has[k] = r >= f["red_min"] and g >= f["gold_min"]
-        if f["red_min"] - 0.12 < r < f["red_min"] + 0.12: unc = True          # red close to the cut-off
-        elif r >= f["red_min"] and f["gold_min"] - 0.06 < g < f["gold_min"] + 0.06: unc = True   # red ok, gold close
+        V = L[d["T_" + k]]; sd = np.maximum(d["sd_" + k], f["sd_floor"])
+        r = float((d["W_" + k] * np.exp(-0.5 * (((V - d["mu_" + k]) / sd) ** 2).sum(1))).sum() / d["W_" + k].sum())
+        sc[k] = (round(r, 2),); has[k] = r >= f["pass"]
+        if f["cut"] <= r < f["pass"]:
+            if G is None: G = np.load(os.path.join(here, "fi_gray.npz")); gray = fi_gray(im)
+            v = gray[G["reg_" + k]]; v = (v - v.mean()) / (v.std() + 1e-6); y = _wcorr(v, G["tmpl_" + k], G["w_" + k])
+            sc[k] = (round(r, 2), round(y, 2)); has[k] = y >= f["gray_cut"]
+            if has[k] and y < f["gray_pass"]: unc = True
     fi = 9 if (has["L"] and has["R"]) else 3 if has["C"] else 0
     return fi, sc, unc
 

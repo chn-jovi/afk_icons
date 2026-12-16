@@ -93,20 +93,10 @@
   0.42
  ],
  "fi": {
-  "red_h_max": 9,
-  "red_h_min": 172,
-  "red_s": 170,
-  "red_v": 170,
-  "gold_h": [
-   15,
-   30
-  ],
-  "gold_s": [
-   70,
-   200
-  ],
-  "gold_v": 150,
-  "red_min": 0.3,
-  "gold_min": 0.15
+  "sd_floor": 16,
+  "cut": 0.33,
+  "pass": 0.42,
+  "gray_cut": 0.06,
+  "gray_pass": 0.31
  }
 }
