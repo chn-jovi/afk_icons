@@ -53,28 +53,44 @@ def step_frame_colour(im, x, y, s):
     return best, votes.count(best), len(votes)
 
 
+PLUS_TAN = np.array([170., 131., 155.], np.float32)   # Lab of the tan corner ornament
+PLUS_SG = np.array([25., 12., 12.], np.float32)
+
+
+def plus_score(c):
+    """Frame box -> 200x200 Lab; per corner (top-right, bottom-left, 0.17 of the frame) mean Gaussian closeness to the ornament tan; min of the two."""
+    L = cv2.cvtColor(cv2.resize(c, (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32); k = int(.17 * 200)
+    return float(min(np.exp(-0.5 * (((a - PLUS_TAN) / PLUS_SG) ** 2).sum(2)).mean() for a in (L[:k, 200 - k:], L[200 - k:, :k])))
+
+
+_PLUS = None
+
+
 def step_ornaments(im, x, y, s):
-    """Corner ornaments appear only on '+' tiers (top-right and bottom-left corners).
-    Ornament pixels (tan), normalised by frame size; '+' if both corners exceed the limit.
-    (Top-left / bottom-right are measured for reference only: the SI wings and ring make them unusable as a baseline.)"""
-    t = CFG["tier"]
-    hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)
-    c = int(t["corner_ratio"] * s); S = int(s); e = 3
-    bl = _tan(hsv, y + S - c, y + S + e, x - e, x + c)
-    tr = _tan(hsv, y - e, y + c, x + S - c, x + S + e)
-    tl = _tan(hsv, y - e, y + c, x - e, x + c)
-    br = _tan(hsv, y + S - c, y + S + e, x + S - c, x + S + e)
-    k = (s / 160) ** 2
-    return (bl / k > t["ornament_min"] and tr / k > t["ornament_min"]), dict(bl=bl, tr=tr, tl=tl, br=br)
+    """'+' tiers have ornaments in the top-right and bottom-left corners. Score = plus_score (see tools/build_plus.py, plus.npz): >= pass (0.1% lower point of
+    the '+' distribution, logit-normal) -> '+', < cut (0.01% point) -> no '+', in between -> nearer side with uncertain=True.
+    Returns (is_plus, dict(score, uncertain))."""
+    global _PLUS
+    if _PLUS is None: _PLUS = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plus.npz"))
+    p = "lo_" if LOWRES else "hi_"; sc = plus_score(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))])
+    if sc >= _PLUS[p + "pass"]: return True, dict(score=round(sc, 3), uncertain=False)
+    if sc < _PLUS[p + "cut"]: return False, dict(score=round(sc, 3), uncertain=False)
+    return sc >= 0.5 * (_PLUS[p + "pass"] + _PLUS[p + "cut"]), dict(score=round(sc, 3), uncertain=True)
+
+
+def read_tier_ex(path_or_img):
+    """Tier = frame colour + '+' ornaments. Returns (tier, plus_uncertain)."""
+    im = cv2.imread(path_or_img) if isinstance(path_or_img, str) else path_or_img
+    x, y, s = _geom(im)
+    base, n, tot = step_frame_colour(im, x, y, s)
+    if base == "Ascended": return base, False
+    plus, info = step_ornaments(im, x, y, s)
+    return base + ("+" if plus else ""), info["uncertain"]
 
 
 def read_tier(path_or_img):
     """Tier = frame colour (position -> colour -> ornaments)."""
-    im = cv2.imread(path_or_img) if isinstance(path_or_img, str) else path_or_img
-    x, y, s = _geom(im)
-    base, n, tot = step_frame_colour(im, x, y, s)
-    plus, _ = step_ornaments(im, x, y, s)
-    return base + ("+" if plus and base != "Ascended" else "")
+    return read_tier_ex(path_or_img)[0]
 
 
 def _star_mask(im, x, y, s):
@@ -369,12 +385,13 @@ def step_name(im):
 def _read_core(path):
     """Frame first, then stars in three steps: presence -> count -> colour."""
     im = cv2.imread(path) if isinstance(path, str) else path
-    tier = read_tier(im)
+    tier, plus_unc = read_tier_ex(im)
     x, y, s = _geom(im)
     si, si_margin, si_step = step_si(im, x, y, s)
     si_warn = "SI uncertain" if si_margin < CFG["si_warn_margin"][si_step] else None
     none = dict(tier=tier, stars=0, colour="none", engraving="", si=si, si_margin=si_margin, fi="-")
-    if si_warn: none["warn"] = si_warn
+    if plus_unc: none["warn"] = "tier + uncertain"
+    if si_warn: none["warn"] = (none.get("warn", "") + " " + si_warn).strip()
     if not tier.startswith("Ascended"):
         return none
     fi, fi_scores, fi_unc = step_fi(im)
