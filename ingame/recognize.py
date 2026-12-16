@@ -392,7 +392,7 @@ def step_fi(im):
     global _FI
     if _FI is None: _FI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fi_models.npz"))
     d = _FI; p = _prof(); f = CFG["fi"]; L = fi_lab(im); sc = {}; has = {}; unc = False; gray = None
-    cut, pas, gcut, gpas = [float(d["%s_%s" % (p, k)]) for k in ("cut", "pass_", "gray_cut", "gray_pass")]
+    cut, pas, gcut, gpas = [float(d["%s_%s" % (p, k)]) for k in ("cut", "pass_", "gray_cut", "gray_pass")]; cut01 = cut; cut = float(d[p + "_cut2"])   # red below the 0.001% point of gem-present spots: no gem; between it and pass the grayscale cue decides
     for k in "CLR":
         V = L[d["T_" + k]]; sd = np.maximum(d["%s_sd_%s" % (p, k)], f["sd_floor"])
         r = float((d["W_" + k] * np.exp(-0.5 * (((V - d["%s_mu_%s" % (p, k)]) / sd) ** 2).sum(1))).sum() / d["W_" + k].sum())
@@ -401,7 +401,7 @@ def step_fi(im):
             if gray is None: gray = fi_gray(im)
             v = gray[d["reg_" + k]]; v = (v - v.mean()) / (v.std() + 1e-6); y = _wcorr(v, d["%s_tmpl_%s" % (p, k)], d["%s_w_%s" % (p, k)])
             sc[k] = (round(r, 2), round(y, 2)); has[k] = y >= gcut
-            if has[k] and y < gpas: unc = True
+            if (has[k] and y < gpas) or (not has[k] and r >= cut01): unc = True   # the cues disagree (red looks like a gem, gray does not) -> warning
     fi = 9 if (has["L"] and has["R"]) else 3 if has["C"] else 0
     return fi, sc, unc
 
@@ -442,8 +442,10 @@ def step_name(im):
     lv = []
     for m in ("gray", "lab16"):
         z = Z[m][b]; lv.append("pass" if z >= d[p + "zp_" + m] else "fail" if z < d[p + "zc_" + m] else "warn")
+    margin = float(st[b] - st[b2])
+    if "fail" not in lv and margin >= d[p + "margin_pass"]: lv = ["pass" if v == "warn" else v for v in lv]   # a spot in the warning band is accepted when the hero clearly beats every other candidate
     status = "fail" if "fail" in lv else "pass" if lv == ["pass", "pass"] else "warn"
-    info = dict(gray=round(float(np.tanh(Z["gray"][b])), 3), lab16=round(float(np.tanh(Z["lab16"][b])), 3), levels=lv,
+    info = dict(margin=round(margin, 2), gray=round(float(np.tanh(Z["gray"][b])), 3), lab16=round(float(np.tanh(Z["lab16"][b])), 3), levels=lv,
                 second=str(names[b2]), second_gray=round(float(np.tanh(Z["gray"][b2])), 3), second_lab16=round(float(np.tanh(Z["lab16"][b2])), 3))
     return str(names[b]), status, info
 
@@ -472,9 +474,10 @@ def _read_core(path):
     out = dict(tier=tier, stars=st["n"], colour=st["colour"], engraving={"yellow": 0, "orange": 30, "red": 60}[st["colour"]], star_score=st["score"], star_margin=st["margin"],
                si=si, si_margin=si_margin, fi=fi, fi_scores=fi_scores)
     if "warn" in none: out["warn"] = none["warn"]
-    if st["status"] == "uncertain": warn(out, "star score uncertain")
+    # two cues (star score, bottom bar): a star score in the warning band is accepted when the bar is there; a clear star score is not doubted for a bar between its 0.1 % and 0.01 % lines
+    if st["status"] == "uncertain" and not bar: warn(out, "star score uncertain")
     if not st["margin_ok"]: warn(out, "star colour/count uncertain")
-    if not bar: warn(out, "stars found but bottom bar missing")
+    if (st["status"] == "stars" and bar_ratio > ck["bar_cut"]) or (st["status"] == "uncertain" and not bar): warn(out, "stars found but bottom bar missing")
     return out
 
 

@@ -1,13 +1,15 @@
 """FI (gem count) models for every profile of profiles.json -> fi_models.npz (replaces fi_red.npz / fi_gray.npz and the fi cut-offs in config.json).
 Data: tools/dataset.py variants of the labelled Ascended roster icons (k shifted / rescaled / degraded copies each). Gem shapes come from fi_masks.npz.
 Per spot (C / L / R): red colour model (per-pixel Lab mean / sd of gem-present variants, edge-distance^2 weights; score = weighted mean of exp(-.5 sum(((Lab-mu)/max(sd, floor))^2)))
-and grayscale pattern model (Fisher-weighted template; score = weighted correlation, Fisher z). Cut-offs: the score of gem-present spots is scored by 5-fold models
+and grayscale pattern model (Fisher-weighted template; score = weighted correlation, Fisher z). Band: gray (the second cue) decides every spot whose red score lies between the 0.001 % point (cut2) and pass; the gem-absent red scores stay far below cut2.
+Cut-offs: the score of gem-present spots is scored by 5-fold models
 that never saw that hero; its logit (red) / Fisher z (gray) is ~normal; pass = 0.1 % point, cut = 0.01 % point of that fit.
 Usage: python3 tools/build_fi.py [k=8] [seed=0]"""
 import sys, os
 import cv2, numpy as np
 from scipy import stats
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import dataset as D
+from tails import tail_points
 R = D.R; HERE = D.HERE; FLOOR = R.CFG["fi"]["sd_floor"]
 M = np.load(os.path.join(HERE, "fi_masks.npz")); SH = {k: M["red_" + k] > 0 for k in "CLR"}
 REG = {k: cv2.dilate(SH[k].astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (17, 17))) > 0 for k in "CLR"}
@@ -48,16 +50,16 @@ def gray(m, s, G):
 def main(k=8, seed=0):
     out = {}
     for prof in D.PROFILES:
-        V, G, lab, hero = features(prof, k, seed); names = sorted(set(hero)); fold = np.array([names.index(h) % 5 for h in hero]); zr = []; zg = []; negr = []
+        V, G, lab, hero = features(prof, k, seed); names = sorted(set(hero)); fold = np.array([names.index(h) % 5 for h in hero]); zr = []; zg = []; negr = []; negz = []
         for f in range(5):
             m = fit(V, G, lab, np.where(fold != f)[0]); te = np.where(fold == f)[0]
             for s in "CLR":
                 pos = positive(lab, s)[te]; r = red(m, s, V[s][te]); g = gray(m, s, G[s][te])
-                zr += list(np.log(np.clip(r[pos], 1e-4, 1 - 1e-4) / (1 - np.clip(r[pos], 1e-4, 1 - 1e-4)))); zg += list(np.arctanh(np.clip(g[pos], -.999, .999))); negr += list(r[~pos])
+                zr += list(np.log(np.clip(r[pos], 1e-4, 1 - 1e-4) / (1 - np.clip(r[pos], 1e-4, 1 - 1e-4)))); zg += list(np.arctanh(np.clip(g[pos], -.999, .999))); negr += list(r[~pos]); negz += list(np.log(np.clip(r[~pos], 1e-4, 1 - 1e-4) / (1 - np.clip(r[~pos], 1e-4, 1 - 1e-4))))
         zr, zg = np.array(zr), np.array(zg); sg = lambda z: 1 / (1 + np.exp(-z)); q = lambda a, p: a.mean() + stats.norm.ppf(p) * a.std(ddof=1)
-        th = dict(pass_=sg(q(zr, 1e-3)), cut=sg(q(zr, 1e-4)), gray_pass=np.tanh(q(zg, 1e-3)), gray_cut=np.tanh(q(zg, 1e-4)))
-        print("%s: n gem-present spots %d; red logit mean %.2f sd %.2f (shapiro p %.2g) -> pass %.3f cut %.3f | gem-absent max %.3f | gray z mean %.2f sd %.2f -> pass %.3f cut %.3f" % (
-            prof, len(zr), zr.mean(), zr.std(ddof=1), stats.shapiro(zr[:5000]).pvalue, th["pass_"], th["cut"], max(negr), zg.mean(), zg.std(ddof=1), th["gray_pass"], th["gray_cut"]))
+        th = dict(pass_=sg(q(zr, 1e-3)), cut=sg(q(zr, 1e-4)), gray_pass=np.tanh(q(zg, 1e-3)), gray_cut=np.tanh(q(zg, 1e-4)), cut2=sg(q(zr, 1e-5)))
+        print("%s: n gem-present spots %d; red logit mean %.2f sd %.2f (shapiro p %.2g) -> pass %.3f cut %.3f | gem-absent max %.3f | 0.001%% point %.3f | gray z mean %.2f sd %.2f -> pass %.3f cut %.3f" % (
+            prof, len(zr), zr.mean(), zr.std(ddof=1), stats.shapiro(zr[:5000]).pvalue, th["pass_"], th["cut"], max(negr), th['cut2'], zg.mean(), zg.std(ddof=1), th["gray_pass"], th["gray_cut"]))
         m = fit(V, G, lab, np.arange(len(lab)))
         for s in "CLR":
             for key in ("mu", "sd", "tmpl", "w"): out["%s_%s_%s" % (prof, key, s)] = m["%s_%s" % (key, s)].astype(np.float32)
