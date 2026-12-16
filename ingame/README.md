@@ -11,8 +11,8 @@ Roster-screen icon crops with growth status (frame, ring, stars) for recognition
 
 ## Star rules (verified on 246 icons, 2026-12-16)
 - Star count = Ascended n Star (1-5).
-- Star colour = engraving: yellow 0, orange 30, red 60.
-- No stars: Elite..Mythic+ or plain Ascended (not read yet; frame colour TBD). SI (ring/wings) and FI (gem): TBD.
+- Star colour = engraving: yellow 0, orange 30, red 60. Measured as Lab *a* (redness) in a small window at each star centre: yellow 121-125, orange 144-147, red 173-180 (threshold 133.5). Tier = frame colour + corner ornaments ("+"). All geometry is relative to the detected frame, so image size does not matter.
+- Tier: frame colour = Lab (a,b) averaged on the four edges, majority vote (Ascended/Elite/Legendary/Mythic), then corner ornaments (top-right + bottom-left) => "+". Stars (Ascended frames only): presence -> count -> colour, cross-checked by the dark bottom bar. SI (ring/wings) and FI (gem): TBD.
 
 ## Adding new screenshots
 1. Crop each 5x5 roster tile (frame + ~20px margin) at native resolution; skip Lv.1 icons without stars (not owned) and half-cut rows.

@@ -56,8 +56,8 @@ acc1,Kaz,Kaz.png,Ascended 1 Star,1,yellow,0,image
 acc1,Oku,Oku.png,Ascended 1 Star,1,yellow,0,image
 acc1,Eorin,Eorin.png,Ascended 1 Star,1,yellow,0,image
 acc1,Solise,Solise.png,Ascended 1 Star,1,yellow,0,image
-acc1,Icariel,Icariel.png,Legendary+,0,none,,image (frame colour + corner ornaments)
-acc1,Gorok,Gorok.png,Legendary+,0,none,,image (frame colour + corner ornaments)
+acc1,Icariel,Icariel.png,Mythic+,0,none,,image (frame colour + corner ornaments)
+acc1,Gorok,Gorok.png,Mythic+,0,none,,image (frame colour + corner ornaments)
 acc1,Lorsan,Lorsan.png,Ascended 1 Star,1,yellow,0,image
 acc1,Lyca,Lyca.png,Ascended 1 Star,1,yellow,0,image
 acc1,Nemora,Nemora.png,Ascended 1 Star,1,yellow,0,image
@@ -80,8 +80,8 @@ acc1,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image
 acc1,Edwin,Edwin.png,Ascended 1 Star,1,yellow,0,image
 acc1,Fane,Fane.png,Ascended 1 Star,1,yellow,0,image
 acc1,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image
-acc1,Lethos,Lethos.png,Legendary+,0,none,,image (frame colour + corner ornaments)
-acc1,Mira,Mira.png,Legendary+,0,none,,image (frame colour + corner ornaments)
+acc1,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments)
+acc1,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments)
 acc1,Awakened Athalia,Awakened_Athalia.png,Ascended 1 Star,1,red,60,image
 acc1,Liberta,Liberta.png,Ascended 1 Star,1,red,60,image
 acc1,Daemia,Daemia.png,Ascended 1 Star,1,red,60,image
@@ -198,7 +198,7 @@ acc2,Treznor,Treznor.png,Ascended 1 Star,1,yellow,0,image
 acc2,Kalene,Kalene.png,Ascended 1 Star,1,yellow,0,image
 acc2,Hodgkin,Hodgkin.png,Ascended 1 Star,1,yellow,0,image
 acc2,Desira,Desira.png,Ascended 1 Star,1,yellow,0,image
-acc2,Lethos,Lethos.png,Legendary+,0,none,,image (frame colour + corner ornaments)
+acc2,Lethos,Lethos.png,Mythic+,0,none,,image (frame colour + corner ornaments)
 acc2,Mira,Mira.png,Mythic+,0,none,,image (frame colour + corner ornaments)
 acc2,Awakened Thoran,Awakened_Thoran.png,Legendary,0,none,,image (frame colour + corner ornaments)
 acc2,Awakened Baden,Awakened_Baden.png,Legendary,0,none,,image (frame colour + corner ornaments)

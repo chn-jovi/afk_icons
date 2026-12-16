@@ -1,20 +1,49 @@
 {
- "note": "Ratios are relative to the icon crop width W (crop = frame + 20px margin at 2388px-wide screenshots). Verified 2026-12-16 on 246 icons.",
- "frame_offset_ratio": 0.106,
- "frame_size_ratio": 0.813,
- "star_band": {
-  "x": [
-   0.118,
-   0.925
-  ],
-  "y": [
-   0.789,
-   0.963
-  ]
+ "frame": {
+  "bg_diff": 60
  },
- "star_width_ratio": 0.137,
- "min_area_ratio": 0.004,
- "colour": {
+ "tier": {
+  "corner_ratio": 0.17,
+  "ornament_min": 470,
+  "edge_w": [
+   0.045,
+   0.065
+  ],
+  "edge_span": [
+   0.3,
+   0.7
+  ],
+  "centres": {
+   "Ascended": [
+    141,
+    108
+   ],
+   "Mythic": [
+    178.5,
+    150.5
+   ],
+   "Elite": [
+    178.5,
+    70.5
+   ],
+   "Legendary": [
+    123,
+    187.5
+   ]
+  }
+ },
+ "star": {
+  "band_x": [
+   0.1189,
+   0.9075
+  ],
+  "band_y": [
+   0.7758,
+   0.9458
+  ],
+  "star_width": 0.1339,
+  "min_area": 0.00382,
+  "min_fill": 0.25,
   "gold_h": [
    8,
    35
@@ -24,7 +53,27 @@
   "red_h_hi": 165,
   "red_s": 110,
   "v": 170,
-  "orange_max_h": 20
+  "centre_half": 0.2,
+  "orange_min_a": 133.5,
+  "height": [
+   0.09,
+   0.17
+  ],
+  "bar": {
+   "x": [
+    0.1,
+    0.9
+   ],
+   "above": [
+    0.69,
+    0.725
+   ],
+   "below": [
+    0.755,
+    0.79
+   ],
+   "max_ratio": 0.56
+  }
  },
  "rules": {
   "stars": "number of stars = ascended star count (Ascended 1-5 Star)",
@@ -32,12 +81,5 @@
   "orange": "engraving 30",
   "red": "engraving 60",
   "no stars": "frame colour: purple/white=Ascended, blue-purple=Elite, gold=Legendary, red=Mythic; corner ornaments (top-right and bottom-left) present => \"+\""
- },
- "tier": {
-  "gold_max_h": 40,
-  "red_min_h": 165,
-  "elite_min_h": 135,
-  "corner_ratio": 0.17,
-  "ornament_min": 300
  }
 }
