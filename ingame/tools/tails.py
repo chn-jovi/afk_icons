@@ -22,4 +22,6 @@ def tail_points(x, upper, p1=1e-3, p2=1e-4):
     if stats.shapiro(y[:5000]).pvalue <= stats.shapiro(s).pvalue: return plain, dict(method="normal", p=stats.shapiro(s).pvalue)
     if upper: pts = (_inv(y.mean() + stats.norm.ppf(1 - p1) * y.std(ddof=1), lam), _inv(y.mean() + stats.norm.ppf(1 - p2) * y.std(ddof=1), lam))
     else: pts = (_inv(y.mean() - stats.norm.ppf(1 - p1) * y.std(ddof=1), lam), _inv(y.mean() - stats.norm.ppf(1 - p2) * y.std(ddof=1), lam))
+    lo, hi = x.mean() - 8 * x.std(ddof=1), x.mean() + 8 * x.std(ddof=1)   # a back-transform that runs away (the transform blows a thin tail up) is rejected
+    if not all(np.isfinite(v) and lo <= v <= hi for v in pts): return plain, dict(method="normal (Yeo-Johnson rejected)", p=stats.shapiro(s).pvalue)
     return pts, dict(method="yeo-johnson", lam=lam, p=stats.shapiro(y[:5000]).pvalue)

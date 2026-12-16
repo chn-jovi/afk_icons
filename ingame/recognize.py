@@ -313,6 +313,18 @@ def step_b(im, x, y, s):
 
 
 _SIB = None
+_SIA = None
+
+
+def step_a(im, x, y, s):
+    """Wings or not (SI >= 30 or <= 20), same kind of score as steps B / C (si_a.npz): score <= pass (0.1% upper point of the SI 0/10/20 distribution) -> no wings;
+    > cut (0.01% point) -> wings; in between -> nearer side, margin 0 (uncertain). Returns (wings, margin 1.0 decided / 0 uncertain)."""
+    global _SIA
+    if _SIA is None: _SIA = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_a.npz"))
+    d = _SIA; p = _prof() + "_"; t = ring_score(im, x, y, s, d, p)
+    if t <= d[p + "pass"]: return False, 1.0
+    if t > d[p + "cut"]: return True, 1.0
+    return t >= 0.5 * (d[p + "pass"] + d[p + "cut"]), 0.0
 
 
 def step_c(im, x, y, s):
@@ -342,14 +354,15 @@ def step_si(im, x, y, s):
         _SI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_stages.npz"))
     d = _SI
     v = si_feature(im, x, y, s, d["mask"])
-    wing, m = _nearest(v, d["A_classes"], d["A_idx"], d["A_cent"])
-    if wing == 0:
+    wing, ma = step_a(im, x, y, s)
+    if not wing:
         lvl, mb = step_b(im, x, y, s)
         if lvl == 10:   # class 10 of step B stands for "10 or 20"
             l2, md, st = step_diamond(im, x, y, s, v)
-            return (l2, 0.0, "B") if mb == 0.0 else (l2, md, st)
-        return 0, mb, "B"
-    return step_c(im, x, y, s)
+            return (l2, 0.0, "B") if mb == 0.0 else (l2, md if ma else 0.0, st)
+        return 0, (mb if ma else 0.0), "B"
+    lv, mc, st = step_c(im, x, y, s)
+    return lv, (mc if ma else 0.0), st
 
 
 def fi_maps(im):
