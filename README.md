@@ -5,3 +5,5 @@ AFK Arena (Classic) icon images used by a personal tracking spreadsheet.
 - `hero/`  : 96px PNG for sheet display (`<repoID>.png`)
 - `beast/` : beast icons (2x PNG, base / lvl18)
 - `match/` : 200px WebP for image matching, with `index.csv`
+- `heroes.json` : sheet heroes (id, name, `sheet` path, `match` path, faction/rarity/class). `match_name` is set where the matching-index name differs from the sheet name.
+- `beasts.json` : beasts (id, name, `match` path, `beast/` image paths)

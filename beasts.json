@@ -1,0 +1,278 @@
+[
+ {
+  "id": 6001,
+  "name": "Dreary Ball",
+  "match": "match/6001_Dreary_Ball.webp",
+  "images": [
+   "beast/6001_Dreary_Ball_base.png"
+  ]
+ },
+ {
+  "id": 6002,
+  "name": "Tufty Ears",
+  "match": "match/6002_Tufty_Ears.webp",
+  "images": [
+   "beast/6002_Tufty_Ears_base.png"
+  ]
+ },
+ {
+  "id": 6003,
+  "name": "Grassy Orb",
+  "match": "match/6003_Grassy_Orb.webp",
+  "images": [
+   "beast/6003_Grassy_Orb_base.png"
+  ]
+ },
+ {
+  "id": 6004,
+  "name": "Polar Beast",
+  "match": "match/6004_Polar_Beast.webp",
+  "images": [
+   "beast/6004_Polar_Beast_base.png",
+   "beast/6004_Polar_Beast_lvl18.png"
+  ]
+ },
+ {
+  "id": 6005,
+  "name": "Fire Breather",
+  "match": "match/6005_Fire_Breather.webp",
+  "images": [
+   "beast/6005_Fire_Breather_base.png",
+   "beast/6005_Fire_Breather_lvl18.png"
+  ]
+ },
+ {
+  "id": 6006,
+  "name": "Blade Ridge",
+  "match": "match/6006_Blade_Ridge.webp",
+  "images": [
+   "beast/6006_Blade_Ridge_base.png",
+   "beast/6006_Blade_Ridge_lvl18.png"
+  ]
+ },
+ {
+  "id": 6007,
+  "name": "Winged Lion",
+  "match": "match/6007_Winged_Lion.webp",
+  "images": [
+   "beast/6007_Winged_Lion_base.png",
+   "beast/6007_Winged_Lion_lvl18.png"
+  ]
+ },
+ {
+  "id": 6008,
+  "name": "Rock Crown Lizard",
+  "match": "match/6008_Rock_Crown_Lizard.webp",
+  "images": [
+   "beast/6008_Rock_Crown_Lizard_base.png",
+   "beast/6008_Rock_Crown_Lizard_lvl18.png"
+  ]
+ },
+ {
+  "id": 6009,
+  "name": "Feline Vesperio",
+  "match": "match/6009_Feline_Vesperio.webp",
+  "images": [
+   "beast/6009_Feline_Vesperio_base.png",
+   "beast/6009_Feline_Vesperio_lvl18.png"
+  ]
+ },
+ {
+  "id": 6010,
+  "name": "Bellbellow",
+  "match": "match/6010_Bellbellow.webp",
+  "images": [
+   "beast/6010_Bellbellow_base.png",
+   "beast/6010_Bellbellow_lvl18.png"
+  ]
+ },
+ {
+  "id": 6011,
+  "name": "Flutterplume Owl",
+  "match": "match/6011_Flutterplume_Owl.webp",
+  "images": [
+   "beast/6011_Flutterplume_Owl_base.png",
+   "beast/6011_Flutterplume_Owl_lvl18.png"
+  ]
+ },
+ {
+  "id": 6012,
+  "name": "Talismane",
+  "match": "match/6012_Talismane.webp",
+  "images": [
+   "beast/6012_Talismane_base.png",
+   "beast/6012_Talismane_lvl18.png"
+  ]
+ },
+ {
+  "id": 6013,
+  "name": "Phantasmoth",
+  "match": "match/6013_Phantasmoth.webp",
+  "images": [
+   "beast/6013_Phantasmoth_base.png",
+   "beast/6013_Phantasmoth_lvl18.png"
+  ]
+ },
+ {
+  "id": 6014,
+  "name": "Savage Soufflé",
+  "match": "match/6014_Savage_Souffl.webp",
+  "images": [
+   "beast/6014_Savage_Souffle_base.png",
+   "beast/6014_Savage_Souffle_lvl18.png"
+  ]
+ },
+ {
+  "id": 6015,
+  "name": "Slumber Seal",
+  "match": "match/6015_Slumber_Seal.webp",
+  "images": [
+   "beast/6015_Slumber_Seal_base.png",
+   "beast/6015_Slumber_Seal_lvl18.png"
+  ]
+ },
+ {
+  "id": 6016,
+  "name": "Fox Fatale",
+  "match": "match/6016_Fox_Fatale.webp",
+  "images": [
+   "beast/6016_Fox_Fatale_base.png",
+   "beast/6016_Fox_Fatale_lvl18.png"
+  ]
+ },
+ {
+  "id": 6017,
+  "name": "Shroom Spooder",
+  "match": "match/6017_Shroom_Spooder.webp",
+  "images": [
+   "beast/6017_Shroom_Spooder_base.png",
+   "beast/6017_Shroom_Spooder_lvl18.png"
+  ]
+ },
+ {
+  "id": 6018,
+  "name": "Radish Rotunda",
+  "match": "match/6018_Radish_Rotunda.webp",
+  "images": [
+   "beast/6018_Radish_Rotunda_base.png",
+   "beast/6018_Radish_Rotunda_lvl18.png"
+  ]
+ },
+ {
+  "id": 6019,
+  "name": "Pandy Dumpty",
+  "match": "match/6019_Pandy_Dumpty.webp",
+  "images": [
+   "beast/6019_Pandy_Dumpty_base.png",
+   "beast/6019_Pandy_Dumpty_lvl18.png"
+  ]
+ },
+ {
+  "id": 6020,
+  "name": "Ice Crown",
+  "match": "match/6020_Ice_Crown.webp",
+  "images": [
+   "beast/6020_Ice_Crown_base.png",
+   "beast/6020_Ice_Crown_lvl18.png"
+  ]
+ },
+ {
+  "id": 6021,
+  "name": "Aureus",
+  "match": "match/6021_Aureus.webp",
+  "images": [
+   "beast/6021_Aureus_base.png",
+   "beast/6021_Aureus_lvl18.png"
+  ]
+ },
+ {
+  "id": 6022,
+  "name": "Pearlcrest Ibis",
+  "match": "match/6022_Pearlcrest_Ibis.webp",
+  "images": [
+   "beast/6022_Pearlcrest_Ibis_base.png",
+   "beast/6022_Pearlcrest_Ibis_lvl18.png"
+  ]
+ },
+ {
+  "id": 6023,
+  "name": "Treatspector",
+  "match": "match/6023_Treatspector.webp",
+  "images": [
+   "beast/6023_Treatspector_base.png",
+   "beast/6023_Treatspector_lvl18.png"
+  ]
+ },
+ {
+  "id": 6024,
+  "name": "Joyous Roamer",
+  "match": "match/6024_Joyous_Roamer.webp",
+  "images": [
+   "beast/6024_Joyous_Roamer_base.png",
+   "beast/6024_Joyous_Roamer_lvl18.png"
+  ]
+ },
+ {
+  "id": 6025,
+  "name": "Trickery Chest",
+  "match": "match/6025_Trickery_Chest.webp",
+  "images": [
+   "beast/6025_Trickery_Chest_base.png",
+   "beast/6025_Trickery_Chest_lvl18.png"
+  ]
+ },
+ {
+  "id": 6026,
+  "name": "Thistlekin",
+  "match": "match/6026_Thistlekin.webp",
+  "images": [
+   "beast/6026_Thistlekin_base.png",
+   "beast/6026_Thistlekin_lvl18.png"
+  ]
+ },
+ {
+  "id": 6027,
+  "name": "Nightfall Pegasus",
+  "match": "match/6027_Nightfall_Pegasus.webp",
+  "images": [
+   "beast/6027_Nightfall_Pegasus_base.png",
+   "beast/6027_Nightfall_Pegasus_lvl18.png"
+  ]
+ },
+ {
+  "id": 6028,
+  "name": "Count Snickerfang",
+  "match": "match/6028_Count_Snickerfang.webp",
+  "images": [
+   "beast/6028_Count_Snickerfang_base.png",
+   "beast/6028_Count_Snickerfang_lvl18.png"
+  ]
+ },
+ {
+  "id": 6029,
+  "name": "Twinlum Spirit",
+  "match": "match/6029_Twinlum_Spirit.webp",
+  "images": [
+   "beast/6029_Twinlum_Spirit_base.png",
+   "beast/6029_Twinlum_Spirit_lvl18.png"
+  ]
+ },
+ {
+  "id": 6030,
+  "name": "Blazefang",
+  "match": "match/6030_Blazefang.webp",
+  "images": [
+   "beast/6030_Blazefang_base.png",
+   "beast/6030_Blazefang_lvl18.png"
+  ]
+ },
+ {
+  "id": 6031,
+  "name": "Regal Frostwing",
+  "match": "match/6031_Regal_Frostwing.webp",
+  "images": [
+   "beast/6031_Regal_Frostwing_base.png",
+   "beast/6031_Regal_Frostwing_lvl18.png"
+  ]
+ }
+]
