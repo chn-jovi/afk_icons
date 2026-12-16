@@ -1,0 +1,4 @@
+{
+ "hi": {"note": "roster screenshots: icon frame ~164 px, no darkening", "size": 164, "gain": [1, 1, 1], "jpeg": 0, "jitter_px": 0.8, "jitter_scale": 0.005},
+ "lo": {"note": "stat screens: frame ~82 px, art area darkened", "size": 82, "gain": [0.62, 0.65, 0.70], "jpeg": 0, "jitter_px": 0.4, "jitter_scale": 0.005}
+}

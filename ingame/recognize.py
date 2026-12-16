@@ -24,6 +24,9 @@ def locate(im):
     return int(xs.min()), int(ys.min()), side
 
 
+def _prof(): return "lo" if LOWRES else "hi"
+
+
 FRAMED = False   # True: the image is exactly the frame box (e.g. cut from a stat screen), skip frame detection
 
 
@@ -38,19 +41,24 @@ def _tan(hsv, y0, y1, x0, x1):
     return int(((c[:, 0] >= 10) & (c[:, 0] <= 28) & (c[:, 1] >= 40) & (c[:, 1] <= 170) & (c[:, 2] >= 140)).sum())
 
 
+def frame_ab(im, x, y, s):
+    """Mean Lab (a, b) over strips on all four edges of the frame (large area, stable)."""
+    t = CFG["tier"]; lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB).astype(float); w0, w1 = t["edge_w"]; m0, m1 = t["edge_span"]
+    strips = ((w0, w1, m0, m1), (1 - w1, 1 - w0, m0, m1), (m0, m1, w0, w1), (m0, m1, 1 - w1, 1 - w0)); v = []
+    for xa, xb, ya, yb in strips: v.append(lab[int(y + ya * s):int(y + yb * s), int(x + xa * s):int(x + xb * s)].reshape(-1, 3)[:, 1:].mean(0))
+    return np.mean(v, 0)
+
+
+_TIER = None
+
+
 def step_frame_colour(im, x, y, s):
-    """Frame colour from Lab (a, b) averaged over strips on all four edges (large area, stable).
-    Each edge votes for the nearest class centre; returns (class, votes, warn)."""
-    t = CFG["tier"]
-    lab = cv2.cvtColor(im, cv2.COLOR_BGR2LAB).astype(float)
-    w0, w1 = t["edge_w"]; m0, m1 = t["edge_span"]
-    strips = {"L": (w0, w1, m0, m1), "R": (1 - w1, 1 - w0, m0, m1), "T": (m0, m1, w0, w1), "B": (m0, m1, 1 - w1, 1 - w0)}
-    votes = []
-    for xa, xb, ya, yb in strips.values():
-        ab = lab[int(y + ya * s):int(y + yb * s), int(x + xa * s):int(x + xb * s)].reshape(-1, 3)[:, 1:].mean(0)
-        votes.append(min(t["centres"], key=lambda k: np.hypot(*(ab - np.array(t["centres"][k])))))
-    best = max(set(votes), key=votes.count)
-    return best, votes.count(best), len(votes)
+    """Frame colour class = nearest centre (tier_models.npz, tools/build_tier.py; profile hi / lo) to the mean edge (a, b). log(distance) to the own centre is ~normal:
+    distance <= pass (0.1% upper point) -> sure, otherwise uncertain (the nearest class is still returned). Returns (class, uncertain)."""
+    global _TIER
+    if _TIER is None: _TIER = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tier_models.npz"), allow_pickle=True)
+    d = _TIER; p = _prof(); ab = frame_ab(im, x, y, s); dist = np.hypot(*(d[p + "_centres"] - ab).T); i = int(np.argmin(dist))
+    return str(d["classes"][i]), bool(dist[i] > float(d[p + "_pass"]))
 
 
 PLUS_TAN = np.array([170., 131., 155.], np.float32)   # Lab of the tan corner ornament
@@ -79,13 +87,13 @@ def step_ornaments(im, x, y, s):
 
 
 def read_tier_ex(path_or_img):
-    """Tier = frame colour + '+' ornaments. Returns (tier, plus_uncertain)."""
+    """Tier = frame colour + '+' ornaments. Returns (tier, uncertain)."""
     im = cv2.imread(path_or_img) if isinstance(path_or_img, str) else path_or_img
     x, y, s = _geom(im)
-    base, n, tot = step_frame_colour(im, x, y, s)
-    if base == "Ascended": return base, False
+    base, unc = step_frame_colour(im, x, y, s)
+    if base == "Ascended": return base, unc
     plus, info = step_ornaments(im, x, y, s)
-    return base + ("+" if plus else ""), info["uncertain"]
+    return base + ("+" if plus else ""), info["uncertain"] or unc
 
 
 def read_tier(path_or_img):
@@ -259,14 +267,14 @@ def step_diamond(im, x, y, s, v):
     global _DI
     if _DI is None:
         _DI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_diamond.npz"))
-    d = _DI
-    g = diamond_feature(im, d["mask"])
-    r = float((d["w"] * np.exp(-0.5 * ((g - d["mu"]) / d["sd"]) ** 2)).sum() / d["w"].sum())
-    r = min(max(r, 1e-4), 1 - 1e-4); sc = float(np.log(r / (1 - r)))
-    if sc >= float(d["pass_"]): return 20, round(sc - float(d["pass_"]), 3), "D"
-    if sc < float(d["cut"]): return 10, round(float(d["cut"]) - sc, 3), "D"
-    idx = d["out_idx"]; k = np.sqrt(len(idx))
-    out = (np.linalg.norm(v[idx] - d["out_c10"]) - np.linalg.norm(v[idx] - d["out_c20"])) / k
+    d = _DI; p = _prof()
+    g = diamond_feature(im, d["mask"]); w = d[p + "_w"]
+    r = float((w * np.exp(-0.5 * ((g - d[p + "_mu"]) / d[p + "_sd"]) ** 2)).sum() / w.sum())
+    r = min(max(r, 1e-4), 1 - 1e-4); sc = float(np.log(r / (1 - r))); pas, cut = float(d[p + "_pass"]), float(d[p + "_cut"])
+    if sc >= pas: return 20, round(sc - pas, 3), "D"
+    if sc < cut: return 10, round(cut - sc, 3), "D"
+    idx = d[p + "_out_idx"]; k = np.sqrt(len(idx))
+    out = (np.linalg.norm(v[idx] - d[p + "_out_c10"]) - np.linalg.norm(v[idx] - d[p + "_out_c20"])) / k
     return (20 if out > 0 else 10), 0.0, "D"
 
 
@@ -372,24 +380,28 @@ def _wcorr(v, t, w):
     return float((w * a * b).sum() / np.sqrt((w * a * a).sum() * (w * b * b).sum() + 1e-9))
 
 
+_FI = None
+
+
 def step_fi(im):
-    """Gem count. Main score per spot (centre / left / right): the red colour score. Per gem-shape pixel
-    exp(-0.5*sum(((Lab-mean)/sigma)^2)) against the gem-present colour model (fi_red.npz, sigma floored), averaged with
-    edge-distance^2 weights. logit(score) of gem-present spots is ~normal: red >= pass (0.1% point) -> gem, red < cut (0.01% point) -> no gem.
-    Only a spot with cut <= red < pass gets the grayscale check (weighted correlation with the gem pattern, fi_gray.npz; Fisher z ~ normal):
-    gray < gray_cut (0.01% point) -> no gem, gray_cut <= gray < gray_pass (0.1% point) -> gem with a warning, gray >= gray_pass -> gem.
+    """Gem count (models of tools/build_fi.py, profile hi / lo in fi_models.npz). Main score per spot (centre / left / right): the red colour score. Per gem-shape pixel
+    exp(-0.5*sum(((Lab-mean)/sigma)^2)) against the gem-present colour model (sigma floored), averaged with edge-distance^2 weights. logit(score) of gem-present spots
+    is ~normal: red >= pass (0.1% point) -> gem, red < cut (0.01% point) -> no gem. Only a spot with cut <= red < pass gets the grayscale check (weighted correlation with the
+    gem pattern; Fisher z ~ normal): gray < gray_cut (0.01% point) -> no gem, gray_cut <= gray < gray_pass (0.1% point) -> gem with a warning, gray >= gray_pass -> gem.
     left+right -> 9, centre only -> 3, none -> 0. Returns (fi, scores, uncertain)."""
-    here = os.path.dirname(os.path.abspath(__file__))
-    d = np.load(os.path.join(here, "fi_red.npz")); f = CFG["fi"]; L = fi_lab(im); sc = {}; has = {}; unc = False; G = gray = None
+    global _FI
+    if _FI is None: _FI = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fi_models.npz"))
+    d = _FI; p = _prof(); f = CFG["fi"]; L = fi_lab(im); sc = {}; has = {}; unc = False; gray = None
+    cut, pas, gcut, gpas = [float(d["%s_%s" % (p, k)]) for k in ("cut", "pass_", "gray_cut", "gray_pass")]
     for k in "CLR":
-        V = L[d["T_" + k]]; sd = np.maximum(d["sd_" + k], f["sd_floor"])
-        r = float((d["W_" + k] * np.exp(-0.5 * (((V - d["mu_" + k]) / sd) ** 2).sum(1))).sum() / d["W_" + k].sum())
-        sc[k] = (round(r, 2),); has[k] = r >= f["pass"]
-        if f["cut"] <= r < f["pass"]:
-            if G is None: G = np.load(os.path.join(here, "fi_gray.npz")); gray = fi_gray(im)
-            v = gray[G["reg_" + k]]; v = (v - v.mean()) / (v.std() + 1e-6); y = _wcorr(v, G["tmpl_" + k], G["w_" + k])
-            sc[k] = (round(r, 2), round(y, 2)); has[k] = y >= f["gray_cut"]
-            if has[k] and y < f["gray_pass"]: unc = True
+        V = L[d["T_" + k]]; sd = np.maximum(d["%s_sd_%s" % (p, k)], f["sd_floor"])
+        r = float((d["W_" + k] * np.exp(-0.5 * (((V - d["%s_mu_%s" % (p, k)]) / sd) ** 2).sum(1))).sum() / d["W_" + k].sum())
+        sc[k] = (round(r, 2),); has[k] = r >= pas
+        if cut <= r < pas:
+            if gray is None: gray = fi_gray(im)
+            v = gray[d["reg_" + k]]; v = (v - v.mean()) / (v.std() + 1e-6); y = _wcorr(v, d["%s_tmpl_%s" % (p, k)], d["%s_w_%s" % (p, k)])
+            sc[k] = (round(r, 2), round(y, 2)); has[k] = y >= gcut
+            if has[k] and y < gpas: unc = True
     fi = 9 if (has["L"] and has["R"]) else 3 if has["C"] else 0
     return fi, sc, unc
 
@@ -444,7 +456,7 @@ def _read_core(path):
     si, si_margin, si_step = step_si(im, x, y, s)
     si_warn = "SI uncertain" if si_margin < CFG["si_warn_margin"][si_step] else None
     none = dict(tier=tier, stars=0, colour="none", engraving="", si=si, si_margin=si_margin, fi="-")
-    if plus_unc: none["warn"] = "tier + uncertain"
+    if plus_unc: none["warn"] = "tier uncertain"
     if si_warn: none["warn"] = (none.get("warn", "") + " " + si_warn).strip()
     if not tier.startswith("Ascended"):
         return none

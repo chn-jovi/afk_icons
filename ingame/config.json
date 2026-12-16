@@ -3,8 +3,6 @@
   "bg_diff": 60
  },
  "tier": {
-  "corner_ratio": 0.17,
-  "ornament_min": 470,
   "edge_w": [
    0.045,
    0.065
@@ -12,25 +10,7 @@
   "edge_span": [
    0.3,
    0.7
-  ],
-  "centres": {
-   "Ascended": [
-    141,
-    108
-   ],
-   "Mythic": [
-    178.5,
-    150.5
-   ],
-   "Elite": [
-    178.5,
-    70.5
-   ],
-   "Legendary": [
-    123,
-    187.5
-   ]
-  }
+  ]
  },
  "star": {
   "band_x": [
@@ -112,11 +92,7 @@
   0.42
  ],
  "fi": {
-  "sd_floor": 16,
-  "cut": 0.33,
-  "pass": 0.42,
-  "gray_cut": 0.06,
-  "gray_pass": 0.31
+  "sd_floor": 16
  },
  "name": {
   "rect": [
