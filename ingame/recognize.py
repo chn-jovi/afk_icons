@@ -24,7 +24,11 @@ def locate(im):
     return int(xs.min()), int(ys.min()), side
 
 
+FRAMED = False   # True: the image is exactly the frame box (e.g. cut from a stat screen), skip frame detection
+
+
 def _geom(im):
+    if FRAMED: return 0, 0, im.shape[1]
     x, y, s = locate(im)
     return x, y, s            # frame outline box; all ratios below are fractions of s
 
@@ -196,6 +200,39 @@ def step_diamond(im, x, y, s, v):
     return (20 if out > 0 else 10), 0.0, "D"
 
 
+STAT_GAIN = np.array([.62, .65, .70], np.float32)   # stat-screen darkening of the art area (B, G, R)
+LOWRES = False      # set by read_framed for stat-screen icons (selects the 'lo' profile of si_c.npz)
+
+
+def degrade_stat(c):
+    """Roster frame box -> what a stat-screen icon looks like: art area darkened, 82 px, enlarged to 164 px (cubic)."""
+    s = c.shape[1]; m = np.zeros(c.shape[:2], np.float32); a0, a1, b0, b1 = [int(round(v * s)) for v in (.30, .90, .28, .76)]; m[b0:b1, a0:a1] = 1
+    c = c.astype(np.float32) * (1 - m[..., None] + m[..., None] * STAT_GAIN)
+    c = cv2.resize(np.clip(c, 0, 255).astype(np.uint8), (82, 82), interpolation=cv2.INTER_AREA)
+    return cv2.resize(c, (164, 164), interpolation=cv2.INTER_CUBIC)
+
+
+def si_c_region(c):
+    """Frame box -> 200x200 Lab -> ring region above the gems (rows 0:72, cols 0:100), float32 (72, 100, 3)."""
+    return cv2.cvtColor(cv2.resize(c, (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32)[:72, :100]
+
+
+def step_c(im, x, y, s):
+    """30 vs 40 on the ring colour/ornament pixels: score = naive-Bayes (diagonal LDA) distance from the SI30 model, larger = more SI40.
+    score <= pass (0.1% upper point of the SI30 distribution) -> 30; > cut (0.01% point) -> 40; in between -> nearer side, margin 0 (uncertain).
+    Returns (level, margin, 'C'); margin 1.0 = decided, 0 = in the warning band."""
+    global _SIC
+    if _SIC is None: _SIC = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_c.npz"))
+    d = _SIC; p = "lo_" if LOWRES else "hi_"
+    t = float((d[p + "w"] * (si_c_region(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))]) - d[p + "mu"])).sum() / np.sqrt((d[p + "w"] ** 2 * d[p + "sd"] ** 2).sum()))
+    if t <= d[p + "pass"]: return 30, 1.0, "C"
+    if t > d[p + "cut"]: return 40, 1.0, "C"
+    return (30 if t < 0.5 * (d[p + "pass"] + d[p + "cut"]) else 40), 0.0, "C"
+
+
+_SIC = None
+
+
 def step_si(im, x, y, s):
     """SI level (0/10/20/30/40) in four small steps, each using only a few pixels of the ring region
     (top-left, frame-relative; the emblem disc is masked out):
@@ -214,8 +251,7 @@ def step_si(im, x, y, s):
             l2, md, st = step_diamond(im, x, y, s, v)
             return (l2, round(m2, 3), "B") if m2 < CFG["si_warn_margin"]["B"] else (l2, md, st)
         return lvl, round(m2, 3), "B"
-    lvl, m2 = _nearest(v, d["C_classes"], d["C_idx"], d["C_cent"])
-    return lvl, round(m2, 3), "C"
+    return step_c(im, x, y, s)
 
 
 def fi_maps(im):
@@ -312,7 +348,7 @@ def step_name(im):
 
 def _read_core(path):
     """Frame first, then stars in three steps: presence -> count -> colour."""
-    im = cv2.imread(path)
+    im = cv2.imread(path) if isinstance(path, str) else path
     tier = read_tier(im)
     x, y, s = _geom(im)
     si, si_margin, si_step = step_si(im, x, y, s)
@@ -342,12 +378,23 @@ def _read_core(path):
 
 def read_icon(path):
     """Tier / stars / engraving / SI / FI (see _read_core) plus hero name (step_name)."""
-    out = _read_core(path); im = cv2.imread(path)
+    out = _read_core(path); im = cv2.imread(path) if isinstance(path, str) else path
     name, st, info = step_name(im)
     out["name"] = name if st != "fail" else "not in DB"; out["name_status"] = st; out["name_info"] = info
     if st == "fail": out["name_guess"] = name
     if st == "warn": out["warn"] = (out.get("warn", "") + " name uncertain").strip()
     return out
+
+
+def read_framed(frame_img):
+    """Icon cut exactly at the frame box (e.g. from a stat screen, ~82 px). Enlarged to the roster size (164 px, cubic) when smaller,
+    then the same reading as read_icon; small icons use the 'lo' profile of the SI step C."""
+    global FRAMED, LOWRES
+    low = frame_img.shape[1] < 120
+    if frame_img.shape[1] != 164: frame_img = cv2.resize(frame_img, (164, 164), interpolation=cv2.INTER_CUBIC)
+    FRAMED, LOWRES = True, low
+    try: return read_icon(frame_img)
+    finally: FRAMED = LOWRES = False
 
 
 if __name__ == "__main__":
