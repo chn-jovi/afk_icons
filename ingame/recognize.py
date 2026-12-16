@@ -161,6 +161,54 @@ def step_bar(im, x, y, s):
     return ratio <= CFG["star"].get("checks", {}).get("lo" if LOWRES else "hi", {}).get("bar_pass", b["max_ratio"]), round(ratio, 3)
 
 
+# ---------------- stars: colour-specific star templates ----------------
+def _stpl_cxs(n):
+    t = CFG["star_tpl"]; return [t["cx"][str(n)] + (i - (n - 1) / 2) * t["pitch"] for i in range(n)]
+
+
+def star_patch(L, cx):
+    t = CFG["star_tpl"]; h = t["half"]; x = int(round(cx)); y = t["cy"]; return L[y - h:y + h, x - h:x + h]
+
+
+def star_lab(im, x, y, s):
+    """Frame box -> 164x164 Lab (float32)."""
+    return cv2.cvtColor(cv2.resize(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))], (164, 164), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32)
+
+
+def _clos(P, t):
+    return np.exp(-0.5 * (((P - t[0]) / t[1]) ** 2).sum(2))
+
+
+def star_hypotheses(L, T):
+    """Score of every (colour, count) hypothesis. T = {colour: (mean, sd)} per-pixel Lab star templates (26x26).
+    score = S_in * S_out; S_in = mean closeness of the star slots to the colour template, S_out = how little the two neighbouring slots
+    (one pitch beyond the strip, if inside the band) look like any star. closeness = exp(-0.5*sum(((Lab-mean)/sd)^2))."""
+    t = CFG["star_tpl"]; cols = t["colours"]; lo, hi = t["band_x"]; h = t["half"]; out = {}
+    for n in range(1, 6):
+        xs = _stpl_cxs(n); fl = [f for f in (xs[0] - t["pitch"], xs[-1] + t["pitch"]) if lo + h <= f <= hi - h + 4]
+        sout = float(np.mean([1 - max(_clos(star_patch(L, f), T[k]).mean() for k in cols) for f in fl])) if fl else 1.0
+        for k in cols:
+            out[(k, n)] = float(np.mean([_clos(star_patch(L, cx), T[k]).mean() for cx in xs])) * sout
+    return out
+
+
+_STPL = None
+
+
+def step_stars(im, x, y, s):
+    """Stars (Ascended frames): best (colour, count) hypothesis; star score = its score; margin = logit(best) - logit(second best).
+    Lines per profile (star_tpl.npz, tools/build_star_tpl.py): score >= pass (0.1% point of the correct-score distribution, logit-normal) -> stars,
+    < cut (0.01% point) -> none, between -> uncertain; margin < margin_pass (0.1% lower point) -> colour/count uncertain.
+    Returns dict(n, colour, score, margin, status 'stars'/'none'/'uncertain', margin_ok)."""
+    global _STPL
+    if _STPL is None: _STPL = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "star_tpl.npz"))
+    d = _STPL; p = "lo_" if LOWRES else "hi_"; cols = CFG["star_tpl"]["colours"]
+    T = {k: (d[p + "mu_" + k], d[p + "sd_" + k]) for k in cols}; sc = star_hypotheses(star_lab(im, x, y, s), T); o = sorted(sc, key=sc.get, reverse=True)
+    lg = lambda v: float(np.log(v / (1 - v + 1e-9) + 1e-12)); (k, n), b, b2 = o[0], sc[o[0]], sc[o[1]]
+    margin = lg(b) - lg(b2); status = "stars" if b >= d[p + "pass"] else "none" if b < d[p + "cut"] else "uncertain"
+    return dict(n=n, colour=k, score=round(b, 3), margin=round(margin, 2), status=status, margin_ok=bool(margin >= d[p + "margin_pass"]))
+
+
 _SI = None
 
 
@@ -379,7 +427,7 @@ def step_name(im):
 
 
 def _read_core(path):
-    """Frame first, then stars in three steps: presence -> count -> colour."""
+    """Frame first, then tier / SI / FI, then stars (step_stars: colour-specific star templates; presence, count and colour in one score, cross-checked by the bottom bar)."""
     im = cv2.imread(path) if isinstance(path, str) else path
     tier, plus_unc = read_tier_ex(im)
     x, y, s = _geom(im)
@@ -393,19 +441,18 @@ def _read_core(path):
     fi, fi_scores, fi_unc = step_fi(im)
     none["fi"] = fi; none["fi_scores"] = fi_scores
     if fi_unc: none["warn"] = (none.get("warn", "") + " FI uncertain").strip()
-    m, is_red, (x0, y0, _, _) = _star_mask(im, x, y, s)
-    has, box = step_has_stars(m, s)
-    bar, bar_ratio = step_bar(im, x, y, s)
-    if not has:
-        if bar_ratio < CFG["star"]["checks"]["lo" if LOWRES else "hi"]["nobar_pass"]: none["warn"] = "bar present but no stars found"
+    st = step_stars(im, x, y, s); bar, bar_ratio = step_bar(im, x, y, s); ck = CFG["star"]["checks"]["lo" if LOWRES else "hi"]
+    def warn(d, msg): d["warn"] = (d.get("warn", "") + " " + msg).strip()
+    if st["status"] == "none":
+        if bar_ratio < ck["nobar_pass"]: warn(none, "bar present but no stars found")
+        none["star_score"] = st["score"]
         return none
-    n, count_ok = step_count_stars(m, box, s)
-    colour, a = step_star_colour(im, x, y, s, m, is_red, box, n, (x0, y0))
-    out = dict(tier=tier, stars=n, colour=colour, engraving={"yellow": 0, "orange": 30, "red": 60}[colour], a=a, si=si, si_margin=si_margin, fi=fi, fi_scores=fi_scores)
-    if si_warn: out["warn"] = si_warn
-    if fi_unc: out["warn"] = (out.get("warn", "") + " FI uncertain").strip()
-    if not count_ok: out["warn"] = "star count not confirmed"
-    elif not bar: out["warn"] = "stars found but bottom bar missing"
+    out = dict(tier=tier, stars=st["n"], colour=st["colour"], engraving={"yellow": 0, "orange": 30, "red": 60}[st["colour"]], star_score=st["score"], star_margin=st["margin"],
+               si=si, si_margin=si_margin, fi=fi, fi_scores=fi_scores)
+    if "warn" in none: out["warn"] = none["warn"]
+    if st["status"] == "uncertain": warn(out, "star score uncertain")
+    if not st["margin_ok"]: warn(out, "star colour/count uncertain")
+    if not bar: warn(out, "stars found but bottom bar missing")
     return out
 
 
