@@ -217,6 +217,26 @@ def si_c_region(c):
     return cv2.cvtColor(cv2.resize(c, (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32)[:72, :100]
 
 
+def ring_score(im, x, y, s, d, p):
+    """Diagonal-LDA distance of the ring region from the model with prefix p (mu, sd, w in si_b.npz / si_c.npz)."""
+    L = si_c_region(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))])
+    return float((d[p + "w"] * (L - d[p + "mu"])).sum() / np.sqrt((d[p + "w"] ** 2 * d[p + "sd"] ** 2).sum()))
+
+
+def step_b(im, x, y, s):
+    """0 vs 10-or-20 on the ring region (same kind of score as step C, si_b.npz): score <= pass (0.1% upper point of the SI0 distribution) -> 0;
+    > cut (0.01% point) -> 10/20; in between -> nearer side, margin 0 (uncertain). Returns (class 0 or 10, margin 1.0 decided / 0 uncertain)."""
+    global _SIB
+    if _SIB is None: _SIB = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_b.npz"))
+    d = _SIB; p = "lo_" if LOWRES else "hi_"; t = ring_score(im, x, y, s, d, p)
+    if t <= d[p + "pass"]: return 0, 1.0
+    if t > d[p + "cut"]: return 10, 1.0
+    return (0 if t < 0.5 * (d[p + "pass"] + d[p + "cut"]) else 10), 0.0
+
+
+_SIB = None
+
+
 def step_c(im, x, y, s):
     """30 vs 40 on the ring colour/ornament pixels: score = naive-Bayes (diagonal LDA) distance from the SI30 model, larger = more SI40.
     score <= pass (0.1% upper point of the SI30 distribution) -> 30; > cut (0.01% point) -> 40; in between -> nearer side, margin 0 (uncertain).
@@ -224,7 +244,7 @@ def step_c(im, x, y, s):
     global _SIC
     if _SIC is None: _SIC = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_c.npz"))
     d = _SIC; p = "lo_" if LOWRES else "hi_"
-    t = float((d[p + "w"] * (si_c_region(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))]) - d[p + "mu"])).sum() / np.sqrt((d[p + "w"] ** 2 * d[p + "sd"] ** 2).sum()))
+    t = ring_score(im, x, y, s, d, p)
     if t <= d[p + "pass"]: return 30, 1.0, "C"
     if t > d[p + "cut"]: return 40, 1.0, "C"
     return (30 if t < 0.5 * (d[p + "pass"] + d[p + "cut"]) else 40), 0.0, "C"
@@ -246,11 +266,11 @@ def step_si(im, x, y, s):
     v = si_feature(im, x, y, s, d["mask"])
     wing, m = _nearest(v, d["A_classes"], d["A_idx"], d["A_cent"])
     if wing == 0:
-        lvl, m2 = _nearest(v, d["B_classes"], d["B_idx"], d["B_cent"])
+        lvl, mb = step_b(im, x, y, s)
         if lvl == 10:   # class 10 of step B stands for "10 or 20"
             l2, md, st = step_diamond(im, x, y, s, v)
-            return (l2, round(m2, 3), "B") if m2 < CFG["si_warn_margin"]["B"] else (l2, md, st)
-        return lvl, round(m2, 3), "B"
+            return (l2, 0.0, "B") if mb == 0.0 else (l2, md, st)
+        return 0, mb, "B"
     return step_c(im, x, y, s)
 
 
