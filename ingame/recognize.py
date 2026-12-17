@@ -304,17 +304,36 @@ def ring_score(im, x, y, s, d, p):
     return float((d[p + "w"] * (L - d[p + "mu"])).sum() / np.sqrt((d[p + "w"] ** 2 * d[p + "sd"] ** 2).sum()))
 
 
+def ring_feat(c, kind):
+    """Ring region as one channel (72, 100, 1): kind 'L' = lightness (grayscale level), 'G' = gradient magnitude of the lightness (grayscale edges). Frame box -> 200x200 Lab first."""
+    a = cv2.cvtColor(cv2.resize(c, (200, 200), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2Lab).astype(np.float32)[..., 0]
+    if kind == "G": a = np.hypot(cv2.Sobel(a, cv2.CV_32F, 1, 0, ksize=3), cv2.Sobel(a, cv2.CV_32F, 0, 1, ksize=3))
+    return a[:72, :100, None]
+
+
+def ring_score_k(im, x, y, s, d, p, kind):
+    L = ring_feat(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))], kind)
+    return float((d[p + "w"] * (L - d[p + "mu"])).sum() / np.sqrt((d[p + "w"] ** 2 * d[p + "sd"] ** 2).sum()))
+
+
 def step_b(im, x, y, s):
-    """0 vs 10-or-20 on the ring region (same kind of score as step C, si_b.npz): score <= pass (0.1% upper point of the SI0 distribution) -> 0;
-    > cut (0.01% point) -> 10/20; in between -> nearer side, margin 0 (uncertain). Returns (class 0 or 10, margin 1.0 decided / 0 uncertain)."""
-    global _SIB
-    if _SIB is None: _SIB = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_b.npz"))
-    d = _SIB; p = _prof() + "_"; t = ring_score(im, x, y, s, d, p)
-    if t <= d[p + "pass"]: return 0, 1.0
-    if t > d[p + "cut"]: return 10, 1.0
-    return (0 if t < 0.5 * (d[p + "pass"] + d[p + "cut"]) else 10), 0.0
+    """0 vs 10-or-20 on two grayscale cues of the ring region (si_b_l.npz: lightness, si_b_g.npz: lightness gradient; colour a / b carry no information for this step: measured).
+    Per cue (diagonal-LDA distance from the SI0 model, larger = more 10/20): <= pass (0.1% point of the SI0 distribution) -> 0, > cut (0.01% point) -> 10/20, between = band.
+    Two-cue rule: decided when no cue says the opposite and at least one is decisive (the other may be in its band); conflict or both in the band -> nearer side by the mean
+    position in the band, margin 0 (uncertain). Returns (class 0 or 10, margin 1.0 decided / 0 uncertain)."""
+    global _SIBL, _SIBG
+    base = os.path.dirname(os.path.abspath(__file__))
+    if _SIBL is None: _SIBL = np.load(os.path.join(base, "si_b_l.npz")); _SIBG = np.load(os.path.join(base, "si_b_g.npz"))
+    p = _prof() + "_"; lv = []; pos = []
+    for d, kind in ((_SIBL, "L"), (_SIBG, "G")):
+        t = ring_score_k(im, x, y, s, d, p, kind); pa, cu = float(d[p + "pass"]), float(d[p + "cut"]); lv.append(0 if t <= pa else 2 if t > cu else 1); pos.append((t - pa) / (cu - pa))
+    if 2 in lv and 0 not in lv: return 10, 1.0
+    if 0 in lv and 2 not in lv: return 0, 1.0
+    return (10 if float(np.mean(pos)) >= 0.5 else 0), 0.0
 
 
+_SIBL = None
+_SIBG = None
 _SIB = None
 _SIA = None
 

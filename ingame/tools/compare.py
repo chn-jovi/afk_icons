@@ -29,7 +29,7 @@ if __name__ == "__main__":
         for m, p in pairs:
             c = cnt[(m, p, s)]; n = sum(c.values()) or 1; print("%-6s %-7s %-7s " % (s, m, p) + " ".join("%13.1f%%" % (100 * c.get(x, 0) / n) for x in KEYS))
     print("\npass / cut lines in the models")
-    for f in ("si_a", "si_b", "si_c", "plus"):
+    for f in ("si_a", "si_b_l", "si_b_g", "si_c", "plus"):
         d = np.load(os.path.join(HERE, "..", f + ".npz"))
         for p in D.PROFILES:
             if p + "_pass" in d.files: print("%-6s %-8s pass %.3f  cut %.3f" % (f, p, d[p + "_pass"], d[p + "_cut"]))

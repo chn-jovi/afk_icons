@@ -15,7 +15,7 @@ def _f(v):
 
 def plot(rows, profs, path):
     jp = [f.name for f in fm.fontManager.ttflist if any(s in f.name for s in ("Noto Sans CJK", "IPA", "Takao", "VL Gothic", "Noto Sans JP"))]; plt.rcParams["font.family"] = jp[0] if jp else "sans-serif"
-    L = {n: np.load(os.path.join(HERE, n + ".npz")) for n in ("si_a", "si_b", "si_c", "plus", "fi_models", "star_tpl", "name_model", "si_diamond")}
+    L = {n: np.load(os.path.join(HERE, n + ".npz")) for n in ("si_a", "si_b_l", "si_b_g", "si_c", "plus", "fi_models", "star_tpl", "name_model", "si_diamond")}
     def vals(p, f, key, tr=lambda v: v): return np.array([tr(_f(r[key])) for r in rows if r["profile"] == p and r["model"] == p and f(r) and np.isfinite(_f(r.get(key)))])
     def fi_spot(p, present):   # red scores of the gem-present / gem-absent spots
         out = []
@@ -26,7 +26,8 @@ def plot(rows, profs, path):
         return np.array(out)
     sic = lambda a, b: [(a[0], lambda r: r["label_si"] in a[1], G), (b[0], lambda r: r["label_si"] in b[1], B)]
     P = [("SI 羽の有無 (A)", sic(("SI 0/10/20", ("0", "10", "20")), ("SI 30/40", ("30", "40"))), lambda p, f, k="si_a": vals(p, f, k), "si_a", None),
-         ("SI 0 か 10/20 (B)", sic(("SI 0", ("0",)), ("SI 10/20", ("10", "20"))), lambda p, f, k="si_b": vals(p, f, k), "si_b", None),
+         ("SI 0 か 10/20 (B 明るさ)", sic(("SI 0", ("0",)), ("SI 10/20", ("10", "20"))), lambda p, f, k="si_b_l": vals(p, f, k), "si_b_l", None),
+         ("SI 0 か 10/20 (B 輪郭)", sic(("SI 0", ("0",)), ("SI 10/20", ("10", "20"))), lambda p, f, k="si_b_g": vals(p, f, k), "si_b_g", None),
          ("SI 30 か 40 (C)", sic(("SI 30", ("30",)), ("SI 40", ("40",))), lambda p, f, k="si_c": vals(p, f, k), "si_c", None),
          ("SI 10 か 20 (D)", sic(("SI 10", ("10",)), ("SI 20", ("20",))), lambda p, f, k="si_d": vals(p, f, k), "si_d", None),
          ("「+」の点数", [("「+」あり", lambda r: r["asc"].endswith("+"), G), ("「+」なし", lambda r: not r["asc"].endswith("+") and not r["asc"].startswith("Ascended"), B)], lambda p, f: vals(p, f, "plus_score"), "plus", None),
@@ -36,7 +37,7 @@ def plot(rows, profs, path):
          ("名前 白黒の相関（読んだ英雄）", [("正解", lambda r: r["read_name"] == r["hero"], G), ("不正解", lambda r: r["read_name"] != r["hero"], B)], lambda p, f: vals(p, f, "name_gray"), "name_gray", None),
          ("名前 Lab16の相関（読んだ英雄）", [("正解", lambda r: r["read_name"] == r["hero"], G), ("不正解", lambda r: r["read_name"] != r["hero"], B)], lambda p, f: vals(p, f, "name_lab16"), "name_lab16", None)]
     def lines(key, p):
-        if key in ("si_a", "si_b", "si_c", "plus"): d = L[key]; return d[p + "_pass"], d[p + "_cut"]
+        if key in ("si_a", "si_b_l", "si_b_g", "si_c", "plus"): d = L[key]; return d[p + "_pass"], d[p + "_cut"]
         if key == "si_d": d = L["si_diamond"]; return float(d[p + "_pass"]), float(d[p + "_cut"])
         if key == "fi": d = L["fi_models"]; return lg(d[p + "_pass_"]), lg(d[p + "_cut"])
         if key == "star": d = L["star_tpl"]; return lg(d[p + "_pass"]), lg(d[p + "_cut"])
