@@ -1,12 +1,14 @@
 """Compare profiles side by side on fresh variants (read-only: no model is built or changed).
-Usage: python3 tools/compare.py [profile ...] [--k 4] [--seed 900] [--plot]  (--plot writes ingame/compare_scores.png)    (default: all profiles of profiles.json)
+Usage: python3 tools/compare.py [profile ...] [--k 4] [--seed 900] [--plot]  (always writes ingame/compare_scores.csv, one row per variant with every score; --plot also writes ingame/compare_scores.png)    (default: all profiles of profiles.json)
 Prints per step the share ok / ok+warn / wrong+warn / WRONG silent / not in DB for each profile, and the pass / cut lines stored in the models."""
 import sys, os, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import dataset as D, evaluate as E
 a = sys.argv[1:]; k = int(a[a.index("--k") + 1]) if "--k" in a else 4; seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 900
 profs = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--k", "--seed"))] or list(D.PROFILES)
+import scores_table
+rows = scores_table.table(profs, k, seed); scores_table.save(rows, os.path.join(HERE, "..", "compare_scores.csv"))
 if "--plot" in a:
-    import plot_scores; print("plot:", plot_scores.plot(profs, k, seed, os.path.join(HERE, "..", "compare_scores.png")))
+    import plot_scores; print("plot:", plot_scores.plot(rows, profs, os.path.join(HERE, "..", "compare_scores.png")))
 res = {p: E.evaluate(p, k, seed, verbose=False) for p in profs}
 keys = ["ok", "ok+warn", "wrong+warn", "WRONG silent", "fail(not in DB)"]
 print("%-6s %-8s " % ("step", "profile") + " ".join("%14s" % x for x in keys))

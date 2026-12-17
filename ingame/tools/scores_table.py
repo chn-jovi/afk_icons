@@ -1,0 +1,41 @@
+"""One row per fresh variant (tools/dataset.py, seed not used by any builder) and profile with the label, the reading and every score the recognizer uses
+-> compare_scores.csv (read-only: models are only read). Used by compare.py; load it with csv / pandas to draw any figure.
+Columns: profile, key, hero, asc, label_stars/engraving/si/fi, read_tier/stars/engraving/si/fi/name, name_status, warn, tier_dist, star_score, star_margin, bar_ratio,
+si_a / si_b / si_c (ring scores), plus_score, fi_red_C/L/R (raw red score), name_gray / name_lab16 (correlation with the read hero), name_margin, name_second, name_second_gray/lab16, correct flags."""
+import sys, os, csv, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import dataset as D, evaluate as E
+R = D.R; HERE = D.HERE
+
+
+def table(profs, k=4, seed=900):
+    S = D.roster(); rows = []; M = {n: np.load(os.path.join(HERE, "si_%s.npz" % n)) for n in "abc"}; FI = np.load(os.path.join(HERE, "fi_models.npz")); TI = np.load(os.path.join(HERE, "tier_models.npz"), allow_pickle=True)
+    for p in profs:
+        for smp, c, j in D.variants(p, k=k, seed=seed, samples=S):
+            r = smp["row"]; o = D.read(c, p); asc = r["ascension"].startswith("Ascended"); R.FRAMED = True; R.LOWRES = p != "hi"
+            try:
+                e = dict(profile=p, key=smp["key"], hero=r["name"], asc=r["ascension"], label_stars=r["stars"], label_engraving=r["engraving"], label_si=r["si"], label_fi=r["fi"],
+                         read_tier=o.get("tier"), read_stars=o.get("stars"), read_engraving=o.get("engraving"), read_si=o.get("si"), read_fi=o.get("fi"), read_name=o.get("name"),
+                         name_status=o.get("name_status"), warn=o.get("warn") or "", star_score=o.get("star_score"), star_margin=o.get("star_margin"), si_margin=o.get("si_margin"))
+                ab = R.frame_ab(c, 0, 0, 164); i = list(TI["classes"]).index(r["ascension"].split(" ")[0].rstrip("+")); e["tier_dist"] = float(np.hypot(*(TI[p + "_centres"][i] - ab)))
+                e["bar_ratio"] = R.step_bar(c, 0, 0, 164)[1]; e["plus_score"] = R.plus_score(c) if not asc else ""
+                if asc and r["si"] != "":
+                    for n in "abc": e["si_" + n] = R.ring_score(c, 0, 0, 164, M[n], p + "_")
+                if asc:
+                    L = R.fi_lab(c)
+                    for kk in "CLR":
+                        V = L[FI["T_" + kk]]; sd = np.maximum(FI["%s_sd_%s" % (p, kk)], R.CFG["fi"]["sd_floor"])
+                        e["fi_red_" + kk] = float((FI["W_" + kk] * np.exp(-0.5 * (((V - FI["%s_mu_%s" % (p, kk)]) / sd) ** 2).sum(1))).sum() / FI["W_" + kk].sum())
+                ni = o.get("name_info") or {}
+                e.update(name_gray=ni.get("gray"), name_lab16=ni.get("lab16"), name_margin=ni.get("margin"), name_second=ni.get("second"), name_second_gray=ni.get("second_gray"), name_second_lab16=ni.get("second_lab16"))
+            finally: R.FRAMED = R.LOWRES = False
+            e.update({"ok_" + s: v for s, v in E.judge(r, o).items()}); rows.append(e)
+    return rows
+
+
+def save(rows, path):
+    cols = []
+    for r in rows:
+        for c in r:
+            if c not in cols: cols.append(c)
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, cols); w.writeheader(); w.writerows(rows)
