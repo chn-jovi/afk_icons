@@ -1,5 +1,5 @@
 """Compare profiles on fresh variants (read-only: no model is built or changed).
-Usage: python3 tools/compare.py [profile ...] [--cross] [--k 4] [--seed 900] [--plot]      (default profiles: all of profiles.json)
+Usage: python3 tools/compare.py [profile ...] [--cross] [--rule and|or] [--k 4] [--seed 900] [--plot]      (default profiles: all of profiles.json)
 Default: every profile's images read with its own models. --cross: every profile's images read with the models of EVERY profile (matrix model x image;
 the images are those of the named profiles, the models are all profiles of profiles.json). --k = variants per icon (2 is enough for a quick cross check).
 Writes ingame/compare_scores.csv (one row per variant, image profile and model profile, with every score; see tools/scores_table.py), --plot also
@@ -7,12 +7,14 @@ ingame/compare_scores.png (standard figure, own-model rows only). Prints per ste
 import sys, os, collections, numpy as np
 from multiprocessing import Pool
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import dataset as D, scores_table
-a = sys.argv[1:]; k = int(a[a.index("--k") + 1]) if "--k" in a else 4; seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 900; cross = "--cross" in a
-profs = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--k", "--seed"))] or list(D.PROFILES); models = list(D.PROFILES) if cross else None
+a = sys.argv[1:]; k = int(a[a.index("--k") + 1]) if "--k" in a else 4; seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 900; cross = "--cross" in a; rule = a[a.index("--rule") + 1] if "--rule" in a else "and"
+profs = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--k", "--seed", "--rule"))] or list(D.PROFILES); models = list(D.PROFILES) if cross else None
 STEPS = ("name", "tier", "stars", "si", "fi"); KEYS = ["ok", "ok+warn", "wrong+warn", "WRONG silent", "fail(not in DB)"]
 
 
-def job(p): return scores_table.table([p], k, seed, models)
+def job(p):
+    D.R.RULE = rule
+    return scores_table.table([p], k, seed, models)
 
 
 if __name__ == "__main__":
