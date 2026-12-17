@@ -24,7 +24,7 @@ def locate(im):
     return int(xs.min()), int(ys.min()), side
 
 
-RULE = "and"        # two-cue rule: "and" = warn only when BOTH cues are doubtful (a clear second cue rescues a band score); "or" = warn when EITHER cue is doubtful (no rescue)
+RULE = "or"         # two-cue rule (default "or" since 2026-12-17): "and" = warn only when BOTH cues are doubtful (a clear second cue rescues a band score); "or" = warn when EITHER cue is doubtful (no rescue)
 PROF = None         # model profile override (tools: image of one profile read with the models of another); None = _prof()
 
 
