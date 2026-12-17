@@ -24,7 +24,10 @@ def locate(im):
     return int(xs.min()), int(ys.min()), side
 
 
-def _prof(): return "lo" if LOWRES else "hi"
+PROF = None         # model profile override (tools: image of one profile read with the models of another); None = _prof()
+
+
+def _prof(): return PROF or (_prof())
 
 
 FRAMED = False   # True: the image is exactly the frame box (e.g. cut from a stat screen), skip frame detection
@@ -80,7 +83,7 @@ def step_ornaments(im, x, y, s):
     Returns (is_plus, dict(score, uncertain))."""
     global _PLUS
     if _PLUS is None: _PLUS = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plus.npz"))
-    p = "lo_" if LOWRES else "hi_"; sc = plus_score(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))])
+    p = _prof() + "_"; sc = plus_score(im[max(y, 0):y + int(round(s)), max(x, 0):x + int(round(s))])
     if sc >= _PLUS[p + "pass"]: return True, dict(score=round(sc, 3), uncertain=False)
     if sc < _PLUS[p + "cut"]: return False, dict(score=round(sc, 3), uncertain=False)
     return sc >= 0.5 * (_PLUS[p + "pass"] + _PLUS[p + "cut"]), dict(score=round(sc, 3), uncertain=True)
@@ -136,7 +139,7 @@ def step_count_stars(m, box, s):
     width = c1 - c0
     w = width / (b["star_width"] * s)
     n = max(1, round(w))
-    return int(n), abs(w - n) <= b["checks"]["lo" if LOWRES else "hi"]["count_pass"]
+    return int(n), abs(w - n) <= b["checks"][_prof()]["count_pass"]
 
 
 def step_star_colour(im, x, y, s, m, is_red, box, n, offs):
@@ -166,7 +169,7 @@ def step_bar(im, x, y, s):
     A = V[int(y + b["above"][0] * s):int(y + b["above"][1] * s), xa:xb].mean(0)
     B = V[int(y + b["below"][0] * s):int(y + b["below"][1] * s), xa:xb].mean(0)
     ratio = float(np.median(B / np.maximum(A, 1)))
-    return ratio <= CFG["star"].get("checks", {}).get("lo" if LOWRES else "hi", {}).get("bar_pass", b["max_ratio"]), round(ratio, 3)
+    return ratio <= CFG["star"].get("checks", {}).get(_prof(), {}).get("bar_pass", b["max_ratio"]), round(ratio, 3)
 
 
 # ---------------- stars: colour-specific star templates ----------------
@@ -220,7 +223,7 @@ def step_stars(im, x, y, s):
     Returns dict(n, colour, score, margin, status 'stars'/'none'/'uncertain', margin_ok)."""
     global _STPL
     if _STPL is None: _STPL = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "star_tpl.npz"))
-    d = _STPL; p = "lo_" if LOWRES else "hi_"; cols = CFG["star_tpl"]["colours"]
+    d = _STPL; p = _prof() + "_"; cols = CFG["star_tpl"]["colours"]
     T = {k: (d[p + "mu_" + k], d[p + "sd_" + k]) for k in cols}; sc = star_hypotheses(star_lab(im, x, y, s), T); o = sorted(sc, key=sc.get, reverse=True)
     lg = lambda v: float(np.log(v / (1 - v + 1e-9) + 1e-12)); (k, n), b, b2 = o[0], sc[o[0]], sc[o[1]]
     margin = lg(b) - lg(b2); status = "stars" if b >= d[p + "pass"] else "none" if b < d[p + "cut"] else "uncertain"
@@ -306,7 +309,7 @@ def step_b(im, x, y, s):
     > cut (0.01% point) -> 10/20; in between -> nearer side, margin 0 (uncertain). Returns (class 0 or 10, margin 1.0 decided / 0 uncertain)."""
     global _SIB
     if _SIB is None: _SIB = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_b.npz"))
-    d = _SIB; p = "lo_" if LOWRES else "hi_"; t = ring_score(im, x, y, s, d, p)
+    d = _SIB; p = _prof() + "_"; t = ring_score(im, x, y, s, d, p)
     if t <= d[p + "pass"]: return 0, 1.0
     if t > d[p + "cut"]: return 10, 1.0
     return (0 if t < 0.5 * (d[p + "pass"] + d[p + "cut"]) else 10), 0.0
@@ -333,7 +336,7 @@ def step_c(im, x, y, s):
     Returns (level, margin, 'C'); margin 1.0 = decided, 0 = in the warning band."""
     global _SIC
     if _SIC is None: _SIC = np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "si_c.npz"))
-    d = _SIC; p = "lo_" if LOWRES else "hi_"
+    d = _SIC; p = _prof() + "_"
     t = ring_score(im, x, y, s, d, p)
     if t <= d[p + "pass"]: return 30, 1.0, "C"
     if t > d[p + "cut"]: return 40, 1.0, "C"
@@ -478,7 +481,7 @@ def _read_core(path):
     fi, fi_scores, fi_unc = step_fi(im)
     none["fi"] = fi; none["fi_scores"] = fi_scores
     if fi_unc: none["warn"] = (none.get("warn", "") + " FI uncertain").strip()
-    st = step_stars(im, x, y, s); bar, bar_ratio = step_bar(im, x, y, s); ck = CFG["star"]["checks"]["lo" if LOWRES else "hi"]
+    st = step_stars(im, x, y, s); bar, bar_ratio = step_bar(im, x, y, s); ck = CFG["star"]["checks"][_prof()]
     def warn(d, msg): d["warn"] = (d.get("warn", "") + " " + msg).strip()
     if st["status"] == "none":
         if bar_ratio < ck["nobar_pass"]: warn(none, "bar present but no stars found")

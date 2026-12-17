@@ -16,11 +16,11 @@ def _f(v):
 def plot(rows, profs, path):
     jp = [f.name for f in fm.fontManager.ttflist if any(s in f.name for s in ("Noto Sans CJK", "IPA", "Takao", "VL Gothic", "Noto Sans JP"))]; plt.rcParams["font.family"] = jp[0] if jp else "sans-serif"
     L = {n: np.load(os.path.join(HERE, n + ".npz")) for n in ("si_a", "si_b", "si_c", "plus", "fi_models", "star_tpl", "name_model")}
-    def vals(p, f, key, tr=lambda v: v): return np.array([tr(_f(r[key])) for r in rows if r["profile"] == p and f(r) and np.isfinite(_f(r.get(key)))])
+    def vals(p, f, key, tr=lambda v: v): return np.array([tr(_f(r[key])) for r in rows if r["profile"] == p and r["model"] == p and f(r) and np.isfinite(_f(r.get(key)))])
     def fi_spot(p, present):   # red scores of the gem-present / gem-absent spots
         out = []
         for r in rows:
-            if r["profile"] != p or r["label_fi"] == "" or not r["asc"].startswith("Ascended"): continue
+            if r["profile"] != p or r["model"] != p or r["label_fi"] == "" or not r["asc"].startswith("Ascended"): continue
             for k, pr in (("C", r["label_fi"] == "3"), ("L", r["label_fi"] == "9"), ("R", r["label_fi"] == "9")):
                 if pr == present: out.append(lg(_f(r["fi_red_" + k])))
         return np.array(out)

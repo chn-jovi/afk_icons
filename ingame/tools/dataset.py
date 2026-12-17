@@ -42,8 +42,8 @@ def variants(profile, k=8, seed=0, samples=None, aligned_only=True):
             c = R.crop_box(smp["img"], x + dx - s * ds / 2, y + dy - s * ds / 2, s * (1 + ds)); yield smp, degrade(c, p), j
 
 
-def read(c164, profile):
-    """Run the whole recognizer on a 164 px frame crop with the profile's settings."""
-    R.FRAMED = True; R.LOWRES = profile != "hi"
+def read(c164, profile, model=None):
+    """Run the whole recognizer on a 164 px frame crop with the models of `model` (default: the image's own profile)."""
+    R.FRAMED = True; R.LOWRES = (model or profile) != "hi"; R.PROF = model or profile
     try: return R.read_icon(c164)
-    finally: R.FRAMED = R.LOWRES = False
+    finally: R.FRAMED = R.LOWRES = False; R.PROF = None
