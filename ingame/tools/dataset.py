@@ -29,6 +29,7 @@ def degrade(c, p):
     c = np.clip(c, 0, 255).astype(np.uint8)
     if p["size"] != n: c = cv2.resize(c, (p["size"], p["size"]), interpolation=cv2.INTER_AREA)
     if p["jpeg"]: c = cv2.imdecode(cv2.imencode(".jpg", c, [cv2.IMWRITE_JPEG_QUALITY, int(p["jpeg"])])[1], 1)
+    if p.get("restore"): c = cv2.fastNlMeansDenoisingColored(c, None, p["restore"], p["restore"], 5, 15)   # JPEG "restoration" at the icon's own size, before enlarging
     return cv2.resize(c, (164, 164), interpolation=cv2.INTER_CUBIC) if p["size"] != 164 else c
 
 
