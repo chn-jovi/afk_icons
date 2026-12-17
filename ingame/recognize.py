@@ -27,7 +27,7 @@ def locate(im):
 PROF = None         # model profile override (tools: image of one profile read with the models of another); None = _prof()
 
 
-def _prof(): return PROF or (_prof())
+def _prof(): return PROF or ("lo" if LOWRES else "hi")
 
 
 FRAMED = False   # True: the image is exactly the frame box (e.g. cut from a stat screen), skip frame detection

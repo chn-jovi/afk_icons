@@ -66,6 +66,48 @@
     "bar_cut": 0.7827,
     "nobar_pass": 0.536,
     "nobar_cut": 0.4461
+   },
+   "s164_j60": {
+    "bar_pass": 0.5459,
+    "bar_cut": 0.6033,
+    "nobar_pass": 0.4473,
+    "nobar_cut": 0.3739
+   },
+   "s164_j50": {
+    "bar_pass": 0.5451,
+    "bar_cut": 0.5996,
+    "nobar_pass": 0.4519,
+    "nobar_cut": 0.3794
+   },
+   "s82_j60": {
+    "bar_pass": 0.7774,
+    "bar_cut": 0.8719,
+    "nobar_pass": 0.5272,
+    "nobar_cut": 0.4395
+   },
+   "s82_j50": {
+    "bar_pass": 0.7787,
+    "bar_cut": 0.8697,
+    "nobar_pass": 0.4813,
+    "nobar_cut": 0.3807
+   },
+   "s60_nojpeg": {
+    "bar_pass": 0.7033,
+    "bar_cut": 0.7969,
+    "nobar_pass": 0.5315,
+    "nobar_cut": 0.4414
+   },
+   "s60_j60": {
+    "bar_pass": 0.8385,
+    "bar_cut": 0.9731,
+    "nobar_pass": 0.5841,
+    "nobar_cut": 0.5095
+   },
+   "s60_j50": {
+    "bar_pass": 0.8389,
+    "bar_cut": 0.9615,
+    "nobar_pass": 0.5856,
+    "nobar_cut": 0.5111
    }
   }
  },
